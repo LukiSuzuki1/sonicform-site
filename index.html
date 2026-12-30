@@ -1,4 +1,4 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sonicform · Genesis</title>
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sonicform V17</title>
 <style>/* Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--line);gap:clamp(16px,2.4vw,42px)}#track{width:
 .transport{gap:4px}.transport button:not(#play){padding:8px;color:#cccbd5}.transport .active{color:var(--accent)!important;background:#b59aff24}#play{width:46px;height:46px;border-radius:50%;padding:0;margin:0 5px}#play svg{width:22px;height:22px}
 #seek{flex:1;min-width:0}#wave{display:block;width:100%;height:45px;touch-action:none;cursor:crosshair}#seek .spread{font-size:11px;color:var(--light);font-variant-numeric:tabular-nums;margin-top:4px}#seek button{padding:1px 0;font-size:11px}#volumeBox{gap:9px;color:#cccbd5}#volume{width:7vw;max-width:110px}
 #view{padding:clamp(20px,2.3vw,40px);background:#0e0e13;min-width:0}#view>p,#view>.lead{margin:8px 0 18px}#view .edge,#view .primary{font-size:12.5px}.head{flex-wrap:wrap}.head .row{flex-wrap:wrap}
-#cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.card{background:#19191e;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}.card img{width:100%;height:222px;display:block;object-fit:contain;background:#07070e}.card .meta{padding:16px}.card h2{font-size:15px}.card small{margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card textarea{margin:12px 0}.card .row{gap:2px}.card .row button{padding:8px}
+#cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.card{background:#19191e;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}.card img{width:100%;height:222px;display:block;object-fit:contain;background:#07070e}.card img.cloth{object-fit:cover}.card .meta{padding:16px}.card h2{font-size:15px}.card small{margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card textarea{margin:12px 0}.card .row{gap:2px}.card .row button{padding:8px}
 .strip{display:flex;height:9px}.strip button{flex:1;padding:0;border-radius:0;transition:none}.strip button:hover{box-shadow:inset 0 0 0 1px white}
 .blank{grid-column:1/-1;text-align:center;margin:7vh auto;max-width:410px}.blank svg{margin:0 auto 20px;height:46px;width:46px;color:var(--accent)}.blank p{margin:8px 0 18px}.blank button{margin:auto}
 #samples{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}.chip{text-align:center;min-width:0;position:relative}.chip .swatch{width:100%;height:clamp(112px,18vh,245px);border-radius:10px;border:1px solid #ffffff16;position:relative}.chip .swatch:hover{outline:1px solid white}.chip .swatch span{position:absolute;bottom:8px;left:8px;color:white;border-radius:6px;background:#08081294;font-size:11px;padding:4px 8px;font-variant-numeric:tabular-nums}
@@ -150,8 +150,13 @@ dialog{width:min(480px,94vw);color:var(--ink);background:#1b1b23;border:1px soli
 main,main.wide{display:block}#stage{height:clamp(415px,58dvh,640px)}aside{border-left:0}#view{min-height:45dvh;padding:18px 16px}.topbar,.bottom{left:12px;right:12px}.topbar{top:12px}#quick{top:62px}#quick button{padding:7px 8px;font-size:12px}#genbar{bottom:12px}#tools{gap:0}#tools i.sep{display:none}#tools button{padding:9px 6px;font-size:11px;gap:4px}#info{font-size:11px;padding:9px}
 footer{position:fixed;inset:auto 0 0;height:var(--foot);flex-wrap:wrap;padding:8px 14px;gap:2px;z-index:10}#seek{order:-1;flex:1 1 100%}#wave{height:28px}#cover,#play{width:37px;height:37px}#track{width:42%}#samples{grid-template-columns:repeat(3,1fr)}.chip .swatch{height:92px}.chip .rgb{font-size:10px}#hueDock{gap:8px 16px}#twins{grid-template-columns:1fr}.pairStage{grid-template-columns:1fr 1fr}.boardStrip{grid-template-columns:1fr 1fr}}
 aside .spread:has(>h2):not(:first-child){margin-top:20px}aside details{margin-top:16px}aside small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.variant small{margin-top:3px}
+#clothFacts .spread{padding:7px 0;border-top:1px solid var(--line);font-size:12px;gap:12px}#clothFacts b{font-weight:500;text-align:right}#clothFacts{margin-top:14px}#clothFacts:empty{display:none}
+#view.cloth{padding:0;position:relative;overflow:hidden;background:#07070e}#cloth{position:absolute;inset:0;width:100%;height:100%}#view .blank#clothEmpty{position:absolute;inset:0;margin:auto;height:max-content;padding:20px}
+aside .pair{margin-top:16px}.pair button{flex:1}
+@media(max-width:760px){#view.cloth{height:58dvh}}
 </style></head><body>
-<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>Genesis</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" onclick="music.click()" data-icon="upload">Load audio</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
+<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>V17</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" onclick="music.click()" data-icon="upload">Load audio</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
 <main><section id="stage"><canvas id="art" aria-label="Evolving musical pattern"></canvas>
 <div class="topbar"><div class="floating" id="info"></div><div class="row"><button class="floating square" title="Export PNG" data-icon="export" onclick="panel('Export')"></button><button class="floating square" title="Immersive view" data-icon="expand" onclick="full()"></button><button class="primary" id="pin" data-icon="bookmark" onclick="pin()">Save to board</button></div></div>
 <div class="bar" id="quick" role="group" aria-label="Frequencies for the current thread"></div>
@@ -194,18 +199,23 @@ function spectrum(frame){
    }
   }
  }
- let bins=Array(8).fill(0),sum=0,moment=0,k=0
+ let mags=new Float32Array(N/2),bins=Array(8).fill(0),sum=0,moment=0,k=0
  for(let i=1;i<N/2;i++){
   let f=i*rate/N
   if(f<30)continue
   while(f>=edges[k+1])k++
   if(k>=8)break
   let e=(re[i]**2+im[i]**2)/N**2
-  bins[k]+=e;sum+=e;moment+=e*f
+  mags[i]=e;bins[k]+=e;sum+=e;moment+=e*f
  }
  let entropy=0
  for(let e of bins){let p=e/(sum||1);if(p)entropy-=p*Math.log2(p)/3}
- let result={bins:bins.map(e=>clamp(Math.log1p(100*Math.sqrt(e))/2.8)),rms:Math.sqrt(power/N),peak,centroid:moment/(sum||1),entropy}
+ // Three strongest partials, refined between bins.
+ const found=[]
+ for(let i=2;i<N/2-1;i++)if(mags[i]>mags[i-1]&&mags[i]>=mags[i+1]&&mags[i]>1e-9&&(found.length<3||mags[i]>mags[found[2]])){found.push(i);found.sort((x,y)=>mags[y]-mags[x]);found.length=min(3,found.length)}
+ const pitches=[0,1,2].map(j=>{const i=found[j];if(!i)return 0;const l=Math.sqrt(mags[i-1]),c=Math.sqrt(mags[i]),r=Math.sqrt(mags[i+1]);return (i+(r-l)/(2*(2*c-l-r)||1))*rate/N})
+ const clear=found.reduce((v,i)=>{for(let j=max(0,i-2);j<min(N/2,i+3);j++)v+=mags[j];return v},0)/(sum||1)
+ let result={pitches,clear:min(1,clear),bins:bins.map(e=>clamp(Math.log1p(100*Math.sqrt(e))/2.8)),rms:Math.sqrt(power/N),peak,centroid:moment/(sum||1),entropy}
  cache.set(frame,result);return result
 }
 function analyze(t){
@@ -220,25 +230,19 @@ function paint(ctx,s,t,mode='Genesis',camera={x:0,y:0,z:1},transparent=false,qua
  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,w,h)
  if(!transparent){ctx.fillStyle='#07070e';ctx.fillRect(0,0,w,h)}
  ctx.translate(w/2,h/2);ctx.scale(unit*camera.z,unit*camera.z);ctx.translate(camera.x,camera.y)
- const auto=s.auto/100,feel=e?e.intensity/100*feelMix(s):0,b=a.bins
+ const auto=s.auto/100,quiet=s.lines.length?1-.85*s.structure.order:1,feel=e?e.intensity/100*feelMix(s):0,b=a.bins
  const palette=inkPalette(s,t).map(c=>e?mix(c,e.color,feel*.45):c)
  if(auto&&!s.isolate){
   ctx.globalCompositeOperation='lighter'
   const phase=g.phase+t*.23+b[2]*1.2+a.history*3+(e?feel*(e.valence/100+sin((t-e.time)*.6)*e.energy/100):0),twist=g.twist+b[4]*1.6+a.entropy+(e?e.tension/100*feel:0)
   const count=round((135+95*auto+b[6]*65)*g.density*(1+feel*.3)),steps=round(480*quality)
-  // A column samples the same instant across all threads of a textile.
-  const columns=mode==='Patterns'&&buffer?Array.from({length:steps+1},(_,i)=>{
-   const bounds=s.section&&region?region:[0,buffer.duration]
-   const f=round(30*(bounds[0]+(bounds[1]-bounds[0])*i/steps))
-   return spectrum(f)
-  }):null
   const gradient=ctx.createLinearGradient(-470,0,470,0)
   palette.forEach((c,i)=>gradient.addColorStop(i/(palette.length-1),c))
   ctx.strokeStyle=gradient
   for(let j=0;j<count;j++){
    let v=j/(count-1),r=2*v-1,q=r*PI,offset=phase+.35*r
    ctx.lineWidth=j%13===0?1.45:.83
-   ctx.globalAlpha=auto*(.27+.37*cos(q*2.5)**8+.18*sin(q*11)**2)
+   ctx.globalAlpha=quiet*auto*(.27+.37*cos(q*2.5)**8+.18*sin(q*11)**2)
    ctx.beginPath()
    for(let i=0;i<=steps;i++){
     let u=i/steps,l=TAU*u,envelope=sin(PI*u)**.64
@@ -246,59 +250,62 @@ function paint(ctx,s,t,mode='Genesis',camera={x:0,y:0,z:1},transparent=false,qua
     let radius=envelope*(128+34*cos(l*2+phase)+b[0]*85+70*a.flux)
     let x=1060*(u-.5)+envelope*(95*sin(theta+q*.63)+60*sin(l*2+offset)+b[5]*28*cos(q+l*5))
     let y=95*cos(l*1.27+.32+phase*.4)-100*(u-.5)+radius*(sin(theta+q*.76)+.5*r*cos(l*2+phase)+.27*sin(l*3+q+phase)+.36*b[1]*sin(l*4+q)+b[7]*.17*sin(12*l+q*3))
-    if(mode==='Patterns'){
-     const col=columns?.[i],bandsHere=col?.bins||b
-     const m=3+round(6*bandsHere[1]),n=5+round(8*bandsHere[5])
-     const nodal=sin(m*PI*u)*sin(n*PI*v)-sin(n*PI*u)*sin(m*PI*v)
-     x+=65*sin(y*.021+phase)+envelope*nodal*22*(col?.entropy||0)
-     y+=58*cos(x*.025+q+bandsHere[3])+envelope*(115*(col?.rms||0)*r+40*bandsHere[7]*sin(4*q+l))
-    }
     ctx.lineTo(x*g.size,y*g.size)
    }
    ctx.stroke()
   }
   ctx.globalCompositeOperation='source-over'
  }
- if(mode!=='Live')for(const line of s.lines)drawThread(ctx,line,a,t,auto,g)
+ if(s.lines.length){
+  // Longest strokes lead. With more order the rest recede to thin accents.
+  const q=s.structure,placed=copies(q),lead=q.order?round(8-5*q.order):Infinity
+  const rank=s.lines.length>lead?new Set(s.lines.map(l=>[strokeLength(l),l]).sort((x,y)=>y[0]-x[0]).slice(0,lead).map(x=>x[1])):null
+  for(const line of s.lines)drawThread(ctx,line,a,t,auto,g,q.order,placed,!rank||rank.has(line))
+ }
  ctx.globalAlpha=1
 }
-function drawThread(ctx,line,a,t,auto,g){
+function drawThread(ctx,line,a,t,auto,g,order=0,placed=copies(freeStructure()),lead=true){
  const pts=line.points,energy=line.bands.reduce((m,i)=>m+a.bins[i],0)/max(1,line.bands.length)*line.sensitivity/50
- const amp=auto*line.intensity/100,spread=amp*(16+energy*85+g.growth*65),layers=round(min(26,spread*.45*g.density))
- // Offset along the gesture normal for thread r (-1 to 1) at point i.
+ const amp=auto*line.intensity/100,spread=lead?amp*(16+energy*85+g.growth*65)/Math.sqrt(Math.sqrt(placed.length)):0
+ const calm=order?1-order*(1-min(1,strokeLength(line)/900)*.6):1
+ const layers=round(min(26/Math.sqrt(placed.length)+2,spread*.45*g.density*(1-.35*order))),even=(v,to)=>v+(to-v)*order
+ // Offset along the gesture normal for thread r (-1 to 1) at point i. Order evens out the spacing.
  const at=(p,i,r)=>{
   const u=i/max(1,pts.length-1),wave=u*TAU*(2+g.twist)+t*2+g.phase
-  let d=spread*r*(.35+p.pressure*.65+min(1,p.speed)*.6+abs(p.curve)*.2)*(.7+.3*sin(wave+r*3))
-  if(!line.closed&&line.behavior!=='Fan out')d*=min(1,sin(PI*u)*2.2)
-  if(line.behavior==='Ripple')d+=amp*energy*25*sin(wave*2)
-  if(line.behavior==='Bend')d+=amp*energy*70*sin(u*PI)
+  let d=spread*r*even(.35+p.pressure*.65+min(1,p.speed)*.6+abs(p.curve)*.2,.85)*even(.7+.3*sin(wave+r*3),.85)
+  if(!line.closed&&line.behavior!=='Fan out')d*=min(1,sin(PI*u)*even(2.2,1))
+  if(line.behavior==='Ripple')d+=amp*energy*25*sin(wave*2)*calm
+  if(line.behavior==='Bend')d+=amp*energy*70*sin(u*PI)*calm
   if(line.behavior==='Fan out')d*=u*2
   return [p.x-sin(p.angle)*d,p.y+cos(p.angle)*d,d]
  }
- ctx.strokeStyle=ctx.fillStyle=line.color;ctx.lineCap=ctx.lineJoin='round'
+ const parts=[]
  if(layers&&pts.length>2){
-  ctx.globalAlpha=.3;ctx.lineWidth=.55;ctx.beginPath()
-  let gone=9
+  const ribs=new Path2D();let gone=9
   pts.forEach((p,i)=>{
    if(i)gone+=hypot(p.x-pts[i-1].x,p.y-pts[i-1].y)
    if(gone<9)return
    gone=0
-   for(let r=-1;r<=1.01;r+=.25){const [x,y]=at(p,i,r);if(r===-1)ctx.moveTo(x,y);else ctx.lineTo(x,y)}
+   for(let r=-1;r<=1.01;r+=.25){const [x,y]=at(p,i,r);if(r===-1)ribs.moveTo(x,y);else ribs.lineTo(x,y)}
   })
-  ctx.stroke()
+  parts.push({path:ribs,alpha:.3,width:.55})
  }
  for(let j=-layers;j<=layers;j++){
-  const r=j/(layers||1)
-  ctx.globalAlpha=j===0?1:.5*(1-abs(r)*.45)
-  ctx.lineWidth=j===0?line.width*(line.behavior==='Pulse'?1+amp*energy*2:1):max(.55,line.width*.18)
-  ctx.beginPath()
+  const r=j/(layers||1),path=new Path2D()
   pts.forEach((p,i)=>{
    const [x,y,d]=at(p,i,r)
-   if(pts.length===1)ctx.arc(x,y,line.width/2+abs(d),0,TAU)
-   else ctx.lineTo(x,y)
+   if(pts.length===1)path.arc(x,y,line.width/2+abs(d),0,TAU)
+   else path.lineTo(x,y)
   })
-  if(line.closed)ctx.closePath()
-  if(pts.length===1&&j===0)ctx.fill();else ctx.stroke()
+  if(line.closed)path.closePath()
+  const base=lead?line.width:max(.8,line.width*.4)
+  parts.push({path,fill:pts.length===1&&j===0,alpha:j?.5*(1-abs(r)*.45):lead?1:.5,width:j?max(.55,line.width*.18):base*(line.behavior==='Pulse'?1+amp*energy*2:1)})
+ }
+ ctx.strokeStyle=ctx.fillStyle=line.color;ctx.lineCap=ctx.lineJoin='round'
+ for(const {m,alpha} of placed){
+  ctx.save();ctx.transform(...m)
+  for(const p of parts){ctx.globalAlpha=p.alpha*alpha;ctx.lineWidth=p.width;if(p.fill)ctx.fill(p.path);else ctx.stroke(p.path)}
+  ctx.restore()
  }
 }
 function distance(p,a,b){
@@ -333,7 +340,7 @@ const presets={Twilight:['#5c4cbf','#9571ed','#c8a3ff','#f69ec9','#ffcc99'],Glac
 const cornerMap=()=>[{name:'Anxiety',x:0,y:1,ink:'#d34b8e',tension:85},{name:'Euphoria',x:1,y:1,ink:'#ff9f65',tension:45},{name:'Nostalgia',x:0,y:0,ink:'#7063ef',tension:35},{name:'Peace',x:1,y:0,ink:'#36c6bc',tension:5}]
 // Neutral moments let the hue controls work before a recording is loaded.
 const previewSong=()=>Array.from({length:6},(_,i)=>({t:0,tone:i/5,bass:.75-i*.07,level:.62+i*.06,off:0}))
-let songRows=[],songRange={low:0,high:0,peak:1}
+let bandRange=Array.from({length:8},()=>[0,0]),songRows=[],songRange={low:0,high:0,peak:1}
 function hsv(h,s,v){
  const a=(h%360+360)%360/60
  return '#'+[5,3,1].map(k=>{const u=(a+k)%6;return round(255*v*(1-s*max(0,min(u,4-u,1)))).toString(16).padStart(2,'0')}).join('')
@@ -349,6 +356,7 @@ function readSong(){
  const n=round(clamp(buffer.duration*3,60,900)),raw=Array.from({length:n},(_,i)=>spectrum(round((i+.5)/n*buffer.duration*30)))
  const peak=max(1e-5,...raw.map(a=>a.rms)),tones=raw.filter(a=>a.rms>peak*.03).map(brightness).sort((a,b)=>a-b)
  songRange={low:tones[Math.floor(tones.length*.05)]||0,high:tones[Math.floor(tones.length*.95)]||0,peak}
+ bandRange=Array.from({length:8},(_,k)=>{const v=raw.map(a=>a.bins[k]).sort((a,b)=>a-b);return [v[Math.floor(n*.05)],v[Math.floor(n*.95)]]})
  songRows=sampleSong(0,buffer.duration,n)
 }
 // Six representative moments: farthest-point seeds refined by k-means over brightness, bass and level.
@@ -419,6 +427,499 @@ function resample(all){
  for(const q of people)if(all||q.song.every(d=>d.t===0))Object.assign(q,{song:clone(moments),scope:'Whole track'})
 }
 
+// Structure turns a drawing into an ordered figure. The drawn strokes stay the single editable source;
+// mirrors, rotations and echoes are pure transforms of them, so generations never pile up new lines.
+// order runs from 0 (raw gesture) to 1 (even ribbons, quiet background, few leading strokes).
+const freeStructure=()=>({order:0,mirror:'',fold:1,echo:0,scale:1,dx:0,dy:0})
+const foldSteps=[3,4,5,6,8]
+const copyCount=q=>q.fold*(q.mirror?2:1)*(q.echo+1)
+function structureName(q){
+ return [q.fold>1&&q.fold+'-fold',q.mirror&&'mirrored',q.echo&&q.echo+(q.echo>1?' echoes':' echo')].filter(Boolean).join(' · ')||(q.order?'Refined':'Free')
+}
+// Matrices [a,b,c,d,e,f] with an opacity. The first entry is always the drawing itself.
+function copies(q){
+ const out=[]
+ for(let k=0;k<=q.echo;k++)for(let m=0;m<(q.mirror?2:1);m++)for(let j=0;j<q.fold;j++){
+  const z=q.scale**k,x=m&&q.mirror==='x'?-1:1,y=m&&q.mirror==='y'?-1:1,A=TAU*j/q.fold,C=cos(A),S=sin(A),e=q.dx*k*x,f=q.dy*k*y
+  out.push({m:[C*x*z,S*x*z,-S*y*z,C*y*z,C*e-S*f,S*e+C*f],alpha:1-.6*k/(q.echo+1)})
+ }
+ return out
+}
+function unmap(p,[a,b,c,d,e,f]){const D=a*d-b*c,x=p.x-e,y=p.y-f;return {x:(d*x-c*y)/D,y:(a*y-b*x)/D}}
+const strokeLength=l=>l.points.reduce((v,p,i)=>i?v+hypot(p.x-l.points[i-1].x,p.y-l.points[i-1].y):0,0)
+function withAngles(line){
+ const P=line.points,n=P.length
+ P.forEach((p,i)=>{
+  const a=P[i?i-1:line.closed?n-1:0],b=P[i<n-1?i+1:line.closed?0:n-1],angle=Math.atan2(b.y-a.y,b.x-a.x)
+  const last=i?P[i-1].angle:angle;p.angle=angle;p.curve=Math.atan2(sin(angle-last),cos(angle-last))
+ })
+ return line
+}
+// Even spacing, then low-pass smoothing that removes jitter without shrinking the gesture.
+function tidy(line,amount){
+ const length=strokeLength(line);if(line.points.length<3||length<18)return clone(line)
+ const first=line.points[0],end=line.points.at(-1),closed=line.closed||hypot(first.x-end.x,first.y-end.y)<length*.1*amount
+ const src=closed?line.points.concat({...first,time:end.time,elapsed:end.elapsed}):line.points
+ const at=[0];for(let i=1;i<src.length;i++)at.push(at[i-1]+hypot(src[i].x-src[i-1].x,src[i].y-src[i-1].y))
+ const n=clamp(round(at.at(-1)/6),12,360),P=[]
+ for(let i=0,j=1;i<(closed?n:n+1);i++){
+  const d=at.at(-1)*i/n;while(j<src.length-1&&at[j]<d)j++
+  const a=src[j-1],b=src[j],k=clamp((d-at[j-1])/(at[j]-at[j-1]||1))
+  P.push(Object.fromEntries(Object.keys(a).map(key=>[key,a[key]+((b[key]??a[key])-a[key])*k])))
+ }
+ // Gaussian low-pass over arc length, applied to the offset from the chord so the ends stay put.
+ // The second pass restores what the first removed from the broad shape, which prevents shrinking.
+ const sigma=max(1.5,amount*min(n*.11,24)),reach=Math.ceil(sigma*3),m=P.length,kernel=Array.from({length:reach+1},(_,i)=>Math.exp(-.5*(i/sigma)**2))
+ for(const axis of ['x','y']){
+  const chord=i=>closed?0:P0+(P1-P0)*i/(m-1),P0=P[0][axis],P1=P[m-1][axis]
+  const blur=v=>v.map((_,i)=>{
+   let sum=0,weight=0
+   for(let d=-reach;d<=reach;d++){
+    let j=i+d,sign=1
+    if(closed)j=(j%m+m)%m
+    else{if(j<0){j=-j;sign=-1}if(j>m-1){j=2*(m-1)-j;sign=-sign}if(j<0||j>m-1)continue}
+    sum+=kernel[abs(d)]*v[j]*sign;weight+=kernel[abs(d)]
+   }
+   return sum/weight
+  })
+  const v=P.map((p,i)=>p[axis]-chord(i)),once=blur(v),rest=blur(v.map((x,i)=>x-once[i]))
+  P.forEach((p,i)=>p[axis]=chord(i)+once[i]+rest[i])
+ }
+ return withAngles({...line,closed,points:P})
+}
+function bounds(lines){
+ let l=Infinity,t=Infinity,r=-Infinity,b=-Infinity
+ for(const line of lines)for(const p of line.points){l=min(l,p.x);r=max(r,p.x);t=min(t,p.y);b=max(b,p.y)}
+ return {l,t,r,b,w:max(1,r-l),h:max(1,b-t)}
+}
+function move2D(lines,k,angle,dx,dy){
+ const C=cos(angle)*k,S=sin(angle)*k
+ return lines.map(l=>withAngles({...l,width:max(1,l.width*Math.sqrt(min(1,k))),points:l.points.map(p=>({...p,x:C*p.x-S*p.y+dx,y:S*p.x+C*p.y+dy}))}))
+}
+// Seat the drawing in one cell of the figure so its copies meet cleanly instead of crossing.
+function arrange(lines,q,previous){
+ let b=bounds(lines)
+ const nested=lines.filter(l=>l.closed).length*2>lines.length
+ q={...q,scale:1,dx:0,dy:0}
+ if(q.fold>1){
+  if(previous.fold===1){
+   // Turn the long axis outward so the drawing becomes a petal.
+   let n=0,x=0,y=0,xx=0,yy=0,xy=0
+   for(const l of lines)for(const p of l.points){n++;x+=p.x;y+=p.y}
+   x/=n;y/=n
+   for(const l of lines)for(const p of l.points){xx+=(p.x-x)**2;yy+=(p.y-y)**2;xy+=(p.x-x)*(p.y-y)}
+   if(hypot(xx-yy,2*xy)/(xx+yy||1)>.15){lines=move2D(lines,1,-PI/2-Math.atan2(2*xy,xx-yy)/2,0,0);b=bounds(lines)}
+  }
+  // Slide the petal in until its own outline, not its bounding box, touches the wedge edges.
+  const R=325,gap=8,middle=q.mirror?b.l:(b.l+b.r)/2,slope=1/Math.tan(PI/q.fold)
+  const lateral=max(...lines.map(l=>max(...l.points.map(p=>abs(p.x-middle)*slope-(b.b-p.y)))),0)
+  const k=min(2.5,(R-gap)/(b.h+lateral))
+  lines=move2D(lines,k,0,-k*middle+(q.mirror?3:0),-k*lateral-gap-k*b.b)
+  if(q.mirror)q.mirror='x'
+  q.scale=q.echo?.72:1
+  return {lines,q}
+ }
+ const W=q.mirror==='x'?425:860,H=q.mirror==='y'?285:580,cx=q.mirror==='x'?-W/2-6:0,cy=q.mirror==='y'?-H/2-6:0
+ if(nested){
+  const k=min(2.5,W/b.w,H/b.h);if(q.echo)q.scale=.74
+  return {lines:move2D(lines,k,0,cx-k*(b.l+b.r)/2,cy-k*(b.t+b.b)/2),q}
+ }
+ // Open strokes repeat as evenly spaced rows or columns across their short side.
+ const wide=b.w>=b.h,share=1+.38*q.echo,k=wide?min(2.5,W/b.w,H/(b.h*share)):min(2.5,H/b.h,W/(b.w*share))
+ const size=k*(wide?b.h:b.w),step=q.echo?min(((wide?H:W)-size)/q.echo,max(38,size*.38)):0,total=step*q.echo
+ if(q.echo)q[wide?'dy':'dx']=step
+ return {lines:move2D(lines,k,0,cx-k*(b.l+b.r)/2-(wide?0:total/2),cy-k*(b.t+b.b)/2-(wide?total/2:0)),q}
+}
+function structured(state,q,amount){
+ while(copyCount(q)>24&&q.echo)q={...q,echo:q.echo-1}
+ const old=state.structure;q={...q,order:clamp(old.order+.2+.4*amount)}
+ let lines=state.lines.map(l=>tidy(l,.15+.85*amount))
+ const same=['mirror','fold','echo'].every(k=>q[k]===old[k])
+ if(!same)({lines,q}=arrange(lines,q,old))
+ const g=state.genes,calm=1-.6*amount
+ return {...state,lines,structure:q,genes:{...g,growth:g.growth*calm,twist:1+(g.twist-1)*calm}}
+}
+// Four directions for the next generation. turn steps through alternatives in a fixed sequence.
+function structureOptions(state,turn){
+ const q=state.structure,b=bounds(state.lines),axis=b.w>=b.h?'y':'x',flip=axis==='x'?'y':'x'
+ const next=foldSteps.findIndex(n=>n>q.fold),choices=foldSteps.filter(n=>n!==q.fold),start=next<0?0:choices.indexOf(foldSteps[next])
+ const fold=choices[(start+turn)%choices.length],echo=[1,2,3,4].filter(n=>n!==q.echo)
+ const simpler=q.echo?{...q,echo:0}:q.fold>1?{...q,fold:1}:{...q,mirror:''}
+ return [
+  {name:'Refine',note:'Cleaner strokes, same arrangement',q:{...q}},
+  q.mirror?{name:'Simplify',note:'Back to '+structureName({...simpler,order:1}).toLowerCase(),q:simpler}:{name:'Mirror',note:'Two matching halves',q:{...q,mirror:q.fold>1?'x':turn%2?flip:axis}},
+  {name:fold+'-fold',note:'Petals around a center',q:{...q,fold,mirror:q.mirror&&'x'}},
+  {name:'Echo × '+echo[(max(0,echo.findIndex(n=>n>q.echo))+turn)%echo.length],note:'Evenly spaced repeats',q:{...q,echo:echo[(max(0,echo.findIndex(n=>n>q.echo))+turn)%echo.length]}}
+ ]
+}
+function blendStructure(list){
+ return list.reduce((a,b)=>({...a,mirror:a.mirror||b.mirror,fold:max(a.fold,b.fold),echo:max(a.echo,b.echo)}))
+}
+
+// CPPN: a compositional pattern-producing network. A small neural network is asked for a colour at every point of the cloth.
+// Nothing is trained and nothing is random. The song's print supplies the weights, the size, the kinds of neuron and the symmetry.
+const waveforms=[v=>sin(v*1.7),v=>Math.exp(-v*v)*2-1,Math.tanh,v=>cos(v*2.3),v=>abs(v)%2-1,v=>Math.tanh(v*5)]
+function networkOf(p){
+ const spread=a=>{const m=average(a),d=Math.sqrt(average(a.map(v=>(v-m)**2)))||1;return a.map(v=>clamp((v-m)/d,-2.5,2.5))}
+ // Every measured series of the song, brought to the same range. Neurons read their weights from these in turn.
+ const series=[...p.sounds.map(q=>spread(q.outline)),spread(p.curve),spread(p.grit),...[0,1,2,3].map(k=>spread(p.marks.map(m=>m[k])))].filter(a=>a.some(v=>v))
+ const depth=2+round(clamp(p.density*1.4+p.dynamics*.6)*2),width=8+round(p.intensity*8),fine=1+round(clamp(p.density*1.6)*3)
+ // Clear songs get smooth waves and bells, noisy songs get folds and hard steps.
+ const kinds=Array.from({length:width},(_,i)=>(p.clear*6+p.grit[i%97]*3+i<width*(.35+p.clear*.75)+3?[0,1,3,2]:[2,4,5,0])[(i+p.lift[i%16])%4])
+ let turn=0
+ const read=(count,gain)=>Float32Array.from({length:count},()=>{const a=series[turn%series.length],i=Math.floor(turn/series.length)*7+turn%5;turn++;return a[i%a.length]*gain})
+ return {series,depth,width,fine,kinds,read}
+}
+// Points enter as whole waves across the tile, so any network repeats without a seam. Leaving out the odd waves mirrors the cloth.
+function networkInputs(p,n,fine){
+ const wave=(f,k)=>Float32Array.from({length:n},(_,i)=>f(TAU*k*(i+.5)/n)),list=[]
+ for(const k of fine>1?[1,fine]:[1]){
+  const cx=wave(cos,k),sx=wave(sin,k),grid=f=>{const out=new Float32Array(n*n);for(let y=0;y<n;y++)for(let x=0;x<n;x++)out[y*n+x]=f(x,y);return out}
+  if(p.symmetry===4)list.push(grid((x,y)=>(cx[x]+cx[y])*.7),grid((x,y)=>cx[x]*cx[y]*1.4))
+  else{
+   list.push(grid(x=>cx[x]),grid((x,y)=>cx[y]))
+   if(p.symmetry===1)list.push(grid((x,y)=>sx[x]*sx[y]*1.4))
+   if(p.symmetry===0)list.push(grid(x=>sx[x]))
+   if(p.symmetry===0||p.symmetry===2)list.push(grid((x,y)=>sx[y]))
+  }
+ }
+ return list
+}
+// Strong weights can tip a network into static. A small trial cloth finds the strongest weights that still leave a figure.
+// Busier songs are allowed more colour changes across the cloth.
+function neuralInk(p,n,k){
+ const m=96,allowed=7+22*clamp(p.density*1.3)
+ let gain=1.15;for(;gain>.3;gain*=.86){const ink=askNetwork(p,m,k,gain);let turns=0;for(let i=1;i<ink.length;i++)turns+=(i%m&&ink[i]!==ink[i-1])+(i>=m&&ink[i]!==ink[i-m]);if(turns/m/2<=allowed)break}
+ return askNetwork(p,n,k,gain)
+}
+function askNetwork(p,n,k,strength){
+ const net=networkOf(p),size=n*n,normal=v=>{let m=0,d=0;for(const x of v)m+=x;m/=size;for(const x of v)d+=(x-m)**2;d=Math.sqrt(d/size)||1;for(let i=0;i<size;i++)v[i]=(v[i]-m)/d;return v}
+ const layer=(input,count,gain,shape)=>Array.from({length:count},(_,j)=>{
+  const w=net.read(input.length,gain/Math.sqrt(input.length)),bias=net.read(1,.6)[0],out=new Float32Array(size).fill(bias)
+  input.forEach((a,q)=>{const x=w[q];for(let i=0;i<size;i++)out[i]+=x*a[i]})
+  if(shape){const f=waveforms[net.kinds[j]];for(let i=0;i<size;i++)out[i]=f(out[i])}
+  return out
+ })
+ let at=networkInputs(p,n,net.fine)
+ for(let d=0;d<net.depth;d++)at=layer(at,net.width,((d?1.1:1.5)+1.1*p.intensity)*strength,true)
+ // One output for each yarn colour. The strongest wins, and held notes blend the runner-up in thread by thread.
+ const out=layer(at,k,1,false).map(normal),ink=new Uint8Array(size),blend=.1+.7*p.life
+ for(let i=0;i<size;i++){
+  let a=0,b=-1;for(let j=1;j<k;j++)if(out[j][i]>out[a][i]){b=a;a=j}else if(b<0||out[j][i]>out[b][i])b=j
+  const close=n<100?0:1-(out[a][i]-out[b][i])/blend,x=i%n,y=(i-x)/n
+  ink[i]=close>.55&&(x+y)%2===0||close>.15&&x%2===0&&y%2===0?b:a
+ }
+ return ink
+}
+
+// Cloth generated by a song. There is no list of pattern types and no stored motif.
+// readCloth listens and returns a print: the sounds it found, where they fall, and how the song behaves.
+//   Mark shapes   the harmonics of each sound, wrapped around a circle
+//   Placement     the rhythm wound around the cloth, one step per beat or part of a beat
+//   Size, cover   intensity. Flow and links come from held notes, bending from the loudness curve
+//   Symmetry      how closely the song repeats itself. The yarn and its interlacing come from noise and rhythm
+// clothFigure and clothTile only draw what the print says.
+const textileSources=['Whole track','Loop selection','As it plays']
+const textileMethods={Marks:'Sound marks',CPPN:'Neural network (CPPN)'}
+const freshTextile=()=>({method:'Marks',source:'Whole track',scale:45,texture:60,print:null})
+const average=a=>a.reduce((v,x)=>v+x,0)/max(1,a.length)
+const near=(a,b)=>{const d=abs(a-b)%1;return min(d,1-d)}
+const short=v=>round(v*1e4)/1e4
+
+let hearing={buffer:null}
+// One pass over the samples: loudness in three bands a hundred times a second, then every attack in the recording.
+function hear(){
+ if(hearing.buffer===buffer)return hearing
+ const rate=buffer.sampleRate,hop=round(rate/100),n=Math.floor(buffer.duration*rate/hop),channels=Array.from({length:buffer.numberOfChannels},(_,c)=>buffer.getChannelData(c))
+ const rms=new Float32Array(n),levels=[0,1,2].map(()=>new Float32Array(n)),slow=1-Math.exp(-TAU*200/rate),fast=1-Math.exp(-TAU*3000/rate)
+ let a=0,b=0,peak=1e-5
+ for(let i=0;i<n;i++){
+  let low=0,mid=0,high=0,all=0
+  for(let j=i*hop;j<(i+1)*hop;j++){
+   let x=0;for(const c of channels)x+=c[j]||0
+   x/=channels.length;a+=slow*(x-a);b+=fast*(x-b);low+=a*a;mid+=(b-a)**2;high+=(x-b)**2;all+=x*x
+  }
+  rms[i]=Math.sqrt(all/hop);levels[0][i]=low/hop;levels[1][i]=mid/hop;levels[2][i]=high/hop;peak=max(peak,rms[i])
+ }
+ for(const l of levels)for(let i=0;i<n;i++)l[i]=Math.log1p(40*Math.sqrt(l[i])/peak)
+ // Low notes and beating chords ripple within a few hundredths of a second. Averaging removes that before attacks are sought.
+ const flux=new Float32Array(n),calm=levels.map(l=>{const out=new Float32Array(n);let v=0;for(let i=0;i<n;i++){v+=l[i]-(i>4?l[i-5]:0);out[i]=v/min(5,i+1)}return out})
+ for(let i=3;i<n;i++)for(const l of calm){const rise=l[i]-l[i-3];if(rise>.03)flux[i]+=rise}
+ const sum=new Float64Array(n+1);for(let i=0;i<n;i++)sum[i+1]=sum[i]+flux[i]
+ const events=[];let last=-100
+ const add=(i,hit)=>{events.push({t:i/100,hit});last=i}
+ for(let i=2;i<n;i++){
+  const lo=max(0,i-30),hi=min(n,i+30);let top=flux[i]>.14+1.5*(sum[hi]-sum[lo])/(hi-lo)
+  for(let j=max(0,i-5);top&&j<min(n,i+6);j++)top=flux[j]<flux[i]||j>=i
+  if(top&&i-last>6)add(max(0,i-3),min(1,flux[i]/1.6))
+  // Held sound has no attacks, so it is sampled about once a second.
+  else if(i-last>110&&rms[i]>peak*.04)add(i,0)
+ }
+ events.forEach((e,k)=>{
+  const i=round(e.t*100),end=min(n,round((events[k+1]?.t??buffer.duration)*100),i+200);let top=0,j=i
+  for(let q=i;q<min(n,i+8);q++)top=max(top,rms[q])
+  while(j<end&&(j<i+8||rms[j]>top*.45))j++
+  e.level=top/peak;e.life=clamp((j-i)/110)
+ })
+ return hearing={buffer,rms,levels,flux,peak,events}
+}
+// The beat is the delay at which the attacks best match themselves.
+function beatOf(flux,from,to){
+ const v=Array.from(flux.subarray(from,min(to,from+12000))),mean=average(v);let energy=1e-9,best=50,value=0
+ for(let i=0;i<v.length;i++){v[i]-=mean;energy+=v[i]**2}
+ const known=new Map(),match=lag=>{
+  if(!known.has(lag)){let c=0;for(let i=lag+1;i<v.length;i++)c+=v[i]*(v[i-lag]+.5*(v[i-lag-1]+(v[i-lag+1]||0)));known.set(lag,lag<v.length/2?c*v.length/(v.length-lag)/energy:0)}
+  return known.get(lag)
+ }
+ // A true beat also matches two and four beats later.
+ for(let lag=28;lag<120;lag++){
+  const wide=q=>max(match(q-1),match(q),match(q+1)),c=(match(lag)+.8*wide(lag*2)+.8*wide(lag*4))/2.6*Math.exp(-.5*(Math.log2(lag/58)/.8)**2)
+  if(c>value){value=c;best=lag}
+ }
+ // Refine the length until later bars still line up with the first.
+ let beat=best/100,fit=-1
+ for(let k=-30;k<=30;k++){
+  const b=best/100*(1+k/1000),fold=new Float32Array(24),count=new Float32Array(24)
+  for(let i=0;i<v.length;i++){const q=Math.floor(i/100/b%1*24);fold[q]+=v[i];count[q]++}
+  const score=fold.reduce((t,x,i)=>t+x*x/max(1,count[i]),0);if(score>fit){fit=score;beat=b}
+ }
+ return {beat,pulse:clamp(value*1.3)}
+}
+// The harmonics of one sound become the lobes of its mark. Clear notes line up into petals, noise stays ragged.
+function outlineOf(e){
+ const rate=buffer.sampleRate,data=buffer.getChannelData(0),f=max(40,min(...e.pitches.filter(p=>p>=40),1200)),start=round((e.t+.03)*rate),n=round(4*rate/f),parts=[]
+ for(let h=1;h<=14&&h*f<rate/2;h++){
+  let re=0,im=0;for(let i=0;i<n;i++){const x=(data[start+i]||0)*(.5-.5*cos(TAU*i/n)),q=TAU*h*f*i/rate;re+=x*cos(q);im+=x*sin(q)}
+  parts.push([hypot(re,im)*h**.35,Math.atan2(im,re)])
+ }
+ const total=parts.reduce((v,p)=>v+p[0],0)||1,rich=1-parts[0][0]/total
+ const line=Array.from({length:72},(_,i)=>parts.reduce((v,[a,p],k)=>v+a*(k?1:.3)*cos((k+1)*TAU*i/72-p*(1-e.clear)),0)),top=max(1e-9,...line.map(abs))
+ const depth=.08+.56*clamp(rich*1.25);return line.map(v=>short(depth*v/top))
+}
+function readCloth(from,to){
+ const {rms,levels,flux,peak,events}=hear(),a=Math.floor(from*100),b=min(rms.length,Math.ceil(to*100)),length=max(.2,to-from)
+ let found=events.filter(e=>e.t>=from&&e.t<to);if(found.length<2)return null
+ const density=found.filter(e=>e.hit).length/length,{beat,pulse:steady}=beatOf(flux,a,b),pulse=steady*clamp(density)
+ if(found.length>420)found=found.filter((_,i)=>Math.floor(i*420/found.length)!==Math.floor((i-1)*420/found.length))
+ for(const e of found)if(!e.pitches){const x=spectrum(round((e.t+.05)*30));e.pitches=x.pitches;e.clear=clamp(x.clear*1.15-.1);e.tone=clamp(Math.log2(max(60,x.centroid)/60)/6.5)}
+ const mean=k=>average(found.map(e=>e[k])),tone=mean('tone'),clear=mean('clear'),life=mean('life')
+ // How the song behaves as a whole.
+ const loud=Array.from(rms.subarray(a,b)),order=loud.filter(v=>v>peak*.01).sort((x,y)=>x-y),pick=q=>order[Math.floor((order.length-1)*q)]||peak
+ const intensity=clamp((20*Math.log10(max(1e-5,average(loud)))+36)/26)*.6+clamp(density/7)*.4,dynamics=clamp(Math.log2(pick(.9)/pick(.15))/4)
+ // Repetition: how much of the loudness is explained by the position in the bar, over sixteen seconds at a time.
+ const bar=beat*4,bin=i=>Math.floor((i/100%bar)/bar*16)&15,shares=[]
+ for(let q=a;q<b;q+=1600){
+  const end=min(b,q+1600),turns=(end-q)/100/bar;if(turns<2)continue
+  const folds=Array.from({length:16},()=>[0,0,0,0]),all=[0,0,0];let square=0
+  for(let i=q;i<end;i++){const p=folds[bin(i)];p[3]++;levels.forEach((l,k)=>{p[k]+=l[i];all[k]+=l[i];square+=l[i]**2})}
+  const base=all.reduce((v,x)=>v+x*x/(end-q),0),share=(folds.reduce((v,p)=>v+(p[3]?(p[0]**2+p[1]**2+p[2]**2)/p[3]:0),0)-base)/max(1e-6,square-base)
+  shares.push((share-1/turns)/(1-1/turns))
+ }
+ const loops=clamp(average(shares)*1.25)
+ const phase=e=>(e.t-found[0].t)/beat,off=average(found.map(e=>near(phase(e),0)*2*(e.hit?1:0)))
+ // Group events that sound alike. A song with few kinds of sound gets few kinds of mark.
+ const point=e=>[e.tone*2.2,e.clear,e.life*1.1,e.level*.6],far=(p,q)=>hypot(...p.map((x,i)=>x-q[i])),points=found.map(point)
+ let centers=[[0,1,2,3].map(k=>average(points.map(p=>p[k])))]
+ const limit=min(.4,.1+1.3*average(points.map(p=>far(p,centers[0]))))
+ while(centers.length<5){const d=points.map(p=>min(...centers.map(c=>far(c,p)))),top=max(...d);if(top<limit)break;centers.push(points[d.indexOf(top)])}
+ for(let turn=0;turn<8;turn++){
+  const groups=centers.map(()=>[]);for(const p of points){const d=centers.map(c=>far(c,p));groups[d.indexOf(min(...d))].push(p)}
+  centers=groups.filter(g=>g.length).map(g=>[0,1,2,3].map(k=>average(g.map(p=>p[k]))))
+ }
+ centers.sort((x,y)=>x[0]-y[0])
+ const kind=points.map(p=>{const d=centers.map(c=>far(c,p));return d.indexOf(min(...d))})
+ const sounds=centers.map((c,k)=>{
+  let best=0,value=Infinity;points.forEach((p,i)=>{const d=far(c,p);if(kind[i]===k&&d<value){value=d;best=i}})
+  const group=found.filter((_,i)=>kind[i]===k),own=key=>short(average(group.map(e=>e[key])))
+  return {outline:outlineOf(found[best]),tone:own('tone'),clear:own('clear'),life:own('life'),hit:own('hit')}
+ })
+ // Wind the song around the cloth. Fast, dense music needs many small steps and slow music a few wide ones.
+ const symmetry=loops>.62?4:loops>.42?3:loops>.24?(clear>.5?2:1):0
+ const perBeat=density*beat,step=beat/(perBeat>3?4:perBeat>1.5?2:1),cols=round(clamp(1.6+density*1.15+intensity*1.5,2,12)),rows=symmetry===4?cols:round(clamp(cols*(.55+tone*1.5),2,14))
+ const shear=symmetry>2?(off>.3?.5:0):round(off*rows)/rows,cell=Math.sqrt(1/cols/rows),wrap=v=>(v%1+1)%1
+ const notes=found.map(e=>Math.log2(max(40,e.pitches[0]||40)/40)),middle=average(notes),snap=clamp(pulse*1.5)
+ const spots=found.map((e,i)=>{
+  const u=(e.t-found[0].t)/step,row=Math.floor(u/cols),col=u-row*cols,next=notes[min(i+1,notes.length-1)]-notes[i]
+  return {x:wrap((col+(round(col)-col)*snap+(row%rows)*shear)/cols),y:wrap((row%rows+.5+(notes[i]-middle)*.55*e.clear*(1-snap*.6))/rows),
+   size:e.level*.75+e.hit*.25,turn:Math.atan(next*1.4)*e.clear,kind:kind[i],i}
+ })
+ const turns=[[1,1,0]];if(symmetry===1||symmetry>2)turns.push([-1,-1,0]);if(symmetry>1)turns.push([-1,1,0]);if(symmetry>2)turns.push([1,-1,0]);if(symmetry===4)turns.push(...turns.map(([x,y])=>[x,y,1]))
+ // Where the song returns to the same place, the strongest sound keeps it and grows a little.
+ const marks=[],home=[]
+ for(const p of spots.slice().sort((x,y)=>y.size-x.size||x.i-y.i)){
+  const taken=marks.findIndex(m=>hypot(near(m[0],p.x)*cols,near(m[1],p.y)*rows)<(p.kind===m[4]?.62:.44));if(taken>=0){home[p.i]=taken;marks[taken][2]+=.012;continue}
+  if(marks.length>420)continue
+  home[p.i]=marks.length
+  for(const [mx,my,flip] of turns){
+   const x=wrap(flip?p.y*my:p.x*mx),y=wrap(flip?p.x*mx:p.y*my)
+   if(mx+my+flip<2&&marks.some(m=>hypot(near(m[0],x)*cols,near(m[1],y)*rows)<.3))continue
+   const turn=mx*my*p.turn;marks.push([short(x),short(y),p.size,short(flip?PI/2-turn:turn),p.kind])
+  }
+ }
+ const cover=(.13+.8*intensity**1.4)*cell
+ for(const m of marks){const q=sounds[m[4]];m[2]=short(clamp(cover*(.4+.95*min(1.3,m[2]))*(1.35-.75*q.tone),.006,.45))}
+ // Notes that run into each other are joined, so a melody leaves a trail.
+ const joined=new Map();if(life>.3)for(let i=1;i<found.length;i++){
+  const p=home[i-1],q=home[i];if(p===undefined||q===undefined||p===q||found[i-1].life<.3)continue
+  if(hypot(near(marks[p][0],marks[q][0]),near(marks[p][1],marks[q][1]))<cell*2.4){const key=p<q?p+' '+q:q+' '+p;joined.set(key,(joined.get(key)||0)+found[i-1].life*found[i-1].clear)}
+ }
+ const links=[]
+ for(const [key,w] of [...joined].sort((x,y)=>y[1]-x[1]).slice(0,120)){
+  const [p,q]=key.split(' ').map(k=>marks[k]),dx=(q[0]-p[0]+1.5)%1-.5,dy=(q[1]-p[1]+1.5)%1-.5
+  for(const [mx,my,flip] of turns){const [x,y,ex,ey]=[p[0]*mx,p[1]*my,dx*mx,dy*my];links.push((flip?[y,x,ey,ex]:[x,y,ex,ey]).map((v,i)=>short(i<2?wrap(v):v)).concat(short(cell*(.035+.1*clamp(w/2)*life)),p[4]))}
+ }
+ // Held pitches hum through the ground as waves: note name gives direction, octave gives fineness.
+ const hum=new Map();for(const e of found)e.pitches.forEach((f,k)=>{if(f<40)return;const note=round(12*Math.log2(f/27.5));hum.set(note,(hum.get(note)||0)+e.life*e.clear*e.level/(k+1))})
+ const strongest=[...hum].sort((x,y)=>y[1]-x[1]||x[0]-y[0]).slice(0,6),top=strongest[0]?.[1]||1,waves=[]
+ for(const [note,w] of strongest){if(w<top*.22)continue;const q=PI*(note%12)/12,k=1.5+note/12*1.6,x=round(k*cos(q)),y=round(k*sin(q));if(x||y)for(const [mx,my,flip] of turns)waves.push([flip?y*my:x*mx,flip?x*mx:y*my,short(w/top)])}
+ const curve=Array.from({length:64},(_,i)=>average(loud.slice(Math.floor(i*loud.length/64),max(1,Math.floor((i+1)*loud.length/64))))/peak),smooth=curve.map((_,i)=>average([-3,-2,-1,0,1,2,3].map(k=>curve[(i+k+64)%64]))),level=average(smooth)
+ const beats=Array(16).fill(0);for(let j=a;j<b;j++)beats[bin(j)]+=flux[j]
+ const half=beats.slice().sort((x,y)=>x-y)[8]
+ const data=buffer.getChannelData(0),grit=Array.from({length:97},(_,i)=>data[Math.floor((from+length*(i+.5)/97)*buffer.sampleRate)]||0),rough=max(1e-6,...grit.map(abs))
+ return {bpm:round(60/beat),events:found.length,symmetry,sounds,marks,links,waves,
+  curve:smooth.map(v=>short(v-level)),lift:beats.map(v=>v>=half?1:0),grit:grit.map(v=>short(abs(v)/rough)),
+  ...Object.fromEntries(Object.entries({intensity,dynamics,tone,clear,life,density:clamp(density/10),off:clamp(off),pulse,loops}).map(([k,v])=>[k,short(v)]))}
+}
+
+const threadCount=p=>round((132+190*p.clear*(1-.45*p.intensity))/16)*16
+const inkCount=p=>round(clamp(p.sounds.length+2,3,6))
+// Which yarn shows at every crossing. Returns an n by n grid of colour numbers.
+function clothFigure(p,method='Marks'){
+ const n=threadCount(p),k=inkCount(p)
+ if(method==='CPPN')return {n,k,ink:neuralInk(p,n,k)}
+ const near=new Float32Array(n*n).fill(9),next=new Float32Array(n*n).fill(9),ink=new Uint8Array(n*n),mod=v=>((v%n)+n)%n
+ const ground=round((k-1)*clamp(p.tone*1.7-.25)),others=Array.from({length:k},(_,i)=>i).filter(i=>i!==ground),second=ground?ground-1:1
+ if(p.waves.length&&p.life*p.clear>.12){
+  const v=new Float32Array(n*n);let power=0
+  for(const [x,y,w] of p.waves){power+=w*w/2;const c=Float32Array.from({length:n},(_,i)=>cos(TAU*i/n));for(let j=0;j<n;j++)for(let i=0;i<n;i++)v[j*n+i]+=w*c[mod(x*i+y*j)]}
+  const cut=Math.sqrt(power)*(1.5-1.9*clamp(p.life*p.clear*1.6))
+  for(let i=0;i<v.length;i++)ink[i]=v[i]>cut?second:ground
+ }else ink.fill(ground)
+ for(const [x,y,dx,dy,w,s] of p.links){
+  const steps=Math.ceil(hypot(dx,dy)*n*1.5),r=max(.8,w*n),R=Math.ceil(r),colour=others[(s+1)%others.length]
+  for(let q=0;q<=steps;q++){const f=q/max(1,steps),cx=(x+dx*f)*n,cy=(y+dy*f)*n;for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++)if(i*i+j*j<=r*r)ink[mod(round(cy)+j)*n+mod(round(cx)+i)]=colour}
+ }
+ for(const [x,y,size,turn,s] of p.marks){
+  const q=p.sounds[s],stretch=1+q.life*q.clear*2.4,a=size*stretch**.62*n,b=size/stretch**.38*n,echo=1+q.life*.9,reach=Math.ceil(min(n*.5,a*1.65*echo)),rings=1+round(q.life*2.4+q.clear*1.4),c=cos(turn),d=sin(turn),cx=x*n,cy=y*n,own=others[s%others.length]
+  const x0=Math.floor(cx),y0=Math.floor(cy)
+  for(let j=-reach;j<reach;j++)for(let i=-reach;i<reach;i++){
+   const ex=x0+i+.5-cx,ey=y0+j+.5-cy,u=(ex*c+ey*d)/a,v=(ey*c-ex*d)/b,r=hypot(u,v);if(r>1.65*echo)continue
+   const angle=(Math.atan2(v,u)/TAU+1)%1*72,g=Math.floor(angle),f=angle-g,edge=1+q.outline[g%72]*(1-f)+q.outline[(g+1)%72]*f,z=r/max(.15,edge),at=mod(y0+j)*n+mod(x0+i)
+   if(z>=near[at]){if(z<next[at])next[at]=z;continue}
+   if(z>echo)continue
+   // Inside, one ring per overtone layer. Outside, held sounds leave thinning echoes.
+   if(z<=1){next[at]=near[at];near[at]=z;ink[at]=others[(others.indexOf(own)+rings-1-Math.floor(min(.999,z)*rings))%others.length]}
+   else if(z*6%1<.62-(z-1)*.45){next[at]=near[at];near[at]=z;ink[at]=own}
+  }
+ }
+ // Fast separate attacks cut a seam between marks that meet. Held notes let them run together.
+ const seam=.2*clamp(p.density*2.2-.35)*clamp(1.15-p.life*2.2)
+ for(let i=0;i<ink.length;i++)if(near[i]<=1.05&&next[i]-near[i]<seam)ink[i]=ground
+ // The loudness curve bends the cloth, and noise lets neighbouring yarns stray into each other.
+ const out=new Uint8Array(n*n),bend=.55*p.dynamics*n*(p.symmetry>2?.35:1),curve=Float32Array.from({length:n},(_,i)=>{const u=i*64/n,g=Math.floor(u),f=u-g;return (p.curve[g]*(1-f)+p.curve[(g+1)%64]*f)*bend}),stray=1.02-.5*(1-p.clear)*(.4+.6*p.intensity)
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+  const g=p.grit[(x*31+y*57+(x*y>>3))%97]>stray*.8?1:0
+  out[y*n+x]=ink[mod(round(y+curve[x])+g)*n+mod(round(x+curve[y])+g*2)]
+ }
+ return {n,ink:out,k}
+}
+function clothColors(state){
+ const light=c=>parseInt(c.slice(1,3),16)*.3+parseInt(c.slice(3,5),16)*.59+parseInt(c.slice(5),16)*.11
+ const all=[...new Set(state.linked?swatchCodes(state,false):state.palette)].sort((a,b)=>light(a)-light(b)),n=state.textile.print?inkCount(state.textile.print):4
+ return Array.from({length:n},(_,i)=>{
+  const at=(all.length-1)*i/(n-1),c=mix(all[Math.floor(at)],all[Math.ceil(at)],at%1)
+  return [1,3,5].map(k=>parseInt(c.slice(k,k+2),16))
+ })
+}
+// Draw one seamless repeat, yarn by yarn. The rhythm of the bar decides which yarn passes over at each crossing.
+function clothTile(field,p,cols,texture,size=1024){
+ const el=document.createElement('canvas');el.width=el.height=size
+ const c=el.getContext('2d'),image=c.createImageData(size,size),px=image.data,depth=texture/100,{n}=field,shift=1+2*round(p.off*3)
+ const plain=p.lift.every(v=>v===p.lift[0]),over=(x,y)=>plain?(x+y)&1:p.lift[(((x+y*shift)%16)+16)%16]
+ for(let y=0;y<size;y++){
+  const v=y*n/size,row=Math.floor(v),fy=v-row
+  for(let x=0;x<size;x++){
+   const u=x*n/size,col=Math.floor(u),fx=u-col,up=over(col,row),across=up?fx:fy,along=up?fy:fx,side=along>.5?1:-1
+   const ends=up?!over(col,row+side):over(col+side,row),dip=ends?(2*abs(along-.5))**3*.4:0,k=1-depth*(.5*(2*abs(across-.5))**2+dip+(up?0:.1))+depth*.12,color=cols[field.ink[row*n+col]],i=(y*size+x)*4
+   px[i]=color[0]*k;px[i+1]=color[1]*k;px[i+2]=color[2]*k;px[i+3]=255
+  }
+ }
+ c.putImageData(image,0,0);return el
+}
+
+let cloth={print:null,look:'',field:null,tile:null},heard=null
+const clothReady=()=>!!s.textile.print
+const listeningNow=()=>s.textile.source==='As it plays'&&heard&&!player.paused
+function updateCloth(){
+ const t=s.textile;if(!t.print)return
+ if(cloth.print!==t.print||cloth.method!==t.method)cloth={print:t.print,method:t.method,field:clothFigure(t.print,t.method),look:'',tile:null}
+ const cols=clothColors(s),size=listeningNow()?640:1024,look=[cols.join(),t.texture,size].join()
+ if(look!==cloth.look){cloth.look=look;cloth.tile=clothTile(cloth.field,t.print,cols,t.texture,size)}
+}
+function layCloth(c,w,h,unit=1){
+ const size=max(40,(110+s.textile.scale*9)*unit),p=c.createPattern(cloth.tile,'repeat')
+ p.setTransform(new DOMMatrix().translate(w/2,h/2).scale(size/cloth.tile.width).translate(-cloth.tile.width/2,-cloth.tile.height/2))
+ c.imageSmoothingQuality='high';c.fillStyle=p;c.fillRect(0,0,w,h)
+}
+function clothCanvas(w=960,h=600){
+ updateCloth();const el=document.createElement('canvas');el.width=w;el.height=h;layCloth(el.getContext('2d'),w,h);return el
+}
+function generateTextile(){
+ if(!buffer)return $('music').click()
+ const t=s.textile;record()
+ if(t.source==='As it plays'){s.textile={...t,print:null};heard={from:player.currentTime,at:player.currentTime};refresh();if(player.paused)toggle();return}
+ const [from,to]=t.source==='Loop selection'&&region?region:[0,buffer.duration],print=readCloth(from,to)
+ if(!print)return toast('Too little sound here to make a cloth')
+ s.textile={...t,print};refresh()
+}
+function setTextile(key,value){record();s.textile={...s.textile,[key]:value};if(key==='source')heard=null;refresh()}
+// While playing, the cloth is read again from everything heard since listening began.
+function hearCloth(t){
+ if(!listeningNow()||page!=='Patterns'||!buffer)return
+ if(t<heard.from)heard={from:t,at:t}
+ if(t-heard.at<.6)return
+ heard.at=t;const print=readCloth(heard.from,t);if(!print)return
+ const first=!s.textile.print;s.textile={...s.textile,print};dirty=true;if(first)refresh();else $('clothFacts').innerHTML=clothFacts()
+}
+function drawTextile(t){
+ const el=$('cloth'),r=min(2,devicePixelRatio),w=el.clientWidth*r,h=el.clientHeight*r;if(!w)return false
+ hearCloth(t);updateCloth();el.width=w;el.height=h
+ if(clothReady())layCloth(el.getContext('2d'),w,h,r)
+ $('clothEmpty').hidden=clothReady()
+ const text=listeningNow()?'Listening · '+format(t-heard.from):clothReady()?s.textile.print.events+' sounds woven':'No cloth yet'
+ $('clothState').textContent=text
+ return false
+}
+const orders=['No symmetry, it keeps changing','Turned, it repeats a little','Mirrored, it repeats','Mirrored both ways, it loops','Fully symmetric, it loops tightly']
+function clothFacts(){
+ const p=s.textile.print;if(!p)return ''
+ const say=(v,words)=>words[min(words.length-1,Math.floor(v*words.length))]
+ if(s.textile.method==='CPPN'){const q=networkOf(p);return [['Network',q.depth+' layers of '+q.width+' neurons'],['Neurons',say(p.clear,['Hard folds and steps','Mixed','Smooth waves'])],['Detail',say((q.fine-1)/3,['Broad shapes','Medium','Fine, from fast music'])],['Edges',say(p.life,['Crisp, from short sounds','Partly blended','Blended by held notes'])],['Order',orders[p.symmetry]]].map(([a,b])=>`<div class="spread"><span>${a}</span><b>${b}</b></div>`).join('')}
+ return [['Marks',p.sounds.length+(p.sounds.length>1?' kinds of sound':' kind of sound')],['Spacing',p.pulse>.25?p.bpm+' BPM, '+say(p.off,['on the beat','syncopated','off the beat']):'Free, no steady beat'],['Cover',say(p.intensity,['Quiet and open','Moderate','Intense and packed'])],['Lines',say(p.life,['Short, separate marks','Some held notes','Long flowing notes'])],['Order',orders[p.symmetry]],['Yarn',say(p.clear,['Coarse, from noisy sound','Medium','Fine, from clear tones'])]].map(([a,b])=>`<div class="spread"><span>${a}</span><b>${b}</b></div>`).join('')
+}
+function textileView(){
+ view.innerHTML=`<canvas id="cloth" aria-label="Cloth generated by the song"></canvas><div class="topbar"><div class="floating" id="clothState"></div><div class="row"><button class="floating square" title="Download one seamless repeat" aria-label="Download one seamless repeat" ${clothReady()?'':'disabled'} onclick="exportCloth()">${icon('export')}</button><button class="primary" ${clothReady()?'':'disabled'} onclick="pin('pattern')">${icon('bookmark')}Save to board</button></div></div>
+ <div class="blank" id="clothEmpty">${icon('Patterns')}<h2>Let the song make its cloth</h2><p>${buffer?s.textile.method==='CPPN'?'The song sets the weights of a small neural network, and the network colours every thread.':'The song’s sounds become the marks, its rhythm places them, and its intensity sets how they fill the cloth.':'Load a recording. Its own sounds, rhythm and intensity make the pattern.'}</p><button class="primary" onclick="generateTextile()">${buffer?'Generate':'Load audio'}</button></div>`
+ $('cloth').onwheel=e=>{e.preventDefault();s.textile.scale=clamp(round(s.textile.scale*Math.exp(-e.deltaY*.001)*10)/10,1,100);const input=$('clothScale').nextElementSibling;input.value=s.textile.scale;$('clothScale').lastChild.textContent=round(s.textile.scale)+'%';trackFill(input);dirty=true}
+}
+function textileBlock(){
+ const t=s.textile
+ return `<div class="block"><div class="spread"><h2>Song cloth</h2><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button></div>
+ <label class="spread">Method<select id="clothMethod" onchange="setTextile('method',this.value)">${Object.entries(textileMethods).map(([k,name])=>`<option value="${k}" ${k===t.method?'selected':''}>${name}</option>`).join('')}</select></label>
+ <label class="spread">Sound<select id="clothSource" onchange="setTextile('source',this.value)">${textileSources.map(x=>`<option ${x===t.source?'selected':''} ${x==='Loop selection'&&!region?'disabled':''}>${x}</option>`).join('')}</select></label>
+ <button class="primary" style="width:100%" onclick="generateTextile()">${t.source==='As it plays'?'Start listening':'Generate from song'}</button><div id="clothFacts">${clothFacts()}</div></div>
+ <div class="block"><div id="clothScaleWrap">${range('Repeat size','s.textile.scale',t.scale,1,100,'%').replace('<label','<label id="clothScale"')}</div>${range('Yarn depth','s.textile.texture',t.texture)}</div>`
+}
+function exportCloth(){updateCloth();const p=cloth.print,size=cloth.field.n*max(6,Math.ceil(2300/cloth.field.n));clothTile(cloth.field,p,clothColors(s),s.textile.texture,size).toBlob(b=>download(b,(s.textile.method==='CPPN'?'cppn':'song')+' cloth repeat.png'))}
+function validPrint(p){
+ if(p===null)return true
+ const unit=v=>Number.isFinite(v)&&v>=0&&v<=1,list=(a,n,ok)=>Array.isArray(a)&&a.length<=n&&a.every(ok),small=v=>Number.isFinite(v)&&abs(v)<=99
+ return !!p&&['intensity','dynamics','tone','clear','life','density','off','pulse','loops'].every(k=>unit(p[k]))&&[0,1,2,3,4].includes(p.symmetry)&&small(p.bpm/10)&&Number.isInteger(p.events)&&
+  p.sounds.length>0&&list(p.sounds,5,q=>q.outline.length===72&&q.outline.every(v=>abs(v)<=1)&&['tone','clear','life','hit'].every(k=>unit(q[k])))&&
+  list(p.marks,1e3*4,m=>m.length===5&&m.every(small)&&m[2]>0&&m[2]<=.5&&!!p.sounds[m[4]])&&list(p.links,960,m=>m.length===6&&m.every(small)&&abs(m[2])<=1&&abs(m[3])<=1&&m[4]>0&&m[4]<=.2&&!!p.sounds[m[5]])&&
+  list(p.waves,48,w=>w.length===3&&w.every(small))&&p.curve.length===64&&p.curve.every(v=>abs(v)<=1)&&p.lift.length===16&&p.lift.every(v=>v===0||v===1)&&p.grit.length===97&&p.grit.every(unit)
+}
+
 const $=id=>document.getElementById(id),clone=structuredClone
 const paths={
 upload:'M12 16V3M7 8l5-5 5 5M4 14v6h16v-6',export:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',dots:'M4 12h.5m7.5 0h.5m7.5 0h.5',down:'m6 9 6 6 6-6',left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7',
@@ -429,9 +930,9 @@ lock:'M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4',save:'M4 3h13l4 4v14H3V3ZM8 3v6h8V3
 const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="'+(['play','pause'].includes(name)?'currentColor':'none')+'" stroke="currentColor" stroke-width="'+(name==='dots'?3:1.65)+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>'
 document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)))
 $('mark').innerHTML=Array.from({length:18},(_,i)=>'<ellipse fill="none" stroke="currentColor" stroke-width=".8" cx="13" rx="9" ry="6" transform="rotate('+i*20+')"/>').join('')
-const defaults=()=>({auto:75,mix:68,solo:false,isolate:false,section:false,lines:[],feelings:[],board:[],map:cornerMap(),palette:presets.Twilight.slice(),preset:'Twilight',linked:false,hue:213,spread:60,sat:100,light:100,scope:'Whole track',song:previewSong(),locks:Array(6).fill(null),genes:{phase:.35,twist:1,density:1,size:1,growth:0},generation:0,brush:{width:3,intensity:70,sensitivity:50,color:'#9571ed',bands:[0,1],behavior:'Ripple'}})
+const defaults=()=>({auto:75,mix:68,solo:false,isolate:false,textile:freshTextile(),lines:[],structure:freeStructure(),feelings:[],board:[],map:cornerMap(),palette:presets.Twilight.slice(),preset:'Twilight',linked:false,hue:213,spread:60,sat:100,light:100,scope:'Whole track',song:previewSong(),locks:Array(6).fill(null),genes:{phase:.35,twist:1,density:1,size:1,growth:0},generation:0,brush:{width:3,intensity:70,sensitivity:50,color:'#9571ed',bands:[0,1],behavior:'Ripple'}})
 const groups=[['All',[0,1,2,3,4,5,6,7]],['Bass',[0,1]],['Mids',[2,3,4,5]],['Highs',[6,7]]]
-const canvasModes=['Live','Genesis','Patterns'],pages=[...canvasModes,'Palette','Board','Compare']
+const canvasModes=['Live','Genesis'],pages=[...canvasModes,'Patterns','Palette','Board','Compare']
 let people=[defaults(),defaults()],names=['Listener A','Listener B'],s=people[0],nameOfProject='Untitled session',mode='Genesis',page='Genesis',tool='Draw',selected=null,cam={x:0,y:0,z:1},past=[],future=[],dirty=true,formOpen=false,timer
 const art=$('art'),ctx=art.getContext('2d'),player=$('player'),wave=$('wave'),settings=$('settings'),modal=$('modal'),body=$('body'),view=$('view')
 const current=()=>s.lines.find(l=>l.id===selected)||s.brush
@@ -441,7 +942,7 @@ function toast(msg){$('toast').textContent=msg;clearTimeout(timer);timer=setTime
 function snapshot(){let {board,...state}=s;return clone(state)}
 function record(){past.push(snapshot());if(past.length>45)past.shift();future=[];dirty=true}
 function undo(d){let a=d<0?past:future;if(!a.length)return;(d<0?future:past).push(snapshot());Object.assign(s,a.pop());selected=null;refresh()}
-function clearArt(){if(!s.lines.length)return;record();s.lines=[];s.isolate=true;selected=null;refresh()}
+function clearArt(){if(!s.lines.length)return;record();s.lines=[];s.structure=freeStructure();s.isolate=true;selected=null;refresh()}
 function switchListener(i=people.indexOf(s)){s=people[i];past=[];future=[];selected=null;refresh()}
 function range(title,key,value,low=0,high=100,suffix='%',step=1){
  return `<label class="spread">${title}<output>${value}${suffix}</output></label><input type="range" aria-label="${title}" min="${low}" max="${high}" step="${step}" value="${value}" onpointerdown="record()" onkeydown="if(event.key.startsWith('Arrow'))record()" oninput="${key}=+this.value;this.previousElementSibling.lastChild.textContent=this.value+'${suffix}';trackFill(this);dirty=true">`
@@ -467,24 +968,25 @@ function threadBlock(){
 function badge(i){return `<span class="badge ${i?'b':''}">${i?'B':'A'}</span>`}
 function refreshSidebar(){
  const who=people.indexOf(s)
+ const cloth=page==='Patterns'
  settings.innerHTML=`<div class="spread block" id="personbar"><button onclick="editing=${who};panel('Listener')" title="Rename listener">${badge(who)}${esc(names[who])}${icon('down')}</button><button class="link" onclick="switchListener(${1-who})">Switch to ${who?'A':'B'}</button></div>
- <div class="block"><div class="spread"><h2>Feeling map</h2><div class="row"><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button><button class="link" title="Describe feelings and edit the map" onclick="panel('Feelings')">${icon('settings')}</button></div></div>
+ ${cloth?textileBlock():`<div class="block"><div class="spread"><h2>Feeling map</h2><div class="row"><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button><button class="link" title="Describe feelings and edit the map" onclick="panel('Feelings')">${icon('settings')}</button></div></div>
  <canvas id="pad" tabindex="0" role="application" aria-label="Feeling map. Click or use arrow keys to mark a feeling at the current time."></canvas><div class="spread"><small id="feelNow"></small><small>${s.feelings.length} ${s.feelings.length===1?'mark':'marks'}</small></div></div>
  <div class="block">${range('Creative autonomy','s.auto',s.auto)}<div class="spread"><h2>Influence</h2><button class="link" aria-pressed="${s.solo}" onclick="edit(()=>s.solo=!s.solo)">${s.solo?'Use feelings':'Audio only'}</button></div>${range('Sound to feeling','s.mix',s.mix)}${range('Detail','s.genes.density',s.genes.density,.2,2,'×',.01)}
- ${mode==='Patterns'?`<label class="spread">Textile source<select onchange="edit(()=>s.section=this.selectedIndex===1)"><option>Whole recording</option><option ${s.section?'selected':''}>Loop selection</option></select></label>`:''}
- <details ${formOpen?'open':''} ontoggle="formOpen=this.open"><summary>Form</summary>${range('Twist','s.genes.twist',s.genes.twist,0,5,'',.01)}${range('Scale','s.genes.size',s.genes.size,.2,3,'×',.01)}${range('Growth','s.genes.growth',s.genes.growth,0,2,'',.01)}</details></div>
+ ${s.lines.length&&s.structure.order?`<div class="spread" style="margin-top:16px"><small>Structure · ${structureName(s.structure)}</small><button class="link" title="Keep the drawn strokes and remove their repeats" onclick="edit(()=>s.structure=freeStructure())">Release</button></div>`:''}
+ <details ${formOpen?'open':''} ontoggle="formOpen=this.open"><summary>Form</summary>${range('Twist','s.genes.twist',s.genes.twist,0,5,'',.01)}${range('Scale','s.genes.size',s.genes.size,.2,3,'×',.01)}${range('Growth','s.genes.growth',s.genes.growth,0,2,'',.01)}</details></div>`}
  <div class="block"><div class="spread"><h2>Palette</h2><button class="link" id="paletteName" onclick="panel('Colors')">${esc(paletteName())} ${icon('down')}</button></div><div class="inks" id="inks">${inksHTML()}</div></div>
  ${page==='Genesis'?threadBlock():''}`
  settings.querySelectorAll('input[type=range]').forEach(trackFill)
- setupPad()
+ if(!cloth)setupPad()
 }
 function refresh(){
  dirty=true
  const canvasPage=canvasModes.includes(page),l=current()
  document.querySelector('nav').innerHTML=pages.map(m=>`<button class="${page===m?'active':''}" ${page===m?'aria-current="page"':''} onclick="workspace('${m}')">${icon(m)}${m==='Live'?'Live Canvas':m}</button>`).join('')
  document.querySelector('main').classList.toggle('wide',page==='Board'||page==='Compare')
- $('stage').hidden=!canvasPage;view.hidden=canvasPage
- $('info').textContent=(mode==='Live'?'Live Canvas':mode)+'  ·  Gen '+String(s.generation).padStart(2,'0')
+ $('stage').hidden=!canvasPage;view.hidden=canvasPage;view.classList.toggle('cloth',page==='Patterns')
+ $('info').textContent=(mode==='Live'?'Live Canvas':mode)+'  ·  Gen '+String(s.generation).padStart(2,'0')+(s.lines.length&&s.structure.order?'  ·  '+structureName(s.structure):'')
  const same=b=>b.length===l.bands.length&&b.every(i=>l.bands.includes(i))
  $('quick').hidden=page!=='Genesis'
  $('quick').innerHTML=groups.map(([n,b],i)=>`<button class="${same(b)?'active':''}" onclick="edit(()=>current().bands=groups[${i}][1].slice())">${n}<i></i></button>`).join('')+`<i class="sep"></i><button title="Thread settings" onclick="$('threadBlock').scrollIntoView({behavior:'smooth'})">Threads · ${s.lines.length}</button><button title="Show only drawn threads" aria-label="Show only drawn threads" aria-pressed="${s.isolate}" class="${s.isolate?'active':''}" onclick="edit(()=>s.isolate=!s.isolate)">${icon('eye')}</button>`
@@ -507,7 +1009,9 @@ art.onpointerdown=e=>{
  if(drag)return
  const p=point(e)
  if(tool==='Select'){
-  selected=s.lines.slice().reverse().find(l=>l.points.some((a,i)=>distance(p,a,l.points[i+1]||(l.closed?l.points[0]:a))<l.width/2+8/unit()/cam.z))?.id
+  // A click on any repeat selects the stroke it came from.
+  const spots=copies(s.structure).map(c=>unmap(p,c.m))
+  selected=s.lines.slice().reverse().find(l=>spots.some(p=>l.points.some((a,i)=>distance(p,a,l.points[i+1]||(l.closed?l.points[0]:a))<l.width/2+8/unit()/cam.z)))?.id
   refresh();return
  }
  art.setPointerCapture(e.pointerId);drag={p,start:e.timeStamp,id:e.pointerId}
@@ -521,7 +1025,8 @@ function move(e){
  if(tool==='Pan'){cam.x+=dx;cam.y+=dy}
  if(tool==='Cut'){
   let radius=10/unit()/cam.z,n=max(1,Math.ceil(hypot(dx,dy)/radius))
-  for(let i=1;i<=n;i++)s.lines=s.lines.flatMap(l=>cut(l,{x:drag.p.x+dx*i/n,y:drag.p.y+dy*i/n},radius+l.width/2))
+  const placed=copies(s.structure)
+  for(let i=1;i<=n;i++)for(const c of placed){const spot=unmap({x:drag.p.x+dx*i/n,y:drag.p.y+dy*i/n},c.m);s.lines=s.lines.flatMap(l=>cut(l,spot,radius+l.width/2))}
  }
  if(drag.line){
   const l=drag.line,last=l.points.at(-1),elapsed=e.timeStamp-drag.start
@@ -611,15 +1116,16 @@ function draw(){
    const now=buffer?songColor(s,feature(t)):swatchCodes(s)[0]
    $('now').firstChild.style.background=now;$('now').lastChild.textContent=now.toUpperCase();$('sweep').style.left=(buffer?100*t/buffer.duration:0)+'%'
   }
-  if($('pad').clientWidth)drawMap($('pad'),s,t)
+  const busy=page==='Patterns'&&drawTextile(t)
+  if($('pad')?.clientWidth)drawMap($('pad'),s,t)
   if(s.linked)inkPalette(s,t).forEach((c,i)=>{const b=$('inks').children[i];if(b)b.style.background=c})
-  const feel=emotion(s,t);$('feelNow').textContent=feel?feel.label:'Click, or drag while playing'
+  const feel=emotion(s,t);if($('feelNow'))$('feelNow').textContent=feel?feel.label:'Click, or drag while playing'
   drawWave(t)
   const a=analyze(t)
   document.querySelectorAll('.band i').forEach((el,i)=>el.style.width=a.bins[i]*100+'%')
   drawMeters(a)
   $('stats').textContent=buffer?'RMS '+a.rms.toFixed(3)+' · '+round(a.centroid)+' Hz':'Ready'
-  previousTime=t;dirty=false
+  previousTime=t;dirty=busy
  }
 }
 function frame(){draw();requestAnimationFrame(frame)}
@@ -650,14 +1156,14 @@ function setupPad(){
   refresh();$('pad').focus()
  }
 }
-function showView(){({Palette:paletteView,Board:boardView,Compare:compareView})[page]()}
+function showView(){({Patterns:textileView,Palette:paletteView,Board:boardView,Compare:compareView})[page]()}
 async function copyCode(code){try{await navigator.clipboard.writeText(code);toast('Copied '+code)}catch{window.prompt('Copy color',code)}}
 const rgb=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16))
 const fine=t=>format(t)+'.'+Math.floor(t%1*10)
 
 function dock(id,label,value,max,unit){return `<div><label class="spread">${label}<output>${value}${unit}</output></label><input id="${id}" aria-label="${label}" type="range" max="${max}" value="${value}" onpointerdown="record()" onkeydown="if(event.key.startsWith('Arrow'))record()" oninput="this.previousElementSibling.lastChild.textContent=this.value+'${unit}';tunePalette('${id}',+this.value)"></div>`}
 function paletteView(){
- view.innerHTML=`<div class="spread head"><h1>Song Palette</h1><div class="row"><button class="edge" onclick="paletteCanvas().toBlob(b=>download(b,'palette.png'))">${icon('export')}Save PNG</button><button class="edge" onclick="json({palette:swatchCodes(s),hue:s.hue,range:s.spread},'palette.json')">Export JSON</button><button class="primary" onclick="pin(true)">${icon('bookmark')}Save to board</button></div></div>
+ view.innerHTML=`<div class="spread head"><h1>Song Palette</h1><div class="row"><button class="edge" onclick="paletteCanvas().toBlob(b=>download(b,'palette.png'))">${icon('export')}Save PNG</button><button class="edge" onclick="json({palette:swatchCodes(s),hue:s.hue,range:s.spread},'palette.json')">Export JSON</button><button class="primary" onclick="pin('palette')">${icon('bookmark')}Save to board</button></div></div>
  <p>${buffer?'Six moments chosen by brightness, bass and level. Select a color to hear its moment, or copy its code.':'Load audio to sample its colors. Until then, the swatches preview your hue settings.'}</p>
  <div id="samples"></div>
  <div class="spread timeTitle"><h2>Color through time</h2><button id="now" title="Copy current HEX" onclick="copyCode(this.lastChild.textContent)"><i></i><span></span></button></div>
@@ -710,12 +1216,12 @@ function paletteCanvas(){
 }
 
 function strip(colors){return colors.map(c=>`<button style="background:${c}" title="Copy ${c.toUpperCase()}" aria-label="Copy ${c.toUpperCase()}" onclick="copyCode('${c.toUpperCase()}')"></button>`).join('')}
-const cardTitle=item=>item.kind==='palette'?'Song palette':item.mode==='Live'?'Live Canvas':item.mode
+const cardTitle=item=>item.kind==='palette'?'Song palette':item.kind==='pattern'?(item.state.textile.method==='CPPN'?'CPPN cloth':'Song cloth'):item.mode==='Live'?'Live Canvas':item.mode
 function boardView(){
  const n=s.board.length
  view.innerHTML=`<div class="spread head"><h1>Inspiration Board</h1><button class="edge" ${n?'':'disabled'} onclick="exportBoard()">${icon('export')}Export board</button></div>
  <p>${esc(names[people.indexOf(s)])} · ${n} saved ${n===1?'study':'studies'} · Save your project to keep this board. Click a color to copy its hex code.</p>
- <div id="cards">${n?s.board.map((item,i)=>`<article class="card"><img src="${item.image}" alt="${cardTitle(item)} at ${format(item.time)}"><div class="strip">${strip(item.ink||item.state.palette)}</div><div class="meta"><h2>${cardTitle(item)}</h2><small>${format(item.time)} · ${esc(item.audio||'No audio')}</small><textarea rows="2" maxlength="400" aria-label="Design note" placeholder="Add a design note…" oninput="s.board[${i}].note=this.value">${esc(item.note)}</textarea><div class="row"><button class="edge" onclick="restore(${i})">Revisit</button><button title="Move earlier" ${i?'':'disabled'} onclick="moveCard(${i},-1)">${icon('left')}</button><button title="Move later" ${i<n-1?'':'disabled'} onclick="moveCard(${i},1)">${icon('right')}</button><button title="Download image" onclick="downloadCard(${i})">${icon('export')}</button><button title="Remove study" onclick="editing=${i};panel('Remove study')">${icon('trash')}</button></div></div></article>`).join(''):`<div class="blank">${icon('Board')}<h2>Collect a moment</h2><p>Choose Save to board on any canvas or on the Palette page to keep an image, its colors and its time in the song.</p><button class="primary" onclick="workspace('Genesis')">Open Genesis</button></div>`}</div>`
+ <div id="cards">${n?s.board.map((item,i)=>`<article class="card"><img class="${item.kind==='pattern'?'cloth':''}" src="${item.image}" alt="${cardTitle(item)} at ${format(item.time)}"><div class="strip">${strip(item.ink||item.state.palette)}</div><div class="meta"><h2>${cardTitle(item)}</h2><small>${format(item.time)} · ${esc(item.audio||'No audio')}</small><textarea rows="2" maxlength="400" aria-label="Design note" placeholder="Add a design note…" oninput="s.board[${i}].note=this.value">${esc(item.note)}</textarea><div class="row"><button class="edge" onclick="restore(${i})">Revisit</button><button title="Move earlier" ${i?'':'disabled'} onclick="moveCard(${i},-1)">${icon('left')}</button><button title="Move later" ${i<n-1?'':'disabled'} onclick="moveCard(${i},1)">${icon('right')}</button><button title="Download image" onclick="downloadCard(${i})">${icon('export')}</button><button title="Remove study" onclick="editing=${i};panel('Remove study')">${icon('trash')}</button></div></div></article>`).join(''):`<div class="blank">${icon('Board')}<h2>Collect a moment</h2><p>Choose Save to board on any canvas or on the Palette page to keep an image, its colors and its time in the song.</p><button class="primary" onclick="workspace('Genesis')">Open Genesis</button></div>`}</div>`
 }
 function moveCard(i,d){[s.board[i],s.board[i+d]]=[s.board[i+d],s.board[i]];boardView()}
 function loadImage(src){return new Promise((done,fail)=>{const im=new Image();im.onload=()=>done(im);im.onerror=fail;im.src=src})}
@@ -771,7 +1277,7 @@ function comparisonCanvas(){
  return el
 }
 
-let pending,variants=[],picks=[],mutation=55,atTime=0
+let pending,variants=[],picks=[],mutation=55,evolveTurn=0,atTime=0
 const hex=c=>/^#[a-f0-9]{6}$/i.test(c)
 function render(state,w=620,h=360,t=atTime,m=mode,camera=cam,transparent=false){
  const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h
@@ -781,35 +1287,42 @@ function download(blob,file){
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nameOfProject+' '+file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 function json(data,file='project.json'){download(new Blob([JSON.stringify(data)],{type:'application/json'}),file)}
-function pin(palette=false){
- const t=player.currentTime,source=palette?paletteCanvas():render(s,960,600,t)
+function pin(kind='art'){
+ const t=player.currentTime,palette=kind==='palette',source=palette?paletteCanvas():kind==='pattern'?clothCanvas():render(s,960,600,t)
  let canvas=source
  if(palette){canvas=document.createElement('canvas');canvas.width=960;canvas.height=585;canvas.getContext('2d').drawImage(source,0,0,960,585)}
- s.board.unshift({kind:palette?'palette':'art',state:snapshot(),time:t,mode,cam:clone(cam),image:canvas.toDataURL('image/webp',.92),ink:palette?swatchCodes(s):visibleInks(s,t),note:'',audio:audioName})
+ s.board.unshift({kind,state:snapshot(),time:t,mode,cam:clone(cam),image:canvas.toDataURL('image/webp',.92),ink:palette?swatchCodes(s):kind==='pattern'?clothColors(s).map(c=>'#'+c.map(v=>round(v).toString(16).padStart(2,'0')).join('')):visibleInks(s,t),note:'',audio:audioName})
  toast('Saved to Inspiration Board · '+format(t))
 }
 function restore(i){
- const item=s.board[i];record();Object.assign(s,{section:false},clone(item.state));cam=clone(item.cam);zoom(1);seek(item.time);workspace(item.mode)
+ const item=s.board[i];record();Object.assign(s,clone(item.state));cam=clone(item.cam);zoom(1);seek(item.time);workspace(item.mode)
  if(item.kind==='palette')workspace('Palette')
+ if(item.kind==='pattern')workspace('Patterns')
  toast(item.audio&&item.audio!==audioName?'Load '+item.audio+' for the original sound':'Study restored')
 }
+// With a drawing, each option is a more ordered version of it. Without one, the woven form varies.
 function variantsFor(){
- picks=[];const amount=mutation/100
- variants=Array.from({length:4},(_,i)=>{
+ picks=[];const amount=mutation/100,drawing=s.lines.length>0
+ variants=drawing?structureOptions(s,evolveTurn).map(v=>({...v,state:structured(s,v.q,amount)})):Array.from({length:4},(_,i)=>{
   const g={...s.genes},rnd=()=>Math.random()*2-1
   g.phase+=amount*(i+1)*1.8;g.twist=clamp(g.twist+amount*rnd()*3,0,5)
   g.density=clamp(g.density+amount*rnd(),.2,2);g.size=clamp(g.size+amount*rnd()*.6,.2,3)
-  g.growth=clamp(g.growth+amount*(.4+i*.48+rnd()*.3),0,2)
-  return g
+  return {name:'Variation '+(i+1),note:'',state:{...s,genes:g}}
  })
- body.innerHTML=`<div class="spread"><label style="flex:1">Mutation <output>${mutation}%</output><input type="range" value="${mutation}" oninput="mutation=+this.value;this.previousElementSibling.value=mutation+'%';trackFill(this)" onchange="variantsFor()"></label><button class="edge" onclick="variantsFor()">Regenerate</button></div>
- <div class="variants">${variants.map((g,i)=>`<button class="variant" aria-pressed="false" onclick="pick(this,${i})"><img alt="" src="${render({...s,genes:g}).toDataURL()}"><span>Variation ${i+1}</span></button>`).join('')}</div><div class="spread"><p>Select one variation or blend several.</p><button class="primary" id="apply" disabled onclick="applyVariation()">Apply generation</button></div>`
+ const label=drawing?'Structure':'Mutation'
+ body.innerHTML=`<div class="spread"><label style="flex:1">${label} <output>${mutation}%</output><input type="range" aria-label="${label}" value="${mutation}" oninput="mutation=+this.value;this.previousElementSibling.value=mutation+'%';trackFill(this)" onchange="variantsFor()"></label><button class="edge" onclick="evolveTurn++;variantsFor()">${drawing?'Other options':'Regenerate'}</button></div>
+ <div class="variants">${variants.map((v,i)=>`<button class="variant" aria-pressed="false" onclick="pick(this,${i})"><img alt="" src="${render(v.state,620,360,atTime,mode,{x:0,y:0,z:1}).toDataURL()}"><span>${v.name}${v.note?`<small>${v.note}</small>`:''}</span></button>`).join('')}</div><div class="spread"><p>${drawing?'Each option tidies your drawing and keeps its strokes. Pick one, or several to combine them.':'Select one variation or blend several.'}</p><button class="primary" id="apply" disabled onclick="applyVariation()">Apply generation</button></div>`
  trackFill(body.querySelector('input'))
 }
 function pick(btn,i){btn.setAttribute('aria-pressed',btn.classList.toggle('selected'));picks=picks.includes(i)?picks.filter(v=>v!==i):picks.concat(i);$('apply').disabled=!picks.length}
 function applyVariation(){
- record();for(const key in s.genes)s.genes[key]=picks.reduce((v,i)=>v+variants[i][key],0)/picks.length
- s.generation++;modal.close();refresh()
+ record()
+ const chosen=picks.map(i=>variants[i])
+ if(s.lines.length){
+  const {lines,structure,genes}=chosen.length>1?structured(s,blendStructure(chosen.map(v=>v.q)),mutation/100):chosen[0].state
+  Object.assign(s,clone({lines,structure,genes}));cam={x:0,y:0,z:1};zoom(1)
+ }else for(const key in s.genes)s.genes[key]=chosen.reduce((v,x)=>v+x.state.genes[key],0)/chosen.length
+ selected=null;s.generation++;modal.close();refresh()
 }
 function slider(id,label,value,max=100,min=0){return `<label>${label} <output>${value}</output><input id="${id}" type="range" min="${min}" max="${max}" value="${value}" oninput="this.previousElementSibling.value=this.value;trackFill(this)"></label>`}
 let editing=0
@@ -826,7 +1339,8 @@ function panel(m){
  atTime=player.currentTime;$('heading').textContent=m
  if(!modal.open)modal.showModal()
  if(m==='Evolve'){
-  if(!s.auto||(s.isolate&&(!s.lines.length||mode==='Live'))){body.innerHTML='<p>Raise creative autonomy, then draw a thread or turn off isolation to evolve a visible form.</p>';return}
+  evolveTurn=0
+  if(!s.lines.length&&(!s.auto||s.isolate)){body.innerHTML='<p>Draw a thread in Genesis to evolve it, or turn off isolation and raise creative autonomy to evolve the woven form.</p>';return}
   variantsFor()
  }
  if(m==='Colors')body.innerHTML=`<p>Use the song’s own colors, pick a preset, or edit any swatch.</p><div><button class="option ${s.linked?'active':''}" onclick="modal.close();edit(()=>s.linked=true);workspace('Palette')"><span>Song colors</span>${swatchCodes(s).map(c=>`<i style="background:${c}"></i>`).join('')}</button>${Object.entries(presets).map(([n,a])=>`<button class="option ${!s.linked&&s.preset===n?'active':''}" onclick="setPreset('${n}')"><span>${n}</span>${a.map(c=>`<i style="background:${c}"></i>`).join('')}</button>`).join('')}</div>${s.linked?'':`<h3>${esc(s.preset)} swatches</h3><div class="row">${s.palette.map((c,i)=>`<input type="color" aria-label="Color ${i+1}" value="${c}" onchange="setSwatch(${i},this.value)">`).join('')}</div>`}`
@@ -857,12 +1371,14 @@ function exportArt(){
  output.toBlob(blob=>{if(blob)download(blob,'artwork.png');else alert('Try a smaller export size.')})
  modal.close()
 }
-function saveProject(){json({version:14,name:nameOfProject,people,names,active:people.indexOf(s),mode,cam,audio:audioName||pending?.audio||'',time:buffer?player.currentTime:pending?.time||0,region:region||pending?.region||null,repeat})}
+const appVersion=17
+function saveProject(){json({version:appVersion,name:nameOfProject,people,names,active:people.indexOf(s),mode,cam,audio:audioName||pending?.audio||'',time:buffer?player.currentTime:pending?.time||0,region:region||pending?.region||null,repeat})}
 // Fill fields added since a project was saved. Unknown fields are dropped.
 function upgrade(v){
  const base=defaults()
  for(const key of Object.keys(v))if(!Object.hasOwn(base,key))delete v[key]
  for(const key in base)if(!Object.hasOwn(v,key))v[key]=base[key]
+ if(v.textile&&!Object.hasOwn(v.textile,'method'))v.textile.method=base.textile.method
  if(!v.preset||!Object.hasOwn(presets,v.preset)||presets[v.preset].join()!==v.palette.join())v.preset='Custom'
  v.locks=Array.from({length:6},(_,i)=>hex(v.locks[i])?v.locks[i]:null)
  return v
@@ -874,18 +1390,20 @@ function validProject(p){
  function state(v){
   return [v.auto,v.mix,v.hue,v.spread,v.sat,v.light].every(num)&&v.palette.length>1&&v.palette.length<=12&&v.palette.every(hex)&&num(v.generation)&&thread(v.brush)&&
    ['Whole track','Selection','This moment'].includes(v.scope)&&v.song.length===6&&v.song.every(d=>[d.t,d.tone,d.bass,d.level,d.off].every(num))&&
+   [v.structure.order,v.structure.scale,v.structure.dx,v.structure.dy].every(num)&&v.structure.scale>0&&['','x','y'].includes(v.structure.mirror)&&Number.isInteger(v.structure.fold)&&v.structure.fold>0&&v.structure.fold<=12&&Number.isInteger(v.structure.echo)&&v.structure.echo>=0&&v.structure.echo<=8&&
+   !!textileMethods[v.textile.method]&&textileSources.includes(v.textile.source)&&[v.textile.scale,v.textile.texture].every(num)&&validPrint(v.textile.print)&&
    v.map.length>0&&v.map.length<=32&&v.map.every(n=>text(n.name)&&hex(n.ink)&&[n.x,n.y,n.tension].every(num))&&
    Object.keys(defaults().genes).every(k=>num(v.genes[k]))&&v.genes.density>0&&v.genes.density<=2&&
    v.lines.every(l=>/^[\w-]+$/.test(l.id)&&thread(l)&&l.points.length&&l.points.every(pt=>[pt.x,pt.y,pt.angle,pt.speed,pt.pressure,pt.curve].every(num)))&&
    v.feelings.every(e=>hex(e.color)&&[e.time,e.intensity,e.valence,e.tension,e.energy].every(num))
  }
- return p.version===14&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
+ return [14,16,appVersion].includes(p.version)&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
 }
-// Projects from the standalone Genesis V14 page share the version number but not the schema.
+// Projects from the standalone Genesis V14 page also say version 14 but use another schema.
 // Artwork genes, gravity wells and saved cards have no equivalent here and are left out.
 function fromGenesis(d){
  const active=d.scene.take===1?1:0
- return {version:14,name:'Genesis threads',names:d.labels,active,mode:'Genesis',cam:{x:0,y:0,z:1},audio:'',time:d.scene.pos,region:null,repeat:false,
+ return {version:appVersion,name:'Genesis threads',names:d.labels,active,mode:'Genesis',cam:{x:0,y:0,z:1},audio:'',time:d.scene.pos,region:null,repeat:false,
   people:d.sessions.map((session,i)=>{
    const q=i===active?d.scene:session,g=q.gen,v=defaults()
    const corners=q.words.map(([name,ink],k)=>({...cornerMap()[k],name,ink}))
@@ -911,6 +1429,8 @@ function fromGenesis(d){
 }
 function loadProject(p,one,slot=people.indexOf(s)){
  if(p.sessions&&p.scene)p=fromGenesis(p)
+ // The old Patterns view was a Genesis form, so its saved views reopen there.
+ for(const x of [p,...p.people.flatMap(q=>q.board)])if(x.mode==='Patterns')x.mode='Genesis'
  for(const listener of p.people){upgrade(listener);for(const item of listener.board)upgrade(item.state)}
  if(!validProject(p))throw Error('Invalid project')
  const keepAudio=buffer&&(!p.audio||p.audio===audioName)
