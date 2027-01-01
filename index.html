@@ -1,4 +1,4 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sonicform V17</title>
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sonicform V18</title>
 <style>/* Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -98,7 +98,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
 :root{color-scheme:dark;--paper:#15151a;--base:#101014;--line:#303036;--light:#aaa9b6;--ink:#f8f7fc;--accent:#c8b4ff;--panel:clamp(290px,23vw,354px);--head:72px;--foot:105px}
 body{margin:0;height:100dvh;overflow:hidden;display:grid;grid-template-rows:var(--head) minmax(0,1fr) var(--foot);background:var(--base);color:var(--ink);font:14px Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 header,footer,.row,.spread,button,nav,.brand,.bar,#volumeBox,#signal{display:flex;align-items:center}.spread{justify-content:space-between;gap:10px}.row{gap:8px}
-button,input,textarea,select{font:inherit;color:inherit}button{background:none;border:0;justify-content:center;cursor:pointer;gap:8px;font-size:13px;border-radius:9px;padding:9px 12px;transition:background .16s,color .16s;white-space:nowrap}
+button,input,textarea{font:inherit;color:inherit}button{background:none;border:0;justify-content:center;cursor:pointer;gap:8px;font-size:13px;border-radius:9px;padding:9px 12px;transition:background .16s,color .16s;white-space:nowrap}
 button:disabled{opacity:.36;cursor:default}button:not(:disabled):hover{background-color:#ffffff10;color:white}:is(button,[tabindex],summary,a):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 svg{display:block;width:18px;height:18px;flex:none}h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:-1px}h2{font-size:16px;letter-spacing:-.36px}h3{font-size:14px;letter-spacing:-.2px}p{font-size:13px;line-height:1.65;color:var(--light)}small{display:block;color:var(--light);font-size:12px}
 header,footer{background:var(--paper);padding:0 2vw;justify-content:space-between}header{border-bottom:1px solid var(--line);gap:10px}
@@ -113,18 +113,18 @@ main{display:grid;grid-template-columns:minmax(0,1fr) var(--panel);min-height:0}
 #quick{position:absolute;top:24px;left:47%;transform:translateX(-50%)}#quick button{position:relative}#quick button i{position:absolute;bottom:2px;left:12%;width:76%;height:2px;background:#bfa3ff;transform:scaleX(0);transform-origin:left}
 #genbar{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:9px;pointer-events:none}#tools{pointer-events:auto;border-radius:14px;padding:5px;gap:3px}#tools .primary{color:#24183c;background:#d2c1ff}#tip{font-size:12px;color:#cac4da;text-shadow:0 1px 5px #000;white-space:nowrap}
 #signal{gap:10px;color:#b6b3c4;font-size:12px;font-variant-numeric:tabular-nums}#meters{width:36px;height:21px}#scale{min-width:56px;font-variant-numeric:tabular-nums}
-#stage:fullscreen :is(.topbar,.bottom,#genbar,#quick){opacity:0;transition:opacity .2s}#stage:fullscreen:hover :is(.topbar,.bottom,#genbar,#quick){opacity:1}
+@media(hover:hover){#stage:fullscreen :is(.topbar,.bottom,#genbar,#quick){opacity:0;transition:opacity .2s}#stage:fullscreen:is(:hover,:focus-within) :is(.topbar,.bottom,#genbar,#quick){opacity:1}}
 aside,#view{overflow:auto;scrollbar-width:thin;scrollbar-color:#37363e transparent}aside{background:var(--paper);border-left:1px solid var(--line)}
 .block{padding:clamp(14px,2vh,23px) clamp(19px,1.75vw,28px);border-bottom:1px solid var(--line)}#personbar{padding-block:13px;background:#1d1c24}#personbar button{padding:4px 0;font-size:12px}aside h2{min-width:0}aside svg{width:16px;height:16px}
 .badge{font-size:12px;display:inline-flex;flex:none;align-items:center;justify-content:center;border-radius:50%;width:25px;height:25px;background:#433660;color:#e1cdff;font-weight:700}.badge.b{background:#184442;color:#87e4d6}
 #pad{display:block;width:100%;height:clamp(150px,22vh,240px);margin:14px 0 10px;border-radius:14px;touch-action:none;cursor:crosshair}
 aside label.spread{font-size:12.5px;color:#c6c4ce;margin:15px 0 7px}aside label.spread:first-child{margin-top:0}output{color:var(--accent);font-variant-numeric:tabular-nums}
-input[type=range]{display:block;appearance:none;background:linear-gradient(to right,var(--accent) var(--pct),#38373f var(--pct));height:4px;width:100%;border-radius:12px;cursor:pointer;margin:10px 0 7px;border:0;padding:0}input[type=range]::-webkit-slider-thumb{appearance:none;width:13px;height:13px;background:#f2edff;border-radius:50%;box-shadow:0 0 0 2px #1a18234d}input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
+input[type=range]{display:block;appearance:none;background:linear-gradient(to right,var(--accent) var(--pct),#38373f var(--pct));height:4px;width:100%;border-radius:12px;cursor:pointer;margin:10px 0 7px;border:0;padding:0}input[type=range]::-webkit-slider-thumb{appearance:none;width:19px;height:19px;background:#f2edff;border-radius:50%;box-shadow:0 0 0 2px #1a18234d}input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
 .inks{display:flex;gap:5px;margin-top:14px}.inks button{height:39px;flex:1;min-width:0;padding:0;border-radius:6px;border:1px solid #ffffff15}.inks button:hover,.rail button:hover{outline:1px solid white}.inks .chosen{outline:2px solid white;outline-offset:2px}
 .inks.thread button,.inks.thread input{height:28px;width:auto;flex:1;padding:0;border-radius:6px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.band{position:relative;overflow:hidden;display:block;text-align:left;border:1px solid #31313a;padding:8px 10px;font-size:12px}.band small{font-size:10.5px;margin-top:3px}.band i{display:block;height:2px;position:absolute;left:0;bottom:0;background:var(--accent)}.band.active{background:#b59aff24;border-color:#7d66b3;color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.band{position:relative;overflow:hidden;display:block;text-align:left;border:1px solid #31313a;padding:8px 10px;font-size:12px}.band small{font-size:11.5px;margin-top:3px}.band i{display:block;height:2px;position:absolute;left:0;bottom:0;background:var(--accent)}.band.active{background:#b59aff24;border-color:#7d66b3;color:var(--accent)}
 summary{cursor:pointer;font-weight:600;color:var(--ink)}
-input:not([type=range],[type=checkbox]),textarea,select{min-width:0;width:100%;padding:10px;border-radius:8px;border:1px solid #3d3d49;background:#101015}input[type=color]{width:44px;flex:none;padding:2px;height:40px;cursor:pointer}aside select,#view select{width:auto;font-size:12px;padding:8px 10px}textarea{resize:vertical;min-height:55px;font-size:13px}
+input:not([type=range],[type=checkbox]),textarea{min-width:0;width:100%;padding:10px;border-radius:8px;border:1px solid #3d3d49;background:#101015}input[type=color]{width:44px;flex:none;padding:2px;height:40px;cursor:pointer}textarea{resize:vertical;min-height:55px;font-size:13px}
 footer{border-top:1px solid var(--line);gap:clamp(16px,2.4vw,42px)}#track{width:clamp(170px,17vw,275px);justify-content:flex-start;gap:13px;padding:0;text-align:left;background:none!important}#track span{min-width:0}#track :is(b,small){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#track small{margin-top:6px}#cover{border-radius:9px;width:55px;height:55px;flex:none}
 .transport{gap:4px}.transport button:not(#play){padding:8px;color:#cccbd5}.transport .active{color:var(--accent)!important;background:#b59aff24}#play{width:46px;height:46px;border-radius:50%;padding:0;margin:0 5px}#play svg{width:22px;height:22px}
 #seek{flex:1;min-width:0}#wave{display:block;width:100%;height:45px;touch-action:none;cursor:crosshair}#seek .spread{font-size:11px;color:var(--light);font-variant-numeric:tabular-nums;margin-top:4px}#seek button{padding:1px 0;font-size:11px}#volumeBox{gap:9px;color:#cccbd5}#volume{width:7vw;max-width:110px}
@@ -144,31 +144,68 @@ dialog{width:min(480px,94vw);color:var(--ink);background:#1b1b23;border:1px soli
 .variants{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.variant{display:block;text-align:left;border:2px solid transparent;padding:0;background:#13131b;overflow:hidden}.variant.selected{border-color:var(--accent)}.variant img{display:block;width:100%;height:clamp(93px,22vh,245px);object-fit:contain;background:#07070e}.variant span{display:block;padding:9px 11px}
 #toast{position:fixed;z-index:30;bottom:calc(var(--foot) + 16px);left:50%;transform:translateX(-50%);max-width:90vw;border:1px solid #454357;border-radius:10px;padding:12px 18px;background:#24212e;box-shadow:0 4px 18px #0008;font-size:13px;pointer-events:none}#toast:empty{display:none}
 @media(max-height:820px){:root{--head:62px;--foot:90px}#pad{height:clamp(128px,21vh,180px)}.inks button{height:32px}}
-@media(max-width:1280px){.bottom{bottom:80px}#stats{display:none}#tip{display:none}.brand small{display:none}nav button{padding:0 7px;font-size:12px}#quick{top:76px;left:50%}}
-@media(max-width:1020px){nav button svg,#volumeBox{display:none}.brand{font-size:17px}#tools button{padding:9px;font-size:12px}#tools button:not(.primary) svg:not(:only-child){display:none}.pairStage,#twins .pairTitle{grid-template-columns:1fr}#track{width:150px}}
-@media(max-width:760px){:root{--head:100px;--foot:112px}body{height:auto;min-height:100dvh;overflow:auto;display:block;padding-bottom:var(--foot)}header{height:var(--head);flex-wrap:wrap;padding:8px 14px 0;gap:0}nav{order:3;flex:1 1 100%;height:42px;justify-content:space-between;gap:0}nav button{font-size:11px;padding:0 3px}
-main,main.wide{display:block}#stage{height:clamp(415px,58dvh,640px)}aside{border-left:0}#view{min-height:45dvh;padding:18px 16px}.topbar,.bottom{left:12px;right:12px}.topbar{top:12px}#quick{top:62px}#quick button{padding:7px 8px;font-size:12px}#genbar{bottom:12px}#tools{gap:0}#tools i.sep{display:none}#tools button{padding:9px 6px;font-size:11px;gap:4px}#info{font-size:11px;padding:9px}
-footer{position:fixed;inset:auto 0 0;height:var(--foot);flex-wrap:wrap;padding:8px 14px;gap:2px;z-index:10}#seek{order:-1;flex:1 1 100%}#wave{height:28px}#cover,#play{width:37px;height:37px}#track{width:42%}#samples{grid-template-columns:repeat(3,1fr)}.chip .swatch{height:92px}.chip .rgb{font-size:10px}#hueDock{gap:8px 16px}#twins{grid-template-columns:1fr}.pairStage{grid-template-columns:1fr 1fr}.boardStrip{grid-template-columns:1fr 1fr}}
+@media(max-width:1280px){.bottom{bottom:96px}#stats,#tip,.brand small{display:none}nav button{padding:0 7px;font-size:12px}#quick{top:80px;left:50%}}
 aside .spread:has(>h2):not(:first-child){margin-top:20px}aside details{margin-top:16px}aside small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .variant small{margin-top:3px}
 #clothFacts .spread{padding:7px 0;border-top:1px solid var(--line);font-size:12px;gap:12px}#clothFacts b{font-weight:500;text-align:right}#clothFacts{margin-top:14px}#clothFacts:empty{display:none}
 #view.cloth{padding:0;position:relative;overflow:hidden;background:#07070e}#cloth{position:absolute;inset:0;width:100%;height:100%}#view .blank#clothEmpty{position:absolute;inset:0;margin:auto;height:max-content;padding:20px}
-aside .pair{margin-top:16px}.pair button{flex:1}
-@media(max-width:760px){#view.cloth{height:58dvh}}
+/* Button groups. Every option is visible and the chosen one is filled, outlined and announced. */
+.choices{margin:15px 0 4px;font-size:12.5px;color:#c6c4ce}.choices>span{display:block;margin-bottom:8px}.choices>div{display:flex;flex-wrap:wrap;gap:6px}.choices button{flex:1 1 auto;min-height:38px;border:1px solid #3d3d49;background:#1b1b22;color:var(--ink)}.choices button.active{background:#b59aff33;border-color:var(--accent);color:#e6dbff;font-weight:600}
+.block>.choices:first-of-type{margin-top:14px}#view .choices{margin:0}#body .choices{margin:0}
+#personbar{display:flex;gap:8px;align-items:stretch}#personbar .people{display:flex;flex:1;min-width:0;gap:6px}#personbar button{padding:7px 9px;border:1px solid transparent}#personbar .people button{flex:1 1 0;min-width:0;justify-content:flex-start;border-color:#35343f}#personbar .people .badge{width:21px;height:21px;font-size:11px}#personbar .people button{gap:6px;padding:7px;font-size:12px}#personbar .people span:last-child{overflow:hidden;text-overflow:ellipsis}#personbar .active{background:#b59aff2b;border-color:var(--accent)!important}
+#palettes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}.swatches{display:block;padding:8px;text-align:left;font-size:12px;border:1px solid #35343f;min-width:0}.swatches span{display:block;overflow:hidden;text-overflow:ellipsis}.swatches i{display:block;height:9px;border-radius:4px;margin-top:7px}.swatches.active{border-color:var(--accent);background:#b59aff2b}
+#tools button{flex-direction:column;gap:5px;font-size:11.5px;min-width:54px;padding:8px 7px}nav em{font-style:normal}#controls{display:none}#controls.on{background:#b59aff33;border-color:var(--accent)}
+.wide-button,.primary.wide{width:100%;padding:14px}a{color:var(--accent)}a.button{display:inline-flex;align-items:center;border-radius:9px;font-size:13px;color:var(--ink);text-decoration:none}#body form label{display:block;margin-bottom:8px}#message:empty{display:none}#message{color:#ffc2b3}
+#wave:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.songs{display:grid;gap:6px;margin-top:12px}.songs button{justify-content:flex-start;border:1px solid #35343f;background:#1b1b22;min-height:40px;min-width:0}.songs button.active,.songRow .option.active{background:#b59aff33;border-color:var(--accent);color:#e6dbff}.songs span,.songRow b,.songRow small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#songList:empty{display:none}#songList{display:grid;gap:7px;max-height:38dvh;overflow:auto}.songRow{display:flex;gap:6px;min-width:0}.songRow .option{min-width:0;flex:1;border:1px solid #3d3d49}.songRow .option span{min-width:0;flex:1;text-align:left}.songRow b{display:block;font-weight:600}
+#dock{position:fixed;z-index:15;left:25px;top:calc(var(--head) + 78px);width:min(350px,calc(100vw - 24px));background:#1b1b23;border:1px solid #4a4658;border-radius:16px;box-shadow:0 18px 60px #000b;padding:10px 12px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}#dock .spread button{flex:none}#dock h2{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#dock iframe{display:block;width:100%;height:166px;border:0;border-radius:10px;background:#000}#dock iframe.YouTube{height:204px}#dock iframe.Spotify{height:152px}#dockBody{display:grid;gap:10px}#dockBody .row{flex-wrap:wrap}#dock b{color:var(--ink);font-variant-numeric:tabular-nums}
+#stage.immersive{position:fixed;inset:0;z-index:25}
+button,a.button,input[type=range]{touch-action:manipulation}input[type=range]{touch-action:pan-y}button,.bar,.topbar,#wave,#art,#pad{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Fingers need larger targets than a mouse pointer. Text fields at 16px stop iPhones zooming into them. */
+@media(pointer:coarse),(max-width:900px){
+button,a.button{min-height:44px;min-width:44px}.link{padding:5px 8px}.inks button{min-width:0}.strip{height:24px}.strip button,.rail button{min-height:0;min-width:0}.rail{height:40px}.choices button{min-height:44px}.inks.thread{flex-wrap:wrap}.inks.thread :is(button,input){height:40px;min-width:34px}.transport button:not(#play){padding:8px;width:44px}#seek button{min-height:0;padding:4px 8px 4px 0}
+aside input[type=range],#body input[type=range],#volume{height:32px;margin:2px 0;background-size:100% 6px;background-position:center;background-repeat:no-repeat}input[type=range]::-webkit-slider-thumb{width:26px;height:26px}#hueDock input{height:22px}#hueDock input::-webkit-slider-thumb{width:28px;height:28px}
+input:not([type=range],[type=checkbox],[type=color]),textarea{font-size:16px}input[type=checkbox]{width:24px;height:24px}.chip .keys button{min-width:38px;min-height:38px}.chip .swatch{min-height:112px}#volumeBox{display:none}}
+
+/* Tablets and phones: the canvas on top, the controls in a panel below it. */
+@media(max-width:900px) and (min-height:501px){
+:root{--foot:calc(112px + env(safe-area-inset-bottom));--head:112px}
+header{flex-wrap:wrap;padding:8px 14px 0;gap:0 8px;padding-top:max(8px,env(safe-area-inset-top))}body{grid-template-rows:auto minmax(0,1fr) var(--foot)}.brand{font-size:17px;gap:6px}#mark{width:30px;height:30px}header .edge{padding:9px 12px}header .edge svg{display:none}
+nav{order:3;flex:1 1 100%;height:54px;gap:0}nav button{flex:1 1 0;min-width:0;flex-direction:column;gap:4px;font-size:11.5px;padding:0}
+main,main.wide{display:flex;flex-direction:column}#stage,#view{flex:1 1 0;min-height:0}aside{flex:0 0 44%;border:0;border-top:1px solid var(--line)}main:not(.sheet) aside{display:none}#controls{display:flex}
+main.sheet .bottom{display:none}#view{padding:20px 18px}
+footer{flex-wrap:wrap;padding:8px 14px env(safe-area-inset-bottom);gap:2px;align-content:flex-start}#seek{order:-1;flex:1 1 100%}#wave{height:28px}#seek .spread{margin-top:0}#track{flex:1;width:auto;min-width:0}#cover{width:38px;height:38px}#play{width:46px;height:46px}
+#signal{display:none}.bottom{justify-content:flex-end}#twins{grid-template-columns:1fr}#dock{left:12px;top:238px}#dock iframe.Spotify{height:80px}#dock iframe.SoundCloud{height:120px}}
+@media(max-width:900px) and (min-width:640px) and (min-height:501px){aside{display:grid;grid-template-columns:1fr 1fr;align-content:start}#personbar{grid-column:1/-1}#threadBlock{grid-column:1/-1}#palettes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:639px){
+.topbar,.bottom{left:10px;right:10px}.topbar{top:10px}.bottom{bottom:86px}#quick{top:64px;width:max-content;max-width:calc(100% - 20px)}#quick button{padding:7px 9px;font-size:12px}#genbar{bottom:10px}#tools{gap:0;padding:3px}#tools i.sep{display:none}#tools button{min-width:0;width:44px;padding:6px 0;font-size:11px}#tools .primary{width:52px}#info{font-size:11px;padding:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.topbar .primary svg{display:none}
+#samples{grid-template-columns:repeat(3,minmax(0,1fr))}.chip .rgb{font-size:11px;padding:4px 0}.chip .code{padding:4px 0}#hueDock{grid-template-columns:1fr}.pairStage{grid-template-columns:1fr 1fr}.boardStrip{grid-template-columns:1fr 1fr}h1{font-size:22px}#view .head .row{width:100%}.card .row{flex-wrap:wrap}
+dialog{padding:16px}.variants{gap:8px}}
+@media(max-width:400px){nav button{font-size:10.5px}header .edge{padding:9px 10px}}
+
+/* Phones on their side: one thin row above and below, controls beside the canvas. */
+@media(max-height:500px){
+:root{--head:48px;--foot:calc(54px + env(safe-area-inset-bottom));--panel:276px}header{padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));gap:6px}.brand{font-size:0;gap:0}#mark{width:28px;height:28px}nav{gap:0}nav button{padding:0 6px;font-size:11.5px}nav button svg,nav em,header .edge svg{display:none}header .edge{padding:8px 10px;font-size:12px}#controls{display:flex}main:not(.sheet){grid-template-columns:minmax(0,1fr)}main:not(.sheet) aside{display:none}
+footer{padding:0 max(12px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(12px,env(safe-area-inset-left));gap:12px}#track{width:110px}#cover,#seek .spread,#track small{display:none}#wave{height:34px}#volumeBox{display:none}.topbar{top:8px;left:8px;right:8px}#info,.bottom{display:none}.topbar{justify-content:flex-end}#quick{top:8px;left:8px;transform:none}#genbar{bottom:8px}#tools button{min-height:44px;padding:4px 6px;min-width:46px}#tools button svg{width:16px;height:16px}#dock{left:8px;top:54px;width:300px;max-height:calc(100dvh - 116px);overflow:auto}#dock iframe.Spotify{height:80px}#dock iframe.SoundCloud{height:120px}.topbar .primary{font-size:12px;padding:8px 10px}}
+@media(min-width:901px) and (max-width:1100px){nav button{flex-direction:column;gap:4px}.brand{font-size:17px}#track{width:150px}.pairStage{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>V17</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" onclick="music.click()" data-icon="upload">Load audio</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
+<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>V18</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" id="controls" aria-controls="settings" onclick="toggleSheet()">Controls</button><button class="edge" onclick="panel('Add music')" data-icon="upload">Add music</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
 <main><section id="stage"><canvas id="art" aria-label="Evolving musical pattern"></canvas>
 <div class="topbar"><div class="floating" id="info"></div><div class="row"><button class="floating square" title="Export PNG" data-icon="export" onclick="panel('Export')"></button><button class="floating square" title="Immersive view" data-icon="expand" onclick="full()"></button><button class="primary" id="pin" data-icon="bookmark" onclick="pin()">Save to board</button></div></div>
 <div class="bar" id="quick" role="group" aria-label="Frequencies for the current thread"></div>
 <div class="bottom"><div id="signal"><canvas id="meters" width="72" height="42"></canvas><span id="stats"></span></div><div class="bar"><button data-icon="minus" title="Zoom out" onclick="zoom(.8)"></button><button id="scale" title="Reset view" onclick="resetView()">100%</button><button data-icon="plus" title="Zoom in" onclick="zoom(1.25)"></button></div></div>
 <div id="genbar"><div class="bar" id="tools"></div><div id="tip"></div></div></section>
 <section id="view" hidden></section><aside id="settings" aria-label="Settings"></aside></main>
-<footer><button id="track" onclick="music.click()" title="Choose a recording"><canvas id="cover" width="110" height="110"></canvas><span><b id="filename">No audio loaded</b><small id="subtitle">Load a local file</small></span></button>
+<footer><button id="track" onclick="panel('Add music')" title="Songs: switch or add"><canvas id="cover" width="110" height="110"></canvas><span><b id="filename">No audio loaded</b><small id="subtitle">Choose a file or paste a link</small></span></button>
 <div class="row transport"><button title="Back 5 seconds" data-icon="back" onclick="seek(player.currentTime-5)"></button><button id="play" title="Play / pause" onclick="toggle()" data-icon="play"></button><button title="Forward 5 seconds" data-icon="next" onclick="seek(player.currentTime+5)"></button><button id="loop" data-icon="loop" onclick="looping()" title="Toggle loop"></button></div>
-<div id="seek"><canvas id="wave" aria-label="Waveform. Click to seek or drag to loop."></canvas><div class="spread"><button id="time" onclick="jump()" title="Jump to time">0:00</button><span>Drag to loop</span><span id="duration">0:00</span></div></div>
+<div id="seek"><canvas id="wave" tabindex="0" role="slider" aria-valuemin="0" aria-label="Song position. Drag to loop, or use the arrow keys."></canvas><div class="spread"><button id="time" onclick="jump()" title="Jump to time">0:00</button><span>Drag to loop</span><span id="duration">0:00</span></div></div>
 <label id="volumeBox"><span data-icon="volume"></span><input type="range" id="volume" aria-label="Volume" value="80"></label></footer>
+<section id="dock" aria-label="Song player" hidden></section>
 <div id="toast" role="status"></div>
-<input type="file" hidden id="music" accept="audio/*"><input type="file" hidden id="file" accept=".json"><audio id="player"></audio>
+<input type="file" hidden id="music" accept="audio/*" multiple><input type="file" hidden id="file" accept=".json"><audio id="player"></audio>
 <dialog id="modal"><div class="spread"><h2 id="heading"></h2><button data-icon="close" onclick="modal.close()" title="Close"></button></div><div id="body"></div></dialog>
 <script>const {sin,cos,PI,hypot,min,max,round,abs}=Math,TAU=2*PI,clamp=(x,a=0,b=1)=>max(a,min(b,x))
 const edges=[30,85,180,360,750,1500,3000,6000,16000],bands=['Sub-bass','Bass','Low mids','Lower mids','Midrange','Upper mids','Presence','Air']
@@ -849,7 +886,7 @@ function clothTile(field,p,cols,texture,size=1024){
 
 let cloth={print:null,look:'',field:null,tile:null},heard=null
 const clothReady=()=>!!s.textile.print
-const listeningNow=()=>s.textile.source==='As it plays'&&heard&&!player.paused
+const listeningNow=()=>s.textile.source==='As it plays'&&heard&&playing()
 function updateCloth(){
  const t=s.textile;if(!t.print)return
  if(cloth.print!==t.print||cloth.method!==t.method)cloth={print:t.print,method:t.method,field:clothFigure(t.print,t.method),look:'',tile:null}
@@ -865,10 +902,11 @@ function clothCanvas(w=960,h=600){
  updateCloth();const el=document.createElement('canvas');el.width=w;el.height=h;layCloth(el.getContext('2d'),w,h);return el
 }
 function generateTextile(){
- if(!buffer)return $('music').click()
+ if(!buffer)return panel('Add music')
  const t=s.textile;record()
- if(t.source==='As it plays'){s.textile={...t,print:null};heard={from:player.currentTime,at:player.currentTime};refresh();if(player.paused)toggle();return}
- const [from,to]=t.source==='Loop selection'&&region?region:[0,buffer.duration],print=readCloth(from,to)
+ if(t.source==='As it plays'){s.textile={...t,print:null};heard={from:clock(),at:clock()};refresh();if(!playing())toggle();return}
+ const [from,to]=t.source==='Loop selection'&&region?region:[0,buffer.duration];if(live)hearing={buffer:null}
+ const print=readCloth(from,to)
  if(!print)return toast('Too little sound here to make a cloth')
  s.textile={...t,print};refresh()
 }
@@ -877,8 +915,8 @@ function setTextile(key,value){record();s.textile={...s.textile,[key]:value};if(
 function hearCloth(t){
  if(!listeningNow()||page!=='Patterns'||!buffer)return
  if(t<heard.from)heard={from:t,at:t}
- if(t-heard.at<.6)return
- heard.at=t;const print=readCloth(heard.from,t);if(!print)return
+ if(t-heard.at<(live?2+t/60:.6))return
+ heard.at=t;if(live)hearing={buffer:null};const print=readCloth(heard.from,t);if(!print)return
  const first=!s.textile.print;s.textile={...s.textile,print};dirty=true;if(first)refresh();else $('clothFacts').innerHTML=clothFacts()
 }
 function drawTextile(t){
@@ -899,14 +937,14 @@ function clothFacts(){
 }
 function textileView(){
  view.innerHTML=`<canvas id="cloth" aria-label="Cloth generated by the song"></canvas><div class="topbar"><div class="floating" id="clothState"></div><div class="row"><button class="floating square" title="Download one seamless repeat" aria-label="Download one seamless repeat" ${clothReady()?'':'disabled'} onclick="exportCloth()">${icon('export')}</button><button class="primary" ${clothReady()?'':'disabled'} onclick="pin('pattern')">${icon('bookmark')}Save to board</button></div></div>
- <div class="blank" id="clothEmpty">${icon('Patterns')}<h2>Let the song make its cloth</h2><p>${buffer?s.textile.method==='CPPN'?'The song sets the weights of a small neural network, and the network colours every thread.':'The song’s sounds become the marks, its rhythm places them, and its intensity sets how they fill the cloth.':'Load a recording. Its own sounds, rhythm and intensity make the pattern.'}</p><button class="primary" onclick="generateTextile()">${buffer?'Generate':'Load audio'}</button></div>`
+ <div class="blank" id="clothEmpty">${icon('Patterns')}<h2>Let the song make its cloth</h2><p>${buffer?s.textile.method==='CPPN'?'The song sets the weights of a small neural network, and the network colours every thread.':'The song’s sounds become the marks, its rhythm places them, and its intensity sets how they fill the cloth.':'Load a recording. Its own sounds, rhythm and intensity make the pattern.'}</p><button class="primary" onclick="generateTextile()">${buffer?'Generate':'Add music'}</button></div>`
  $('cloth').onwheel=e=>{e.preventDefault();s.textile.scale=clamp(round(s.textile.scale*Math.exp(-e.deltaY*.001)*10)/10,1,100);const input=$('clothScale').nextElementSibling;input.value=s.textile.scale;$('clothScale').lastChild.textContent=round(s.textile.scale)+'%';trackFill(input);dirty=true}
 }
 function textileBlock(){
  const t=s.textile
  return `<div class="block"><div class="spread"><h2>Song cloth</h2><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button></div>
- <label class="spread">Method<select id="clothMethod" onchange="setTextile('method',this.value)">${Object.entries(textileMethods).map(([k,name])=>`<option value="${k}" ${k===t.method?'selected':''}>${name}</option>`).join('')}</select></label>
- <label class="spread">Sound<select id="clothSource" onchange="setTextile('source',this.value)">${textileSources.map(x=>`<option ${x===t.source?'selected':''} ${x==='Loop selection'&&!region?'disabled':''}>${x}</option>`).join('')}</select></label>
+ ${choices('Method',Object.entries(textileMethods),t.method,x=>`setTextile('method','${x}')`,undefined,'clothMethod')}
+ ${choices('Sound',textileSources,t.source,x=>`setTextile('source','${x}')`,x=>x==='Loop selection'&&!region,'clothSource')}
  <button class="primary" style="width:100%" onclick="generateTextile()">${t.source==='As it plays'?'Start listening':'Generate from song'}</button><div id="clothFacts">${clothFacts()}</div></div>
  <div class="block"><div id="clothScaleWrap">${range('Repeat size','s.textile.scale',t.scale,1,100,'%').replace('<label','<label id="clothScale"')}</div>${range('Yarn depth','s.textile.texture',t.texture)}</div>`
 }
@@ -918,6 +956,237 @@ function validPrint(p){
   p.sounds.length>0&&list(p.sounds,5,q=>q.outline.length===72&&q.outline.every(v=>abs(v)<=1)&&['tone','clear','life','hit'].every(k=>unit(q[k])))&&
   list(p.marks,1e3*4,m=>m.length===5&&m.every(small)&&m[2]>0&&m[2]<=.5&&!!p.sounds[m[4]])&&list(p.links,960,m=>m.length===6&&m.every(small)&&abs(m[2])<=1&&abs(m[3])<=1&&m[4]>0&&m[4]<=.2&&!!p.sounds[m[5]])&&
   list(p.waves,48,w=>w.length===3&&w.every(small))&&p.curve.length===64&&p.curve.every(v=>abs(v)<=1)&&p.lift.length===16&&p.lift.every(v=>v===0||v===1)&&p.grit.length===97&&p.grit.every(unit)
+}
+
+// Music from a link. Browsers do not let a page read the sound of an embedded player, so the song plays in
+// its own player while Sonicform listens to the tab or the microphone. What it hears stays in memory only.
+let live=null,song=null,audioLink=''
+const clock=()=>live?max(0,live.n/live.rate-.15):player.currentTime
+const playing=()=>!!live||!player.paused
+const longest=15*60
+const website='https://lukisuzuki1.github.io/sonicform-site/'
+
+// Returns {service,url,embed,about}, {service:'File',url} or {error}.
+function readLink(text){
+ text=text.trim()
+ const uri=/^spotify:(track|episode|album|playlist|show):(\w+)$/.exec(text);if(uri)text=`https://open.spotify.com/${uri[1]}/${uri[2]}`
+ let u;try{u=new URL(/^[a-z]+:\/\//i.test(text)?text:'https://'+text)}catch{}
+ if(!u||!/^https?:$/.test(u.protocol)||!u.hostname.includes('.'))return {error:'Paste a full link, such as https://www.youtube.com/watch?v=…'}
+ const host=u.hostname.toLowerCase().replace(/^(www|m|music)\./,''),parts=u.pathname.split('/').filter(Boolean),about=(base,url)=>base+encodeURIComponent(url)
+ if(['youtu.be','youtube.com','youtube-nocookie.com'].includes(host)){
+  const id=host==='youtu.be'?parts[0]:['shorts','live','embed','v'].includes(parts[0])?parts[1]:u.searchParams.get('v')
+  if(!/^[\w-]{11}$/.test(id||''))return {error:'This YouTube link is not for one video. Open the song and copy its link.'}
+  const url='https://www.youtube.com/watch?v='+id
+  return {service:'YouTube',url,embed:`https://www.youtube-nocookie.com/embed/${id}?playsinline=1&rel=0&enablejsapi=1`,about:about('https://www.youtube.com/oembed?format=json&url=',url)}
+ }
+ if(host==='open.spotify.com'){
+  const [kind,id]=/^intl-/.test(parts[0]||'')?parts.slice(1):parts
+  if(!['track','episode','album','playlist','show'].includes(kind)||!/^\w+$/.test(id||''))return {error:'This Spotify link is not for a song. In Spotify choose Share, then Copy song link.'}
+  const url=`https://open.spotify.com/${kind}/${id}`
+  return {service:'Spotify',url,embed:`https://open.spotify.com/embed/${kind}/${id}`,about:about('https://open.spotify.com/oembed?url=',url)}
+ }
+ if(host==='soundcloud.com'){
+  if(parts.length<2)return {error:'This SoundCloud link is not for a song. Open the song and copy its link.'}
+  // A private song keeps its key in the third part of the path.
+  const url='https://soundcloud.com/'+parts.slice(0,parts[1]==='sets'||/^s-/.test(parts[2]||'')?4:2).join('/')
+  return {service:'SoundCloud',url,embed:about('https://w.soundcloud.com/player/?visual=false&show_comments=false&hide_related=true&url=',url),about:about('https://soundcloud.com/oembed?format=json&url=',url)}
+ }
+ if(host==='archive.org'&&['details','download','embed'].includes(parts[0])&&parts[1])return {service:'File',archive:parts[1],piece:decodeURIComponent(parts.slice(2).join('/')),url:'https://archive.org/'+parts.join('/')}
+ if(host==='audius.co'&&parts.length>1)return {service:'File',audius:true,url:'https://audius.co/'+parts.slice(0,2).join('/')}
+ if(['spotify.link','on.soundcloud.com','snd.sc'].includes(host))return {error:'This is a shortened link. Open it in your browser, then copy the full address from there.'}
+ u.protocol='https:';return {service:'File',url:u.href}
+}
+
+// Internet Archive and Audius publish their audio for other sites to load, so their pages lead straight to a file.
+async function findFile(link){
+ const ask=async url=>{const got=await fetch(url);if(!got.ok)throw 0;return got.json()}
+ if(link.archive){
+  const item=await ask('https://archive.org/metadata/'+encodeURIComponent(link.archive)),audio=item.files.filter(f=>/\.(mp3|ogg|m4a|flac|wav)$/i.test(f.name))
+  const file=audio.find(f=>f.name===link.piece)||audio.sort((a,b)=>/\.mp3$/i.test(b.name)-/\.mp3$/i.test(a.name))[0]
+  return {url:`https://archive.org/download/${encodeURIComponent(link.archive)}/${file.name.split('/').map(encodeURIComponent).join('/')}`,name:file.title||file.name.split('/').pop(),about:'Internet Archive'}
+ }
+ if(link.audius){const {data}=await ask('https://api.audius.co/v1/resolve?url='+encodeURIComponent(link.url));return {url:`https://api.audius.co/v1/tracks/${data.id}/stream`,name:data.title+' by '+data.user.name,about:'Audius'}}
+ return {url:link.url,name:decodeURIComponent(link.url.split(/[?#]/)[0].split('/').pop())||'Linked audio',about:'Linked file'}
+}
+async function openLink(text){
+ const link=readLink(text),say=v=>{if($('message'))$('message').textContent=v}
+ if(link.error)return say(link.error)
+ const known=songs.findIndex(q=>q.link===link.url)
+ if(known>=0){if(stillListening())return;modal.close();return playSong(known)}
+ if(link.service==='File'){
+  say('Loading…')
+  try{
+   const file=await findFile(link),got=await fetch(file.url);if(!got.ok)throw 0
+   await loadAudio(new File([await got.blob()],file.name),file.about,link.url)
+  }catch{say('This address has no audio that Sonicform is allowed to read. Download the song and choose it as a file, or use a YouTube, Spotify or SoundCloud link.')}
+  return
+ }
+ cancelListening();player.pause();modal.close()
+ song={...link,title:link.service+' song'};const mine=song
+ const blocked=link.service==='YouTube'&&location.protocol==='file:'
+ $('dock').hidden=false
+ $('dock').innerHTML=`<div class="spread"><h2 id="dockTitle">${song.title}</h2><button data-close title="Close player" aria-label="Close player" onclick="closeDock()">${icon('close')}</button></div>
+ ${blocked?`<p>YouTube’s player does not run inside a downloaded file. Use the <a href="${website}" target="_blank" rel="noopener">website version</a>, or open the song in a new tab and listen to that tab.</p>`:`<iframe class="${link.service}" title="${link.service} player" src="${link.embed}" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`}<div id="dockBody"></div>`
+ song.outside=blocked;dockState()
+ // The click that added the link also allows sharing, so listening can begin without another press.
+ if(!blocked)listenTo(canShareTab()?'tab':'mic')
+ try{const about=await(await fetch(link.about,{signal:AbortSignal.timeout(6000)})).json();if(song===mine&&about.title){song.title=String(about.title).slice(0,120);$('dockTitle').textContent=song.title;if(live)$('filename').textContent=song.title}}catch{}
+}
+// Each player takes commands and reports its own end through messages.
+function askPlayer(...calls){const frame=document.querySelector('#dock iframe')?.contentWindow;if(frame)for(const c of calls)frame.postMessage(song?.service==='Spotify'?c:JSON.stringify(c),'*')}
+function startPlayer(){
+ if(!live||live.n||!song||song.outside||live.tries++>12)return
+ if(song.service==='YouTube')askPlayer({event:'listening',id:1,channel:'widget'},{event:'command',func:'playVideo',args:[]})
+ if(song.service==='SoundCloud')askPlayer({method:'addEventListener',value:'finish'},{method:'play'})
+ if(song.service==='Spotify')askPlayer({command:'resume'})
+ setTimeout(startPlayer,900)
+}
+addEventListener('message',e=>{
+ if(!live?.n||e.source!==document.querySelector('#dock iframe')?.contentWindow)return
+ let d=e.data;try{if(typeof d==='string')d=JSON.parse(d)}catch{return}
+ const over=d?.info?.playerState===0||d?.event==='onStateChange'&&d.info===0||d?.method==='finish'||d?.type==='playback_update'&&d.payload?.duration>0&&d.payload.position>=d.payload.duration-20
+ // The last fraction of a second is still on its way from the player.
+ if(over&&!live.ending){live.ending=true;const mine=live;setTimeout(()=>{if(live===mine)finishListening()},600)}
+})
+// Only desktop Chrome, Edge and similar browsers can share the sound of a tab.
+const canShareTab=()=>!!navigator.mediaDevices?.getDisplayMedia&&!!navigator.userAgentData&&!navigator.userAgentData.mobile
+function dockState(note=''){
+ const at=$('dockBody');if(!at)return
+ if(live){at.innerHTML=`<p role="status">${live.n?`Listening <b id="heardTime">${format(clock())}</b>. The song is added when it ends, and you can draw meanwhile.`:song.outside?'Ready. Play the song in its tab.':'Starting the song. If it stays silent, press play in the player.'}</p><div class="row"><button class="primary" ${live.n?'':'disabled'} onclick="finishListening()">Finish now</button><button class="edge" onclick="cancelListening();dockState()">Cancel</button></div>`;return}
+ const tab=canShareTab()
+ at.innerHTML=`<p>${note||(tab?song.outside?'Choose Listen, pick the tab with the song and keep tab audio turned on.':'Choose Listen, keep “Also share tab audio” on and choose Share. The song starts by itself.':'Choose Listen and allow the microphone. The song plays out loud from this device, or play it on a speaker nearby.')}${song.service==='Spotify'&&!note?' Spotify plays only a short preview unless you are signed in there.':''}</p>
+ <div class="row wrap"><button class="primary" onclick="listenTo('${tab?'tab':'mic'}')">${tab?'Listen':'Listen with microphone'}</button>${tab?`<button class="edge" onclick="listenTo('mic')">Use microphone</button>`:''}<a class="button edge" href="${song.url}" target="_blank" rel="noopener" onclick="song.outside=true;dockState()">Open in ${song.service}</a></div>`
+}
+function closeDock(){cancelListening();song=null;$('dock').hidden=true;$('dock').innerHTML=''}
+
+const tapCode=`registerProcessor('tap',class extends AudioWorkletProcessor{
+constructor(){super();this.b=new Float32Array(2048);this.n=0}
+process([c]){const l=c.length?c[0].length:128;for(let k=0;k<l;k++){let v=0;for(const x of c)v+=x[k];this.b[this.n++]=v/(c.length||1);if(this.n===2048){this.port.postMessage(this.b);this.n=0}}return true}})`
+async function listenTo(kind){
+ const mine=song,raw={echoCancellation:false,noiseSuppression:false,autoGainControl:false};let stream
+ try{
+  audioContext??=new AudioContext();audioContext.resume()
+  stream=kind==='tab'
+   ?await navigator.mediaDevices.getDisplayMedia({video:true,audio:{...raw,suppressLocalAudioPlayback:false},selfBrowserSurface:'include',systemAudio:'include',...(song.outside?{}:{preferCurrentTab:true})})
+   :await navigator.mediaDevices.getUserMedia({audio:raw})
+ }catch{return dockState(kind==='tab'?'Nothing was shared. Choose Listen again and then Share.':'The microphone is not available. Allow it for this page in your browser’s settings.')}
+ const stop=()=>stream.getTracks().forEach(t=>t.stop())
+ if(song!==mine||live)return stop()
+ if(!stream.getAudioTracks().length){stop();return dockState('That shared the picture without sound. Choose Listen again and turn on “Also share tab audio”.')}
+ try{
+  if(!audioContext.tapped){const url=URL.createObjectURL(new Blob([tapCode],{type:'text/javascript'}));await audioContext.audioWorklet.addModule(url);audioContext.tapped=true;URL.revokeObjectURL(url)}
+  const source=audioContext.createMediaStreamSource(new MediaStream(stream.getAudioTracks())),tap=new AudioWorkletNode(audioContext,'tap')
+  tap.port.onmessage=e=>hearChunk(e.data);source.connect(tap).connect(audioContext.destination)
+  startListening(kind,audioContext.sampleRate,()=>{tap.port.onmessage=null;source.disconnect();tap.disconnect();stop()})
+  stream.getTracks().forEach(t=>t.onended=()=>finishListening());startPlayer()
+ }catch{stop();dockState('This browser cannot listen here. Try the latest Chrome, Edge or Safari.')}
+}
+function startListening(kind,rate,stop){
+ player.pause();keepPlace()
+ live={kind,rate,stop,tries:0,n:0,last:0,top:0,data:new Float32Array(rate*60),peaks:[],rows:[],before:{buffer,peaks,region,repeat,name:$('filename').textContent,about:$('subtitle').textContent}}
+ buffer={numberOfChannels:1,sampleRate:rate,get duration(){return max(.1,live?live.n/rate:0)},getChannelData:()=>live.data}
+ cache.clear();hearing={buffer:null};peaks=live.peaks;region=null;repeat=false
+ showTrack(song?.title||'Listening','Listening…');dockState();refresh()
+}
+// Time starts at the first sound, so silence before pressing play never shifts the drawing or the feelings.
+function hearChunk(x){
+ if(!live)return
+ const gate=live.kind==='tab'?.001:.012,first=!live.n
+ if(first){const i=x.findIndex(v=>abs(v)>gate);if(i<0)return;x=x.subarray(i)}
+ if(live.n+x.length>live.data.length){const more=new Float32Array(live.data.length*2);more.set(live.data);live.data=more}
+ live.data.set(x,live.n)
+ const hop=live.rate/20
+ for(let i=0;i<x.length;i++){const v=abs(x[i]),k=Math.floor((live.n+i)/hop);live.peaks[k]=max(live.peaks[k]||0,v);if(v>gate)live.last=live.n+i;if(v>live.top)live.top=v}
+ live.n+=x.length
+ if(first)dockState()
+ // The color scale needs the song's own range, which is learned as it plays.
+ if(clock()-live.rows.length>=1){
+  live.rows.push(spectrum(round(clock()*30)));const top=max(1e-5,...live.rows.map(a=>a.rms)),tones=live.rows.filter(a=>a.rms>top*.03).map(brightness)
+  songRange={low:min(...tones),high:max(...tones),peak:top};if($('heardTime'))$('heardTime').textContent=format(clock());$('duration').textContent=format(clock())
+ }
+ if(live.n>longest*live.rate||live.kind==='tab'&&live.n-live.last>10*live.rate)finishListening()
+}
+function cancelListening(){
+ if(!live)return
+ const {stop,before}=live;live=null;stop()
+ ;({buffer,peaks,region,repeat}=before);cache.clear();hearing={buffer:null}
+ showTrack(before.name,before.about);if(buffer)readSong();refresh()
+}
+function finishListening(){
+ if(!live)return
+ const {n,last,rate,data,top,kind}=live,length=min(n,last+round(rate/2))
+ if(length<rate){cancelListening();return dockState('No sound was heard. Check that the song is playing and not muted, then listen again.')}
+ // Quiet listening is raised to the level of a normal recording.
+ const heard=data.slice(0,length),gain=max(1,min(kind==='mic'?30:8,.9/top));for(let i=0;i<length;i++)heard[i]*=gain
+ const {title,service,url}=song;live.stop();live=null;nowSong=null
+ useSound({duration:length/rate,numberOfChannels:1,sampleRate:rate,getChannelData:()=>heard},wavOf(heard,rate),title,'Heard from '+service,url)
+ closeDock()
+}
+function wavOf(data,rate){
+ const out=new DataView(new ArrayBuffer(44+data.length*2)),text=(i,v)=>[...v].forEach((c,j)=>out.setUint8(i+j,c.charCodeAt(0)))
+ text(0,'RIFF');text(8,'WAVEfmt ');text(36,'data')
+ for(const [i,v] of [[4,36+data.length*2],[16,16],[24,rate],[28,rate*2],[40,data.length*2]])out.setUint32(i,v,true)
+ for(const [i,v] of [[20,1],[22,1],[32,2],[34,16]])out.setUint16(i,v,true)
+ for(let i=0;i<data.length;i++)out.setInt16(44+i*2,clamp(data[i],-1,1)*32767,true)
+ return new Blob([out.buffer],{type:'audio/wav'})
+}
+
+// Songs added during this session. Their files stay in memory, so switching needs no second import.
+let songs=[],nowSong=null,songUse=0
+const sameSong=(name,link)=>songs.find(q=>link?q.link===link:!q.link&&q.name===name)
+// Remember where the current song was left before another takes over.
+function keepPlace(){if(nowSong&&!live)Object.assign(nowSong,{time:player.currentTime,region,repeat})}
+function addSong(file,name,about,link,decoded=null){
+ let item=sameSong(name,link)
+ if(item&&item.file===file){item.decoded??=decoded;return item}
+ if(!item){item={};songs.push(item)}
+ return Object.assign(item,{file,name,about,link,decoded,time:0,region:null,repeat:false,used:0})
+}
+function useSound(decoded,file,name,about,link){
+ keepPlace();const item=addSong(file,name,about,link,decoded);item.decoded=decoded;item.used=++songUse
+ // Decoded sound is large, so only the three most recent songs keep theirs. Others decode again when chosen.
+ songs.filter(q=>q.decoded).sort((a,b)=>b.used-a.used).slice(3).forEach(q=>q.decoded=null)
+ const relinked=pending&&(pending.audio===name||!!link&&pending.link===link),place=relinked?pending:item
+ nowSong=item;player.pause();URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(file);player.onloadedmetadata=null;player.src=audioURL
+ buffer=decoded;cache.clear();audioName=name;audioLink=link;heard=null;readSong();showTrack(name,about)
+ const data=buffer.getChannelData(0);peaks=Array(1600).fill(0)
+ for(let i=0;i<data.length;i+=max(1,Math.floor(data.length/3000000))){let j=Math.floor(i/data.length*1600);peaks[j]=max(peaks[j],abs(data[i]))}
+ region=place.region;repeat=place.repeat
+ if(place.time){const t=place.time;player.onloadedmetadata=()=>{player.onloadedmetadata=null;seek(t)}}
+ resample(!relinked)
+ pending=null;refresh();toast(songs.length>1?'Now: '+name:'Audio ready')
+}
+let songTurn=0
+async function playSong(i,keepCloth=false){
+ const item=songs[i],turn=++songTurn;if(!item||item===nowSong||stillListening())return
+ const resume=!player.paused
+ try{
+  let decoded=item.decoded
+  if(!decoded){toast('Opening '+item.name+'…');audioContext??=new AudioContext();decoded=await audioContext.decodeAudioData(await item.file.arrayBuffer())}
+  if(turn!==songTurn||live||!songs.includes(item))return
+  useSound(decoded,item.file,item.name,item.about,item.link)
+ }catch{toast('Unable to decode '+item.name);if(turn===songTurn)removeSong(songs.indexOf(item));return}
+ // A cloth made from a whole track follows the song, so switching shows each song's own pattern.
+ if(!keepCloth&&s.textile.print&&s.textile.source==='Whole track'){const print=readCloth(0,buffer.duration);if(print){s.textile={...s.textile,print};refresh()}}
+ if(resume)player.play().catch(()=>{})
+ if(modal.open&&$('songList'))$('songList').innerHTML=songRowsHTML()
+}
+function clearSound(){
+ player.pause();player.removeAttribute('src');player.load();buffer=null;nowSong=null;cache.clear();hearing={buffer:null};heard=null;peaks=[];songRows=[];repeat=false;region=null;audioName=audioLink=''
+ showTrack('No audio loaded','Choose a file or paste a link')
+}
+function removeSong(i){
+ const item=songs[i];if(!item||live&&stillListening())return
+ songs.splice(i,1)
+ if(item===nowSong){clearSound();if(songs.length)playSong(min(i,songs.length-1));else refresh()}else refresh()
+ if(modal.open&&$('songList'))$('songList').innerHTML=songRowsHTML()
+}
+function songRowsHTML(){
+ return songs.length?`<h3>Songs in this session</h3>${songs.map((q,i)=>`<div class="songRow"><button class="option ${q===nowSong?'active':''}" aria-pressed="${q===nowSong}" onclick="playSong(${i})">${icon(q===nowSong?'volume':'play')}<span><b>${esc(q.name)}</b><small>${esc(q.about)}</small></span></button><button title="Remove ${esc(q.name)}" onclick="removeSong(${i})">${icon('trash')}</button></div>`).join('')}`:''
+}
+// The sidebar shows a button for every song once there is something to switch between.
+function songBlock(){
+ return songs.length>1?`<div class="block"><div class="spread"><h2>Songs</h2><button class="link" onclick="panel('Add music')">Add or remove</button></div><div class="songs" role="group" aria-label="Songs">${songs.map((q,i)=>`<button class="${q===nowSong?'active':''}" aria-pressed="${q===nowSong}" title="${esc(q.name)}" onclick="playSong(${i})">${icon(q===nowSong?'volume':'play')}<span>${esc(q.name)}</span></button>`).join('')}</div></div>`:''
 }
 
 const $=id=>document.getElementById(id),clone=structuredClone
@@ -933,7 +1202,7 @@ $('mark').innerHTML=Array.from({length:18},(_,i)=>'<ellipse fill="none" stroke="
 const defaults=()=>({auto:75,mix:68,solo:false,isolate:false,textile:freshTextile(),lines:[],structure:freeStructure(),feelings:[],board:[],map:cornerMap(),palette:presets.Twilight.slice(),preset:'Twilight',linked:false,hue:213,spread:60,sat:100,light:100,scope:'Whole track',song:previewSong(),locks:Array(6).fill(null),genes:{phase:.35,twist:1,density:1,size:1,growth:0},generation:0,brush:{width:3,intensity:70,sensitivity:50,color:'#9571ed',bands:[0,1],behavior:'Ripple'}})
 const groups=[['All',[0,1,2,3,4,5,6,7]],['Bass',[0,1]],['Mids',[2,3,4,5]],['Highs',[6,7]]]
 const canvasModes=['Live','Genesis'],pages=[...canvasModes,'Patterns','Palette','Board','Compare']
-let people=[defaults(),defaults()],names=['Listener A','Listener B'],s=people[0],nameOfProject='Untitled session',mode='Genesis',page='Genesis',tool='Draw',selected=null,cam={x:0,y:0,z:1},past=[],future=[],dirty=true,formOpen=false,timer
+let people=[defaults(),defaults()],names=['Listener A','Listener B'],s=people[0],nameOfProject='Untitled session',mode='Genesis',page='Genesis',tool='Draw',selected=null,cam={x:0,y:0,z:1},past=[],future=[],dirty=true,sheet=null,timer
 const art=$('art'),ctx=art.getContext('2d'),player=$('player'),wave=$('wave'),settings=$('settings'),modal=$('modal'),body=$('body'),view=$('view')
 const current=()=>s.lines.find(l=>l.id===selected)||s.brush
 const format=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
@@ -947,6 +1216,10 @@ function switchListener(i=people.indexOf(s)){s=people[i];past=[];future=[];selec
 function range(title,key,value,low=0,high=100,suffix='%',step=1){
  return `<label class="spread">${title}<output>${value}${suffix}</output></label><input type="range" aria-label="${title}" min="${low}" max="${high}" step="${step}" value="${value}" onpointerdown="record()" onkeydown="if(event.key.startsWith('Arrow'))record()" oninput="${key}=+this.value;this.previousElementSibling.lastChild.textContent=this.value+'${suffix}';trackFill(this);dirty=true">`
 }
+// Every choice is a row of buttons, so all options are visible and one tap away.
+function choices(label,list,value,action,off=()=>false,id=''){
+ return `<div class="choices" role="group" aria-label="${label}" ${id?`id="${id}"`:''}><span>${label}</span><div>${list.map(x=>{const [key,name]=Array.isArray(x)?x:[x,x];return `<button class="${key===value?'active':''}" aria-pressed="${key===value}" ${off(key)?'disabled':''} onclick="${action(key)}">${name}</button>`}).join('')}</div></div>`
+}
 function trackFill(el){el.style.setProperty('--pct',100*(el.value-el.min)/((+el.max||100)-el.min)+'%')}
 function edit(fn){record();fn();refresh()}
 function chooseTool(t){tool=t;if(t!=='Select')selected=null;refresh()}
@@ -955,43 +1228,51 @@ function workspace(m){
  if(!canvasModes.includes(m))return refresh()
  mode=m;chooseTool(m==='Genesis'?'Draw':'Pan')
 }
-function paletteName(){return s.linked?'Song colors':s.preset}
-function inksHTML(){return inkPalette(s,player.currentTime).map((c,i)=>`<button style="background:${c}" title="${s.linked?'Open song palette':'Edit '+c}" aria-label="${s.linked?'Open song palette':'Edit color '+c}" onclick="${s.linked?"workspace('Palette')":`panel('Colors')`}"></button>`).join('')}
+function paletteButtons(){
+ const one=(name,colors,on,action)=>`<button class="swatches ${on?'active':''}" aria-pressed="${on}" onclick="${action}"><span>${name}</span><i style="background:linear-gradient(90deg,${colors.join()})"></i></button>`
+ return one('Song colors',swatchCodes(s),s.linked,'edit(()=>s.linked=true)')+Object.entries(presets).map(([n,a])=>one(n,a,!s.linked&&s.preset===n,`edit(()=>usePreset('${n}'))`)).join('')
+}
+function inksHTML(){return inkPalette(s,clock()).map((c,i)=>`<button style="background:${c}" title="${s.linked?'Open song palette':'Edit '+c}" aria-label="${s.linked?'Open song palette':'Edit color '+c}" onclick="${s.linked?"workspace('Palette')":`panel('Colors')`}"></button>`).join('')}
 function threadBlock(){
  const l=current(),brush=l===s.brush,colors=[...new Set(inkPalette(s,0))]
  return `<div class="block" id="threadBlock"><div class="spread"><h2>${brush?'Next thread':'Thread '+(s.lines.indexOf(l)+1)}</h2>${brush?'':`<button title="Delete thread" onclick="edit(()=>s.lines=s.lines.filter(l=>l.id!==selected))">${icon('trash')}</button>`}</div>
  <div class="inks thread">${colors.map(c=>`<button aria-label="Use ${c}" class="${l.color===c?'chosen':''}" style="background:${c}" onclick="edit(()=>current().color='${c}')"></button>`).join('')}<input type="color" title="Custom thread color" aria-label="Custom thread color" value="${l.color}" onchange="edit(()=>current().color=this.value)"></div>
  ${range('Thickness','current().width',l.width,1,24,' px')}${range('Intensity','current().intensity',l.intensity)}${range('Sensitivity','current().sensitivity',l.sensitivity)}
- <label class="spread">Response<select onchange="edit(()=>current().behavior=this.value)">${['Pulse','Ripple','Bend','Fan out'].map(x=>'<option '+(x===l.behavior?'selected':'')+'>'+x+'</option>').join('')}</select></label>
+ ${choices('Response',['Pulse','Ripple','Bend','Fan out'],l.behavior,x=>`edit(()=>current().behavior='${x}')`)}
  <div class="spread"><h3>Frequency bands</h3><button class="link" onclick="edit(()=>current().bands=current().bands.length===8?[]:bands.map((_,i)=>i))">${l.bands.length===8?'None':'All'}</button></div><div class="grid">${bands.map((x,i)=>`<button class="band ${l.bands.includes(i)?'active':''}" aria-pressed="${l.bands.includes(i)}" onclick="edit(()=>current().bands=current().bands.includes(${i})?current().bands.filter(v=>v!==${i}):current().bands.concat(${i}))">${x}<small>${edges[i]}–${edges[i+1]} Hz</small><i></i></button>`).join('')}</div></div>`
 }
 function badge(i){return `<span class="badge ${i?'b':''}">${i?'B':'A'}</span>`}
 function refreshSidebar(){
  const who=people.indexOf(s)
  const cloth=page==='Patterns'
- settings.innerHTML=`<div class="spread block" id="personbar"><button onclick="editing=${who};panel('Listener')" title="Rename listener">${badge(who)}${esc(names[who])}${icon('down')}</button><button class="link" onclick="switchListener(${1-who})">Switch to ${who?'A':'B'}</button></div>
- ${cloth?textileBlock():`<div class="block"><div class="spread"><h2>Feeling map</h2><div class="row"><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button><button class="link" title="Describe feelings and edit the map" onclick="panel('Feelings')">${icon('settings')}</button></div></div>
+ settings.innerHTML=`<div class="block" id="personbar"><div class="people" role="group" aria-label="Listener">${people.map((_,i)=>`<button class="${i===who?'active':''}" aria-pressed="${i===who}" onclick="if(${i}!==people.indexOf(s))switchListener(${i})">${badge(i)}<span>${esc(names[i])}</span></button>`).join('')}</div><button title="Rename listener" onclick="editing=${who};panel('Listener')">${icon('Draw')}</button></div>
+ ${songBlock()}${cloth?textileBlock():`<div class="block"><div class="spread"><h2>Feeling map</h2><div class="row"><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button><button class="link" title="Describe feelings and edit the map" onclick="panel('Feelings')">${icon('settings')}</button></div></div>
  <canvas id="pad" tabindex="0" role="application" aria-label="Feeling map. Click or use arrow keys to mark a feeling at the current time."></canvas><div class="spread"><small id="feelNow"></small><small>${s.feelings.length} ${s.feelings.length===1?'mark':'marks'}</small></div></div>
  <div class="block">${range('Creative autonomy','s.auto',s.auto)}<div class="spread"><h2>Influence</h2><button class="link" aria-pressed="${s.solo}" onclick="edit(()=>s.solo=!s.solo)">${s.solo?'Use feelings':'Audio only'}</button></div>${range('Sound to feeling','s.mix',s.mix)}${range('Detail','s.genes.density',s.genes.density,.2,2,'×',.01)}
  ${s.lines.length&&s.structure.order?`<div class="spread" style="margin-top:16px"><small>Structure · ${structureName(s.structure)}</small><button class="link" title="Keep the drawn strokes and remove their repeats" onclick="edit(()=>s.structure=freeStructure())">Release</button></div>`:''}
- <details ${formOpen?'open':''} ontoggle="formOpen=this.open"><summary>Form</summary>${range('Twist','s.genes.twist',s.genes.twist,0,5,'',.01)}${range('Scale','s.genes.size',s.genes.size,.2,3,'×',.01)}${range('Growth','s.genes.growth',s.genes.growth,0,2,'',.01)}</details></div>`}
- <div class="block"><div class="spread"><h2>Palette</h2><button class="link" id="paletteName" onclick="panel('Colors')">${esc(paletteName())} ${icon('down')}</button></div><div class="inks" id="inks">${inksHTML()}</div></div>
+ <div class="spread"><h2>Form</h2></div>${range('Twist','s.genes.twist',s.genes.twist,0,5,'',.01)}${range('Scale','s.genes.size',s.genes.size,.2,3,'×',.01)}${range('Growth','s.genes.growth',s.genes.growth,0,2,'',.01)}</div>`}
+ <div class="block"><div class="spread"><h2>Palette</h2><button class="link" onclick="panel('Colors')">Edit colors</button></div><div id="palettes">${paletteButtons()}</div><div class="inks" id="inks">${inksHTML()}</div></div>
  ${page==='Genesis'?threadBlock():''}`
  settings.querySelectorAll('input[type=range]').forEach(trackFill)
  if(!cloth)setupPad()
 }
+// On phones and tablets the controls share the screen with the canvas and can be put away.
+const sheetOpen=()=>sheet??(page==='Patterns'||innerWidth>=700&&innerHeight>500)
+function toggleSheet(){sheet=!sheetOpen();refresh()}
+function threadSettings(){if(!sheetOpen()){sheet=true;refresh()}$('threadBlock').scrollIntoView({behavior:'smooth'})}
 function refresh(){
  dirty=true
  const canvasPage=canvasModes.includes(page),l=current()
- document.querySelector('nav').innerHTML=pages.map(m=>`<button class="${page===m?'active':''}" ${page===m?'aria-current="page"':''} onclick="workspace('${m}')">${icon(m)}${m==='Live'?'Live Canvas':m}</button>`).join('')
- document.querySelector('main').classList.toggle('wide',page==='Board'||page==='Compare')
+ document.querySelector('nav').innerHTML=pages.map(m=>`<button class="${page===m?'active':''}" ${page===m?'aria-current="page"':''} onclick="workspace('${m}')">${icon(m)}<span>${m==='Live'?'Live<em> Canvas</em>':m}</span></button>`).join('')
+ document.querySelector('main').classList.toggle('wide',page==='Board'||page==='Compare');document.querySelector('main').classList.toggle('sheet',sheetOpen())
+ $('controls').hidden=page==='Board'||page==='Compare';$('controls').setAttribute('aria-expanded',sheetOpen());$('controls').classList.toggle('on',sheetOpen())
  $('stage').hidden=!canvasPage;view.hidden=canvasPage;view.classList.toggle('cloth',page==='Patterns')
  $('info').textContent=(mode==='Live'?'Live Canvas':mode)+'  ·  Gen '+String(s.generation).padStart(2,'0')+(s.lines.length&&s.structure.order?'  ·  '+structureName(s.structure):'')
  const same=b=>b.length===l.bands.length&&b.every(i=>l.bands.includes(i))
  $('quick').hidden=page!=='Genesis'
- $('quick').innerHTML=groups.map(([n,b],i)=>`<button class="${same(b)?'active':''}" onclick="edit(()=>current().bands=groups[${i}][1].slice())">${n}<i></i></button>`).join('')+`<i class="sep"></i><button title="Thread settings" onclick="$('threadBlock').scrollIntoView({behavior:'smooth'})">Threads · ${s.lines.length}</button><button title="Show only drawn threads" aria-label="Show only drawn threads" aria-pressed="${s.isolate}" class="${s.isolate?'active':''}" onclick="edit(()=>s.isolate=!s.isolate)">${icon('eye')}</button>`
- $('tools').innerHTML=(mode==='Genesis'?['Draw','Select','Cut','Pan']:['Pan']).map(t=>`<button class="${tool===t?'active':''}" aria-pressed="${tool===t}" onclick="chooseTool('${t}')">${icon(t)}${t}</button>`).join('')+`<i class="sep"></i><button title="Undo (Ctrl Z)" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button><button title="Redo (Ctrl Y)" ${future.length?'':'disabled'} onclick="undo(1)">${icon('redo')}</button><button title="Clear threads" ${s.lines.length?'':'disabled'} onclick="clearArt()">${icon('trash')}</button><i class="sep"></i><button class="primary" onclick="panel('Evolve')">${icon('Evolve')}Evolve</button>`
- $('tip').textContent={Draw:'Draw a thread · Touch the first tip to close it',Select:'Click a thread to edit it',Cut:'Drag across a thread to split it',Pan:'Drag to move · Scroll to zoom'}[tool]
+ $('quick').innerHTML=groups.map(([n,b],i)=>`<button class="${same(b)?'active':''}" onclick="edit(()=>current().bands=groups[${i}][1].slice())">${n}<i></i></button>`).join('')+`<i class="sep"></i><button title="Thread settings" onclick="threadSettings()">Threads · ${s.lines.length}</button><button title="Show only drawn threads" aria-label="Show only drawn threads" aria-pressed="${s.isolate}" class="${s.isolate?'active':''}" onclick="edit(()=>s.isolate=!s.isolate)">${icon('eye')}</button>`
+ $('tools').innerHTML=(mode==='Genesis'?['Draw','Select','Cut','Pan']:['Pan']).map(t=>`<button class="${tool===t?'active':''}" aria-pressed="${tool===t}" onclick="chooseTool('${t}')">${icon(t)}<span>${t}</span></button>`).join('')+`<i class="sep"></i><button title="Undo (Ctrl Z)" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}<span>Undo</span></button><button title="Redo (Ctrl Y)" ${future.length?'':'disabled'} onclick="undo(1)">${icon('redo')}<span>Redo</span></button><button title="Clear threads" ${s.lines.length?'':'disabled'} onclick="clearArt()">${icon('trash')}<span>Clear</span></button><i class="sep"></i><button class="primary" onclick="panel('Evolve')">${icon('Evolve')}<span>Evolve</span></button>`
+ $('tip').textContent={Draw:'Draw a thread · Touch the first tip to close it',Select:'Click a thread to edit it',Cut:'Drag across a thread to split it',Pan:'Drag to move · Scroll or pinch to zoom'}[tool]
  art.style.cursor=tool==='Pan'?'grab':tool==='Select'?'pointer':'crosshair'
  refreshSidebar()
  if(!canvasPage)showView()
@@ -1002,11 +1283,21 @@ function unit(){return min(art.clientWidth/1000,art.clientHeight/720)}
 function point(e){const r=art.getBoundingClientRect();return {x:(e.clientX-r.left-r.width/2)/unit()/cam.z-cam.x,y:(e.clientY-r.top-r.height/2)/unit()/cam.z-cam.y}}
 function zoom(k,p={x:-cam.x,y:-cam.y}){cam.x=(p.x+cam.x)/k-p.x;cam.y=(p.y+cam.y)/k-p.y;cam.z*=k;$('scale').textContent=round(cam.z*100)+'%';dirty=true}
 function resetView(){cam={x:0,y:0,z:1};zoom(1)}
-function full(){if(document.fullscreenElement)document.exitFullscreen();else $('stage').requestFullscreen()}
+// iPhones have no fullscreen for pages, so there the canvas covers the page instead.
+function full(){
+ const el=$('stage');if(document.fullscreenElement)return document.exitFullscreen()
+ if(el.classList.contains('immersive')||!el.requestFullscreen)return el.classList.toggle('immersive')
+ el.requestFullscreen().catch(()=>el.classList.add('immersive'))
+}
 art.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.001),point(e))}
-let drag
+let drag,pinch=null
+const fingers=new Map()
+const grip=()=>{const [a,b]=fingers.values();return {clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2,gap:max(1,hypot(a.x-b.x,a.y-b.y))}}
 art.onpointerdown=e=>{
- if(drag)return
+ art.setPointerCapture(e.pointerId);fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+ // A second finger means zoom and move. The stroke the first finger began is taken back.
+ if(fingers.size===2){if(drag&&tool!=='Pan')Object.assign(s,past.pop());drag=null;pinch=grip();refresh();return}
+ if(drag||pinch)return
  const p=point(e)
  if(tool==='Select'){
   // A click on any repeat selects the stroke it came from.
@@ -1014,7 +1305,7 @@ art.onpointerdown=e=>{
   selected=s.lines.slice().reverse().find(l=>spots.some(p=>l.points.some((a,i)=>distance(p,a,l.points[i+1]||(l.closed?l.points[0]:a))<l.width/2+8/unit()/cam.z)))?.id
   refresh();return
  }
- art.setPointerCapture(e.pointerId);drag={p,start:e.timeStamp,id:e.pointerId}
+ drag={p,start:e.timeStamp,id:e.pointerId}
  if(tool!=='Pan')record()
  if(tool==='Draw'){drag.line={...clone(s.brush),id:crypto.randomUUID(),points:[],closed:false};s.lines.push(drag.line)}
  move(e)
@@ -1032,64 +1323,66 @@ function move(e){
   const l=drag.line,last=l.points.at(-1),elapsed=e.timeStamp-drag.start
   if(last&&dx===0&&dy===0)return
   const angle=Math.atan2(dy,dx),delta=angle-(last?.angle||0)
-  l.points.push({...p,angle,elapsed,time:player.currentTime,pressure:e.pointerType==='pen'?e.pressure:.5,speed:hypot(dx,dy)/max(1,elapsed-(last?.elapsed||0)),curve:last?Math.atan2(sin(delta),cos(delta)):0})
+  l.points.push({...p,angle,elapsed,time:clock(),pressure:e.pointerType==='pen'?e.pressure:.5,speed:hypot(dx,dy)/max(1,elapsed-(last?.elapsed||0)),curve:last?Math.atan2(sin(delta),cos(delta)):0})
   if(l.points.length===2)l.points[0].angle=angle
  }
  drag.p=point(e);dirty=true
 }
 art.onpointermove=e=>{
+ if(fingers.has(e.pointerId))fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+ if(pinch){
+  if(fingers.size===2){const now=grip(),p=point(pinch);zoom(now.gap/pinch.gap,p);const q=point(now);cam.x+=q.x-p.x;cam.y+=q.y-p.y;pinch=now}
+  return
+ }
  if(!drag)return
  const samples=e.getCoalescedEvents?.()
  if(samples?.length&&drag.line)for(const sample of samples)move(sample)
  else move(e)
 }
-art.onpointerup=e=>{if(!drag)return;move(e);let l=drag.line;if(l){let a=l.points[0],b=l.points.at(-1);l.closed=l.points.length>2&&hypot(a.x-b.x,a.y-b.y)<=l.width}drag=null;refresh()}
-art.onpointercancel=()=>{drag=null;refresh()}
-document.onkeydown=e=>{const el=e.target;if(modal.open||['SELECT','TEXTAREA'].includes(el.tagName)||el.tagName==='INPUT'&&el.type!=='range')return
+const lift=e=>{fingers.delete(e.pointerId);if(!fingers.size)pinch=null}
+art.onpointerup=e=>{lift(e);if(!drag||drag.id!==e.pointerId)return;move(e);let l=drag.line;if(l){let a=l.points[0],b=l.points.at(-1);l.closed=l.points.length>2&&hypot(a.x-b.x,a.y-b.y)<=l.width}drag=null;refresh()}
+art.onpointercancel=e=>{lift(e);drag=null;refresh()}
+document.onkeydown=e=>{const el=e.target;if(modal.open||el.tagName==='TEXTAREA'||el.tagName==='INPUT'&&el.type!=='range')return
  if(e.code==='Space'&&!(el.tagName==='BUTTON'&&el.matches(':focus-visible'))){e.preventDefault();toggle()}
  if(e.ctrlKey&&['z','y'].includes(e.key)){e.preventDefault();undo(e.key==='z'&&!e.shiftKey?-1:1)}
 }
 
 let audioName='',audioURL='',audioContext,selection,previousTime=-1
 $('music').onchange=async e=>{
- const file=e.target.files[0];if(!file)return;e.target.value=''
- try{
-  audioContext??=new AudioContext()
-  toast('Analyzing audio…')
-  const decoded=await audioContext.decodeAudioData(await file.arrayBuffer())
-  player.pause();URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(file);player.src=audioURL
-  buffer=decoded;cache.clear();audioName=file.name;readSong()
-  $('filename').textContent=audioName;$('subtitle').textContent='Local recording';$('duration').textContent=format(buffer.duration)
-  const data=buffer.getChannelData(0),relinked=pending&&pending.audio===audioName;peaks=Array(1600).fill(0)
-  for(let i=0;i<data.length;i+=max(1,Math.floor(data.length/3000000))){let j=Math.floor(i/data.length*1600);peaks[j]=max(peaks[j],abs(data[i]))}
-  player.onloadedmetadata=null
-  if(pending&&pending.audio===audioName){const saved=pending;region=saved.region;repeat=saved.repeat;player.onloadedmetadata=()=>{seek(saved.time);player.onloadedmetadata=null}}
-  else{region=null;repeat=false}
-  resample(!relinked)
-  pending=null;refresh();toast('Audio ready')
- }catch(error){toast('Unable to decode this file. Try WAV or MP3.')}
+ const [file,...rest]=e.target.files;if(!file)return;e.target.value=''
+ try{await loadAudio(file);for(const more of rest)addSong(more,more.name,'Local recording','');if(rest.length){refresh();toast(songs.length+' songs ready')}}catch(error){const text='Unable to decode this file. Try WAV or MP3.';if(modal.open&&$('message'))$('message').textContent=text;else toast(text)}
 }
-function seek(t){if(buffer&&Number.isFinite(t)){player.currentTime=clamp(t,0,buffer.duration);dirty=true}}
-function toggle(){if(!buffer)return $('music').click();if(player.paused)player.play().catch(()=>toast('Playback unavailable'));else player.pause()}
+async function loadAudio(file,about='Local recording',link=''){
+ audioContext??=new AudioContext()
+ toast('Analyzing audio…')
+ const decoded=await audioContext.decodeAudioData(await file.arrayBuffer())
+ closeDock();useSound(decoded,file,file.name,about,link);if(modal.open)modal.close()
+}
+function showTrack(name,about){$('filename').textContent=name;$('subtitle').textContent=about;$('duration').textContent=format(live?0:buffer?.duration||0)}
+const stillListening=()=>{if(live)toast('Finish listening first');return !!live}
+function seek(t){if(stillListening())return;if(buffer&&Number.isFinite(t)){player.currentTime=clamp(t,0,buffer.duration);dirty=true}}
+function toggle(){if(stillListening())return;if(!buffer)return panel('Add music');if(player.paused)player.play().catch(()=>toast('Playback unavailable'));else player.pause()}
 player.onplay=()=>{$('play').innerHTML=icon('pause')}
 player.onpause=()=>{$('play').innerHTML=icon('play');dirty=true}
 player.onended=()=>{if(repeat){seek(region?.[0]||0);player.play()}}
 $('volume').oninput=e=>{player.volume=e.target.value/100;trackFill(e.target)};player.volume=.8
-function jump(){if(!buffer)return;const v=prompt('Jump to minutes:seconds',format(player.currentTime));if(v)seek(v.split(':').reduce((x,y)=>x*60+Number(y),0))}
-function looping(){if(!buffer)return;repeat=!repeat;if(repeat&&region)seek(region[0]);dirty=true}
+function jump(){if(!buffer||stillListening())return;const v=prompt('Jump to minutes:seconds',format(clock()));if(v)seek(v.split(':').reduce((x,y)=>x*60+Number(y),0))}
+function looping(){if(!buffer||stillListening())return;repeat=!repeat;if(repeat&&region)seek(region[0]);dirty=true}
 function waveTime(e){return clamp((e.clientX-wave.getBoundingClientRect().left)/wave.clientWidth)*buffer.duration}
-wave.onpointerdown=e=>{if(buffer){wave.setPointerCapture(e.pointerId);selection=waveTime(e)}}
+wave.onkeydown=e=>{const d={ArrowLeft:-5,ArrowRight:5}[e.key];if(d&&buffer){e.preventDefault();seek(clock()+d)}}
+wave.onpointerdown=e=>{if(buffer&&!stillListening()){wave.setPointerCapture(e.pointerId);selection=waveTime(e)}}
 wave.onpointermove=e=>{if(selection!=null){region=[selection,waveTime(e)].sort((a,b)=>a-b);dirty=true}}
+wave.onpointercancel=()=>selection=null
 wave.onpointerup=e=>{if(selection==null)return;let t=waveTime(e);if(abs(selection-t)<.12){region=null;repeat=false;seek(t)}else{region=[selection,t].sort((a,b)=>a-b);repeat=true;seek(region[0])}selection=null}
 function drawWave(t){
  const w=wave.width=wave.clientWidth*2,h=wave.height=90,c=wave.getContext('2d'),duration=buffer?.duration||1
  if(region){c.fillStyle=repeat?'#c8b4ff38':'#ffffff12';c.fillRect(region[0]/duration*w,0,(region[1]-region[0])/duration*w,h)}
- for(let x=0;x<w;x+=6){let y=peaks[Math.floor(x/w*1600)]*36||2;c.fillStyle=x/w<t/duration?'#c8b4ff':'#5b5a66';c.fillRect(x,39-y,3,y*2)}
+ for(let x=0;x<w;x+=6){let y=peaks[Math.floor(x/w*peaks.length)]*36||2;c.fillStyle=x/w<t/duration?'#c8b4ff':'#5b5a66';c.fillRect(x,39-y,3,y*2)}
  if(buffer){
   s.feelings.forEach((e,i)=>{const x=e.time/duration*w;c.fillStyle=e.color;c.fillRect(x,h-6,(s.feelings[i+1]?.time??duration)/duration*w-x,6)})
   c.fillStyle='white';c.fillRect(clamp(t/duration*w,0,w-3),0,3,h)
  }
- $('time').textContent=format(t);$('loop').classList.toggle('active',repeat)
+ $('time').textContent=format(t);wave.setAttribute('aria-valuemax',round(duration));wave.setAttribute('aria-valuenow',round(t));wave.setAttribute('aria-valuetext',format(t)+' of '+format(buffer?duration:0));$('loop').classList.toggle('active',repeat)
 }
 new ResizeObserver(()=>{if(!art.clientWidth)return;art.width=art.clientWidth*min(2,devicePixelRatio);art.height=art.clientHeight*min(2,devicePixelRatio);dirty=true;draw()}).observe(art)
 new ResizeObserver(()=>{dirty=true;draw()}).observe(document.body)
@@ -1099,8 +1392,8 @@ function drawMeters(a){
  groups.forEach(([,b],i)=>{const el=$('quick').querySelectorAll('button i')[i];if(el)el.style.transform='scaleX('+max(...b.map(k=>a.bins[k]))+')'})
 }
 function draw(){
- if(repeat&&region&&!player.paused&&selection==null&&player.currentTime>=region[1])seek(region[0])
- const t=player.currentTime
+ if(repeat&&region&&!player.paused&&selection==null&&clock()>=region[1])seek(region[0])
+ const t=clock()
  if(dirty||t!==previousTime){
   if(canvasModes.includes(page)){
    paint(ctx,s,t,mode,cam)
@@ -1139,7 +1432,7 @@ function markFeeling(e){
 }
 // Marks closer than 0.4 s replace each other, so dragging during playback records a path.
 function placeFeeling(x,y){
- const time=player.currentTime,old=s.feelings.find(e=>abs(e.time-time)<.4)
+ const time=clock(),old=s.feelings.find(e=>abs(e.time-time)<.4)
  const mark={intensity:70,...feelAt(s.map,x,y),time:old?old.time:time}
  s.feelings=s.feelings.filter(e=>e!==old).concat(mark).sort((a,b)=>a.time-b.time);dirty=true
 }
@@ -1151,7 +1444,7 @@ function setupPad(){
  pad.onkeydown=e=>{
   const d={ArrowLeft:[-.05,0],ArrowRight:[.05,0],ArrowUp:[0,.05],ArrowDown:[0,-.05]}[e.key];if(!d)return
   e.preventDefault();e.stopPropagation()
-  const now=emotion(s,player.currentTime);record()
+  const now=emotion(s,clock());record()
   placeFeeling(clamp((now?(now.valence+100)/200:.5)+d[0]),clamp((now?now.energy/100:.5)+d[1]))
   refresh();$('pad').focus()
  }
@@ -1164,24 +1457,24 @@ const fine=t=>format(t)+'.'+Math.floor(t%1*10)
 function dock(id,label,value,max,unit){return `<div><label class="spread">${label}<output>${value}${unit}</output></label><input id="${id}" aria-label="${label}" type="range" max="${max}" value="${value}" onpointerdown="record()" onkeydown="if(event.key.startsWith('Arrow'))record()" oninput="this.previousElementSibling.lastChild.textContent=this.value+'${unit}';tunePalette('${id}',+this.value)"></div>`}
 function paletteView(){
  view.innerHTML=`<div class="spread head"><h1>Song Palette</h1><div class="row"><button class="edge" onclick="paletteCanvas().toBlob(b=>download(b,'palette.png'))">${icon('export')}Save PNG</button><button class="edge" onclick="json({palette:swatchCodes(s),hue:s.hue,range:s.spread},'palette.json')">Export JSON</button><button class="primary" onclick="pin('palette')">${icon('bookmark')}Save to board</button></div></div>
- <p>${buffer?'Six moments chosen by brightness, bass and level. Select a color to hear its moment, or copy its code.':'Load audio to sample its colors. Until then, the swatches preview your hue settings.'}</p>
+ <p>${buffer?'Six moments chosen by brightness, bass and level. Select a color to hear its moment, or copy its code.':'Add music to sample its colors. Until then, the swatches preview your hue settings.'}</p>
  <div id="samples"></div>
  <div class="spread timeTitle"><h2>Color through time</h2><button id="now" title="Copy current HEX" onclick="copyCode(this.lastChild.textContent)"><i></i><span></span></button></div>
  <div class="through"><canvas id="spectrum" height="8" aria-label="Song colors over time. Click to seek."></canvas><i id="sweep"></i></div>
  <div class="spread" id="marks">${[0,.25,.5,.75,1].map(k=>`<span>${format(k*(buffer?.duration||0))}</span>`).join('')}</div>
  <div id="hueDock">${dock('hue','Center hue',s.hue,359,'°')}${dock('spread','Hue range',s.spread,360,'°')}${dock('sat','Saturation',s.sat,100,'%')}${dock('light','Brightness',s.light,100,'%')}</div>
- <div class="spread head"><div class="row"><select aria-label="Color source" ${buffer?'':'disabled'} onchange="sampleColors(this.value)">${['Whole track','Selection','This moment'].map(x=>`<option ${x===s.scope?'selected':''} ${x==='Selection'&&!region?'disabled':''}>${x}</option>`).join('')}</select><button class="edge" onclick="edit(()=>Object.assign(s,{hue:213,spread:60,sat:100,light:100,linked:true}))">Reset to blue</button><button class="edge" onclick="copyCode(swatchCodes(s).join(' ').toUpperCase())">Copy HEX codes</button></div><button class="primary" id="linkPalette" onclick="edit(()=>s.linked=!s.linked)"></button></div>
+ <div class="spread head">${choices('Colors from',['Whole track',['Selection','Loop selection'],'This moment'],s.scope,x=>`sampleColors('${x}')`,x=>!buffer||!!live||x==='Selection'&&!region)}<div class="row"><button class="edge" onclick="edit(()=>Object.assign(s,{hue:213,spread:60,sat:100,light:100,linked:true}))">Reset to blue</button><button class="edge" onclick="copyCode(swatchCodes(s).join(' ').toUpperCase())">Copy HEX codes</button></div><button class="primary" id="linkPalette" onclick="edit(()=>s.linked=!s.linked)"></button></div>
  <p id="palHint" class="lead"></p>`
  const strip=$('spectrum')
  strip.onpointerdown=e=>{strip.setPointerCapture(e.pointerId);strip.onpointermove(e)}
  strip.onpointermove=e=>{if(buffer&&strip.hasPointerCapture(e.pointerId)){const r=strip.getBoundingClientRect();seek(clamp((e.clientX-r.left)/r.width)*buffer.duration)}}
  paintPalette()
 }
-function tunePalette(key,value){s[key]=value;s.linked=true;paintPalette();$('inks').innerHTML=inksHTML();$('paletteName').firstChild.textContent='Song colors ';dirty=true}
+function tunePalette(key,value){s[key]=value;s.linked=true;paintPalette();$('inks').innerHTML=inksHTML();$('palettes').innerHTML=paletteButtons();dirty=true}
 function sampleColors(scope,save=true){
  if(save)record()
  s.scope=scope
- const t=player.currentTime
+ const t=clock()
  s.song=scope==='This moment'?Array.from({length:6},(_,i)=>({...feature(t),off:(i-2.5)/2.5})):pickMoments(scope==='Selection'&&region?sampleSong(...region,120):songRows)
  if(save)refresh()
 }
@@ -1202,7 +1495,7 @@ function paintTimeline(el){
  const rows=buffer?songRows:s.song,c=el.getContext('2d');el.width=rows.length
  rows.forEach((d,i)=>{c.fillStyle=songColor(s,d);c.fillRect(i,0,1,el.height)})
 }
-function listenAt(t){if(!buffer)return toast('Load audio to hear this color');seek(t);if(player.paused)toggle()}
+function listenAt(t){if(!buffer)return toast('Add music to hear this color');seek(t);if(!playing())toggle()}
 function paletteCanvas(){
  const el=document.createElement('canvas'),c=el.getContext('2d'),codes=swatchCodes(s);el.width=1920;el.height=1170
  const text=(v,x,y,font,color)=>{c.font=font+' Inter,Arial';c.fillStyle=color;c.fillText(v,x,y,1780)}
@@ -1262,7 +1555,7 @@ function drawPair(t){
  })
 }
 function comparisonCanvas(){
- const el=document.createElement('canvas'),c=el.getContext('2d'),t=player.currentTime;el.width=1920;el.height=1040
+ const el=document.createElement('canvas'),c=el.getContext('2d'),t=clock();el.width=1920;el.height=1040
  c.fillStyle='#101014';c.fillRect(0,0,1920,1040);c.fillStyle='#ede6ff';c.font='bold 40px Inter,Arial';c.fillText('Sonicform   /   Compare listeners',60,90)
  c.fillStyle='#aaa9b6';c.font='24px Inter,Arial';c.fillText((audioName||'No audio loaded')+'   ·   '+format(t),60,132,1800)
  people.forEach((q,i)=>{
@@ -1288,17 +1581,19 @@ function download(blob,file){
 }
 function json(data,file='project.json'){download(new Blob([JSON.stringify(data)],{type:'application/json'}),file)}
 function pin(kind='art'){
- const t=player.currentTime,palette=kind==='palette',source=palette?paletteCanvas():kind==='pattern'?clothCanvas():render(s,960,600,t)
+ const t=clock(),palette=kind==='palette',source=palette?paletteCanvas():kind==='pattern'?clothCanvas():render(s,960,600,t)
  let canvas=source
  if(palette){canvas=document.createElement('canvas');canvas.width=960;canvas.height=585;canvas.getContext('2d').drawImage(source,0,0,960,585)}
  s.board.unshift({kind,state:snapshot(),time:t,mode,cam:clone(cam),image:canvas.toDataURL('image/webp',.92),ink:palette?swatchCodes(s):kind==='pattern'?clothColors(s).map(c=>'#'+c.map(v=>round(v).toString(16).padStart(2,'0')).join('')):visibleInks(s,t),note:'',audio:audioName})
  toast('Saved to Inspiration Board · '+format(t))
 }
 function restore(i){
- const item=s.board[i];record();Object.assign(s,clone(item.state));cam=clone(item.cam);zoom(1);seek(item.time);workspace(item.mode)
+ const item=s.board[i];record();Object.assign(s,clone(item.state));cam=clone(item.cam);zoom(1);workspace(item.mode)
  if(item.kind==='palette')workspace('Palette')
  if(item.kind==='pattern')workspace('Patterns')
- toast(item.audio&&item.audio!==audioName?'Load '+item.audio+' for the original sound':'Study restored')
+ const k=item.audio&&item.audio!==audioName?songs.findIndex(q=>q.name===item.audio):-1
+ if(k>=0&&!live){songs[k].time=item.time;playSong(k,true);return}
+ seek(item.time);toast(item.audio&&item.audio!==audioName?'Load '+item.audio+' for the original sound':'Study restored')
 }
 // With a drawing, each option is a more ordered version of it. Without one, the woven form varies.
 function variantsFor(){
@@ -1332,12 +1627,17 @@ function addFeeling(){
  s.feelings.sort((a,b)=>a.time-b.time);refresh();panel('Feelings')
 }
 function feelingList(){return s.feelings.map((e,i)=>`<div class="spread"><button onclick="seek(${e.time});modal.close()" style="color:${e.color}">${format(e.time)} · ${esc(e.label)}</button><small>Intensity ${e.intensity}% · Tension ${e.tension}%</small><button title="Remove" onclick="edit(()=>s.feelings.splice(${i},1));panel('Feelings')">${icon('trash')}</button></div>`).join('')}
-function setPreset(name){edit(()=>Object.assign(s,{linked:false,preset:name,palette:presets[name].slice()}));panel('Colors')}
+const usePreset=name=>Object.assign(s,{linked:false,preset:name,palette:presets[name].slice()})
+function setPreset(name){edit(()=>usePreset(name));panel('Colors')}
 function setSwatch(i,c){edit(()=>{s.palette[i]=c;s.preset='Custom'});panel('Colors')}
 function removeStudy(){s.board.splice(editing,1);modal.close();refresh()}
 function panel(m){
- atTime=player.currentTime;$('heading').textContent=m
+ atTime=clock();$('heading').textContent=m
  if(!modal.open)modal.showModal()
+ if(m==='Add music')body.innerHTML=`<div id="songList">${songRowsHTML()}</div><button class="primary wide" onclick="$('music').click()">${icon('upload')}Choose audio files</button>
+ <form onsubmit="event.preventDefault();openLink($('link').value)"><label for="link">Or paste a YouTube, Spotify or SoundCloud link</label><div class="row"><input id="link" type="text" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="https://" value="${esc(pending?.link||'')}"><button class="edge">Add song</button></div></form>
+ <p id="message" role="alert"></p>
+ <p>${canShareTab()?'Choose Share when asked and keep tab audio on. The song then plays once, and is added by itself when it ends.':'Allow the microphone when asked and turn the volume up. The song plays once out loud, and is added when it ends.'} Internet Archive and Audius links, and direct links to audio files, are added at once.</p>`
  if(m==='Evolve'){
   evolveTurn=0
   if(!s.lines.length&&(!s.auto||s.isolate)){body.innerHTML='<p>Draw a thread in Genesis to evolve it, or turn off isolation and raise creative autonomy to evolve the woven form.</p>';return}
@@ -1348,12 +1648,13 @@ function panel(m){
  <h3>Map regions</h3>${s.map.map((n,i)=>`<div class="row"><input type="text" maxlength="40" aria-label="Region name" value="${esc(n.name)}" onchange="edit(()=>s.map[${i}].name=this.value.trim()||'Feeling ${i+1}')"><input type="color" aria-label="Region color" value="${n.ink}" onchange="edit(()=>s.map[${i}].ink=this.value)"></div>`).join('')}<div class="row"><button class="edge" onclick="edit(()=>s.map=cornerMap());panel('Feelings')">Reset regions</button><button class="edge" ${s.feelings.length?'':'disabled'} onclick="edit(()=>s.feelings=[]);panel('Feelings')">Clear all marks</button></div>`
  if(m==='Listener')body.innerHTML=`<label>Name<input type="text" maxlength="40" value="${esc(names[editing])}" onchange="names[editing]=this.value.trim()||'Listener '+'AB'[editing];refresh()"></label><p>Each listener keeps a separate drawing, palette, feeling map and board. Playback is shared.</p><button class="primary" onclick="modal.close()">Done</button>`
  if(m==='Remove study')body.innerHTML='<p>Its saved image and note will be removed from this board. This cannot be undone.</p><button class="primary" onclick="removeStudy()">Remove study</button>'
- if(m==='Project')body.innerHTML=`<label>Project name <input id="project" type="text" value="${esc(nameOfProject)}" onchange="nameOfProject=this.value.trim()||'Untitled session'"></label><p>A project holds both listeners, drawings, feelings, boards and playback position. Audio stays separate, so load the same file again after opening a project.</p><div class="row wrap"><button class="primary" onclick="saveProject()">Save project</button><button class="edge" onclick="openProject(false)">Open project</button><button class="edge" onclick="openProject(true)">Import into ${esc(names[people.indexOf(s)])}</button><button class="edge" onclick="panel('Export')">Export PNG</button></div><p id="message" role="alert"></p>`
- if(m==='Export')body.innerHTML=`<p>${mode} at ${format(atTime)} · PNG</p><label class="spread">Long edge in pixels<select id="pixels" style="width:auto"><option>2048</option><option selected>4096</option><option>8192</option></select></label><label class="spread">Transparent background<input id="alpha" type="checkbox"></label><label class="spread">Seamless mirrored tile<input id="mirror" type="checkbox"></label><button class="primary" onclick="exportArt()">Download PNG</button>`
+ if(m==='Project')body.innerHTML=`<label>Project name <input id="project" type="text" value="${esc(nameOfProject)}" onchange="nameOfProject=this.value.trim()||'Untitled session'"></label><p>A project holds both listeners, drawings, feelings, boards and playback position. Audio stays separate, so add the same file or link again after opening a project.</p><div class="row wrap"><button class="primary" onclick="saveProject()">Save project</button><button class="edge" onclick="openProject(false)">Open project</button><button class="edge" onclick="openProject(true)">Import into ${esc(names[people.indexOf(s)])}</button><button class="edge" onclick="panel('Export')">Export PNG</button></div><p id="message" role="alert"></p>`
+ if(m==='Export')body.innerHTML=`<p>${mode} at ${format(atTime)} · PNG</p>${choices('Long edge in pixels',[2048,4096,8192],exportSize,x=>`exportSize=${x};panel('Export')`,undefined,'pixels')}<label class="spread">Transparent background<input id="alpha" type="checkbox" ${exportAlpha?'checked':''} onchange="exportAlpha=this.checked"></label><label class="spread">Seamless mirrored tile<input id="mirror" type="checkbox" ${exportMirror?'checked':''} onchange="exportMirror=this.checked"></label><button class="primary" onclick="exportArt()">Download PNG</button>`
  body.querySelectorAll('input[type=range]').forEach(trackFill)
 }
+let exportSize=4096,exportAlpha=false,exportMirror=false
 function exportCanvas(){
- const k=+$('pixels').value/max(art.width,art.height)
+ const k=exportSize/max(art.width,art.height)
  const mirror=$('mirror').checked,scale=mirror?k/2:k
  const source=render(s,round(art.width*scale),round(art.height*scale),atTime,mode,cam,$('alpha').checked)
  let output=source
@@ -1371,8 +1672,8 @@ function exportArt(){
  output.toBlob(blob=>{if(blob)download(blob,'artwork.png');else alert('Try a smaller export size.')})
  modal.close()
 }
-const appVersion=17
-function saveProject(){json({version:appVersion,name:nameOfProject,people,names,active:people.indexOf(s),mode,cam,audio:audioName||pending?.audio||'',time:buffer?player.currentTime:pending?.time||0,region:region||pending?.region||null,repeat})}
+const appVersion=18
+function saveProject(){json({version:appVersion,name:nameOfProject,people,names,active:people.indexOf(s),mode,cam,audio:audioName||pending?.audio||'',link:audioName?audioLink:pending?.link||'',time:buffer?clock():pending?.time||0,region:region||pending?.region||null,repeat})}
 // Fill fields added since a project was saved. Unknown fields are dropped.
 function upgrade(v){
  const base=defaults()
@@ -1397,7 +1698,7 @@ function validProject(p){
    v.lines.every(l=>/^[\w-]+$/.test(l.id)&&thread(l)&&l.points.length&&l.points.every(pt=>[pt.x,pt.y,pt.angle,pt.speed,pt.pressure,pt.curve].every(num)))&&
    v.feelings.every(e=>hex(e.color)&&[e.time,e.intensity,e.valence,e.tension,e.energy].every(num))
  }
- return [14,16,appVersion].includes(p.version)&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
+ return [14,16,17,appVersion].includes(p.version)&&(!p.link||text(p.link)&&!readLink(p.link).error)&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
 }
 // Projects from the standalone Genesis V14 page also say version 14 but use another schema.
 // Artwork genes, gravity wells and saved cards have no equivalent here and are left out.
@@ -1428,6 +1729,7 @@ function fromGenesis(d){
   })}
 }
 function loadProject(p,one,slot=people.indexOf(s)){
+ closeDock()
  if(p.sessions&&p.scene)p=fromGenesis(p)
  // The old Patterns view was a Genesis form, so its saved views reopen there.
  for(const x of [p,...p.people.flatMap(q=>q.board)])if(x.mode==='Patterns')x.mode='Genesis'
@@ -1439,12 +1741,15 @@ function loadProject(p,one,slot=people.indexOf(s)){
   player.pause();people=p.people;names=p.names||['Listener A','Listener B'];nameOfProject=String(p.name);cam=p.cam;zoom(1);mode=p.mode;slot=p.active
   if(keepAudio){region=p.region;repeat=p.repeat;seek(p.time);pending=null}
   else{
-   player.removeAttribute('src');player.load();buffer=null;cache.clear();peaks=[];songRows=[];repeat=false;region=null;audioName='';pending=p
-   $('filename').textContent=p.audio?'Relink '+p.audio:'No audio loaded';$('duration').textContent='0:00';$('subtitle').textContent='Load a local file'
+   keepPlace();clearSound();pending=p
+   $('filename').textContent=p.audio?'Relink '+p.audio:'No audio loaded';$('duration').textContent='0:00';$('subtitle').textContent=p.link?'Listen to its link again':'Choose a file or paste a link'
   }
  }
  if(buffer)resample(!one&&!p.audio)
- switchListener(slot);workspace(one?page:mode);modal.close();toast(one?'Listener imported':p.audio&&!buffer?'Load '+p.audio+' to restore playback':'Project opened')
+ switchListener(slot);workspace(one?page:mode);modal.close()
+ // A song already added this session comes back without being loaded again.
+ const known=!one&&!buffer&&p.audio?songs.indexOf(sameSong(p.audio,p.link)):-1;if(known>=0){playSong(known,true);return}
+ toast(one?'Listener imported':p.audio&&!buffer?'Load '+p.audio+' to restore playback':'Project opened')
 }
 function openProject(one,slot){
  const input=$('file');input.value=''
