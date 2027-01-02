@@ -1,4 +1,4 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sonicform V18</title>
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sonicform V19</title>
 <style>/* Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -113,7 +113,6 @@ main{display:grid;grid-template-columns:minmax(0,1fr) var(--panel);min-height:0}
 #quick{position:absolute;top:24px;left:47%;transform:translateX(-50%)}#quick button{position:relative}#quick button i{position:absolute;bottom:2px;left:12%;width:76%;height:2px;background:#bfa3ff;transform:scaleX(0);transform-origin:left}
 #genbar{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:9px;pointer-events:none}#tools{pointer-events:auto;border-radius:14px;padding:5px;gap:3px}#tools .primary{color:#24183c;background:#d2c1ff}#tip{font-size:12px;color:#cac4da;text-shadow:0 1px 5px #000;white-space:nowrap}
 #signal{gap:10px;color:#b6b3c4;font-size:12px;font-variant-numeric:tabular-nums}#meters{width:36px;height:21px}#scale{min-width:56px;font-variant-numeric:tabular-nums}
-@media(hover:hover){#stage:fullscreen :is(.topbar,.bottom,#genbar,#quick){opacity:0;transition:opacity .2s}#stage:fullscreen:is(:hover,:focus-within) :is(.topbar,.bottom,#genbar,#quick){opacity:1}}
 aside,#view{overflow:auto;scrollbar-width:thin;scrollbar-color:#37363e transparent}aside{background:var(--paper);border-left:1px solid var(--line)}
 .block{padding:clamp(14px,2vh,23px) clamp(19px,1.75vw,28px);border-bottom:1px solid var(--line)}#personbar{padding-block:13px;background:#1d1c24}#personbar button{padding:4px 0;font-size:12px}aside h2{min-width:0}aside svg{width:16px;height:16px}
 .badge{font-size:12px;display:inline-flex;flex:none;align-items:center;justify-content:center;border-radius:50%;width:25px;height:25px;background:#433660;color:#e1cdff;font-weight:700}.badge.b{background:#184442;color:#87e4d6}
@@ -160,7 +159,13 @@ aside .spread:has(>h2):not(:first-child){margin-top:20px}aside details{margin-to
 .songs{display:grid;gap:6px;margin-top:12px}.songs button{justify-content:flex-start;border:1px solid #35343f;background:#1b1b22;min-height:40px;min-width:0}.songs button.active,.songRow .option.active{background:#b59aff33;border-color:var(--accent);color:#e6dbff}.songs span,.songRow b,.songRow small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #songList:empty{display:none}#songList{display:grid;gap:7px;max-height:38dvh;overflow:auto}.songRow{display:flex;gap:6px;min-width:0}.songRow .option{min-width:0;flex:1;border:1px solid #3d3d49}.songRow .option span{min-width:0;flex:1;text-align:left}.songRow b{display:block;font-weight:600}
 #dock{position:fixed;z-index:15;left:25px;top:calc(var(--head) + 78px);width:min(350px,calc(100vw - 24px));background:#1b1b23;border:1px solid #4a4658;border-radius:16px;box-shadow:0 18px 60px #000b;padding:10px 12px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}#dock .spread button{flex:none}#dock h2{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#dock iframe{display:block;width:100%;height:166px;border:0;border-radius:10px;background:#000}#dock iframe.YouTube{height:204px}#dock iframe.Spotify{height:152px}#dockBody{display:grid;gap:10px}#dockBody .row{flex-wrap:wrap}#dock b{color:var(--ink);font-variant-numeric:tabular-nums}
-#stage.immersive{position:fixed;inset:0;z-index:25}
+#cloth{touch-action:none}#fullbar{display:none}html.immersive :is(#stage,#view.cloth){position:fixed;inset:0;z-index:25}
+html.immersive #fullbar{display:flex;position:fixed;z-index:26;left:max(14px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top))}html.immersive :is(#info,#clothState,.bottom){display:none}html.immersive .topbar{justify-content:flex-end;top:max(14px,env(safe-area-inset-top));left:14px;right:max(14px,env(safe-area-inset-right))}html.immersive .topbar [title="Full screen"]{display:none}
+html.immersive #quick{top:calc(74px + env(safe-area-inset-top));left:50%;transform:translateX(-50%)}html.immersive #genbar{bottom:max(14px,env(safe-area-inset-bottom))}
+html.immersive :is(.topbar,#genbar,#quick,#fullbar){transition:opacity .3s}html.immersive.quiet :is(.topbar,#genbar,#quick,#fullbar){opacity:0;pointer-events:none}html.immersive.quiet :is(.topbar,#genbar,#quick,#fullbar) *{pointer-events:none!important}html.immersive.quiet{cursor:none}
+#dock.slim{padding:8px 8px 8px 16px}#dock.slim>.spread{display:none}#dock.slim .row{flex-wrap:nowrap}
+.listenNow{justify-content:flex-start;gap:14px;padding:14px 18px;text-align:left}.listenNow svg{width:26px;height:26px}.listenNow b{display:block;font-size:16px}.listenNow small{color:#3b2d58;margin-top:2px}#clothEmpty .edge{margin-top:10px}
+#body form .row+.row{margin-top:10px}#body form .row+.row button{flex:1}.found{display:grid;gap:6px;margin-top:10px}.found .option{border:1px solid #3d3d49;min-width:0}.found .option span{min-width:0;flex:1;text-align:left}.found :is(b,small){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.found b{font-weight:600}.found small{margin-top:3px}#found:empty{display:none}.found .option.active:disabled{opacity:1}
 button,a.button,input[type=range]{touch-action:manipulation}input[type=range]{touch-action:pan-y}button,.bar,.topbar,#wave,#art,#pad{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
@@ -192,20 +197,21 @@ dialog{padding:16px}.variants{gap:8px}}
 footer{padding:0 max(12px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(12px,env(safe-area-inset-left));gap:12px}#track{width:110px}#cover,#seek .spread,#track small{display:none}#wave{height:34px}#volumeBox{display:none}.topbar{top:8px;left:8px;right:8px}#info,.bottom{display:none}.topbar{justify-content:flex-end}#quick{top:8px;left:8px;transform:none}#genbar{bottom:8px}#tools button{min-height:44px;padding:4px 6px;min-width:46px}#tools button svg{width:16px;height:16px}#dock{left:8px;top:54px;width:300px;max-height:calc(100dvh - 116px);overflow:auto}#dock iframe.Spotify{height:80px}#dock iframe.SoundCloud{height:120px}.topbar .primary{font-size:12px;padding:8px 10px}}
 @media(min-width:901px) and (max-width:1100px){nav button{flex-direction:column;gap:4px}.brand{font-size:17px}#track{width:150px}.pairStage{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>V18</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" id="controls" aria-controls="settings" onclick="toggleSheet()">Controls</button><button class="edge" onclick="panel('Add music')" data-icon="upload">Add music</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
+<header><div class="brand"><svg id="mark" viewBox="-25 -25 50 50" aria-hidden="true"></svg>Sonicform<small>V19</small></div><nav aria-label="Workspace"></nav><div class="row"><button class="edge" id="controls" aria-controls="settings" onclick="toggleSheet()">Controls</button><button class="edge" onclick="panel('Add music')" data-icon="upload">Add music</button><button onclick="panel('Project')" title="Project" data-icon="dots"></button></div></header>
 <main><section id="stage"><canvas id="art" aria-label="Evolving musical pattern"></canvas>
-<div class="topbar"><div class="floating" id="info"></div><div class="row"><button class="floating square" title="Export PNG" data-icon="export" onclick="panel('Export')"></button><button class="floating square" title="Immersive view" data-icon="expand" onclick="full()"></button><button class="primary" id="pin" data-icon="bookmark" onclick="pin()">Save to board</button></div></div>
+<div class="topbar"><div class="floating" id="info"></div><div class="row"><button class="floating square" title="Export PNG" data-icon="export" onclick="panel('Export')"></button><button class="floating square" title="Full screen" aria-label="Full screen" data-icon="expand" onclick="full()"></button><button class="primary" id="pin" data-icon="bookmark" onclick="pin()">Save to board</button></div></div>
 <div class="bar" id="quick" role="group" aria-label="Frequencies for the current thread"></div>
 <div class="bottom"><div id="signal"><canvas id="meters" width="72" height="42"></canvas><span id="stats"></span></div><div class="bar"><button data-icon="minus" title="Zoom out" onclick="zoom(.8)"></button><button id="scale" title="Reset view" onclick="resetView()">100%</button><button data-icon="plus" title="Zoom in" onclick="zoom(1.25)"></button></div></div>
 <div id="genbar"><div class="bar" id="tools"></div><div id="tip"></div></div></section>
 <section id="view" hidden></section><aside id="settings" aria-label="Settings"></aside></main>
-<footer><button id="track" onclick="panel('Add music')" title="Songs: switch or add"><canvas id="cover" width="110" height="110"></canvas><span><b id="filename">No audio loaded</b><small id="subtitle">Choose a file or paste a link</small></span></button>
+<footer><button id="track" onclick="panel('Add music')" title="Songs: switch or add"><canvas id="cover" width="110" height="110"></canvas><span><b id="filename">No audio loaded</b><small id="subtitle">Tap to find a song</small></span></button>
 <div class="row transport"><button title="Back 5 seconds" data-icon="back" onclick="seek(player.currentTime-5)"></button><button id="play" title="Play / pause" onclick="toggle()" data-icon="play"></button><button title="Forward 5 seconds" data-icon="next" onclick="seek(player.currentTime+5)"></button><button id="loop" data-icon="loop" onclick="looping()" title="Toggle loop"></button></div>
 <div id="seek"><canvas id="wave" tabindex="0" role="slider" aria-valuemin="0" aria-label="Song position. Drag to loop, or use the arrow keys."></canvas><div class="spread"><button id="time" onclick="jump()" title="Jump to time">0:00</button><span>Drag to loop</span><span id="duration">0:00</span></div></div>
 <label id="volumeBox"><span data-icon="volume"></span><input type="range" id="volume" aria-label="Volume" value="80"></label></footer>
+<div id="fullbar" class="bar"><button onclick="full(false)" data-icon="close">Exit</button><button id="fullPlay" title="Play / pause" aria-label="Play or pause" onclick="toggle()" data-icon="play"></button></div>
 <section id="dock" aria-label="Song player" hidden></section>
 <div id="toast" role="status"></div>
-<input type="file" hidden id="music" accept="audio/*" multiple><input type="file" hidden id="file" accept=".json"><audio id="player"></audio>
+<input type="file" hidden id="music" accept="audio/*,video/*,.mp3,.m4a,.wav,.ogg,.flac" multiple><input type="file" hidden id="file" accept=".json"><audio id="player"></audio>
 <dialog id="modal"><div class="spread"><h2 id="heading"></h2><button data-icon="close" onclick="modal.close()" title="Close"></button></div><div id="body"></div></dialog>
 <script>const {sin,cos,PI,hypot,min,max,round,abs}=Math,TAU=2*PI,clamp=(x,a=0,b=1)=>max(a,min(b,x))
 const edges=[30,85,180,360,750,1500,3000,6000,16000],bands=['Sub-bass','Bass','Low mids','Lower mids','Midrange','Upper mids','Presence','Air']
@@ -936,10 +942,23 @@ function clothFacts(){
  return [['Marks',p.sounds.length+(p.sounds.length>1?' kinds of sound':' kind of sound')],['Spacing',p.pulse>.25?p.bpm+' BPM, '+say(p.off,['on the beat','syncopated','off the beat']):'Free, no steady beat'],['Cover',say(p.intensity,['Quiet and open','Moderate','Intense and packed'])],['Lines',say(p.life,['Short, separate marks','Some held notes','Long flowing notes'])],['Order',orders[p.symmetry]],['Yarn',say(p.clear,['Coarse, from noisy sound','Medium','Fine, from clear tones'])]].map(([a,b])=>`<div class="spread"><span>${a}</span><b>${b}</b></div>`).join('')
 }
 function textileView(){
- view.innerHTML=`<canvas id="cloth" aria-label="Cloth generated by the song"></canvas><div class="topbar"><div class="floating" id="clothState"></div><div class="row"><button class="floating square" title="Download one seamless repeat" aria-label="Download one seamless repeat" ${clothReady()?'':'disabled'} onclick="exportCloth()">${icon('export')}</button><button class="primary" ${clothReady()?'':'disabled'} onclick="pin('pattern')">${icon('bookmark')}Save to board</button></div></div>
- <div class="blank" id="clothEmpty">${icon('Patterns')}<h2>Let the song make its cloth</h2><p>${buffer?s.textile.method==='CPPN'?'The song sets the weights of a small neural network, and the network colours every thread.':'The song’s sounds become the marks, its rhythm places them, and its intensity sets how they fill the cloth.':'Load a recording. Its own sounds, rhythm and intensity make the pattern.'}</p><button class="primary" onclick="generateTextile()">${buffer?'Generate':'Add music'}</button></div>`
- $('cloth').onwheel=e=>{e.preventDefault();s.textile.scale=clamp(round(s.textile.scale*Math.exp(-e.deltaY*.001)*10)/10,1,100);const input=$('clothScale').nextElementSibling;input.value=s.textile.scale;$('clothScale').lastChild.textContent=round(s.textile.scale)+'%';trackFill(input);dirty=true}
+ view.innerHTML=`<canvas id="cloth" aria-label="Cloth generated by the song"></canvas><div class="topbar"><div class="floating" id="clothState"></div><div class="row"><button class="floating square" title="Download one seamless repeat" aria-label="Download one seamless repeat" ${clothReady()?'':'disabled'} onclick="exportCloth()">${icon('export')}</button><button class="floating square" title="Full screen" aria-label="Full screen" ${clothReady()?'':'disabled'} onclick="full()">${icon('expand')}</button><button class="primary" ${clothReady()?'':'disabled'} onclick="pin('pattern')">${icon('bookmark')}Save to board</button></div></div>
+ <div class="blank" id="clothEmpty">${icon('Patterns')}<h2>Let the song make its cloth</h2><p>${buffer?s.textile.method==='CPPN'?'The song sets the weights of a small neural network, and the network colours every thread.':'The song’s sounds become the marks, its rhythm places them, and its intensity sets how they fill the cloth.':'Load a recording. Its own sounds, rhythm and intensity make the pattern.'}</p><button class="primary" onclick="generateTextile()">${buffer?'Generate':'Add music'}</button>${buffer?'':`<button class="edge" onclick="listenNow()">${icon('listen')}Listen now</button>`}</div>`
+ const el=$('cloth'),touches=new Map(),gap=()=>{const [a,b]=touches.values();return max(1,hypot(a.x-b.x,a.y-b.y))}
+ el.onwheel=e=>{e.preventDefault();sizeCloth(round(s.textile.scale*Math.exp(-e.deltaY*.001)*10)/10)}
+ el.onpointerdown=e=>touches.set(e.pointerId,{x:e.clientX,y:e.clientY})
+ el.onpointerup=el.onpointercancel=el.onpointerleave=e=>touches.delete(e.pointerId)
+ // Pinching changes the size of the repeat by the same amount as the fingers move apart.
+ el.onpointermove=e=>{
+  if(!touches.has(e.pointerId))return
+  const before=touches.size===2&&gap();touches.set(e.pointerId,{x:e.clientX,y:e.clientY})
+  if(before)sizeCloth(((110+9*s.textile.scale)*gap()/before-110)/9)
+ }
 }
+function sizeCloth(v){
+ s.textile.scale=clamp(v,1,100);const input=$('clothScale').nextElementSibling;input.value=s.textile.scale;$('clothScale').lastChild.textContent=round(s.textile.scale)+'%';trackFill(input);dirty=true
+}
+
 function textileBlock(){
  const t=s.textile
  return `<div class="block"><div class="spread"><h2>Song cloth</h2><button class="link" title="Undo" ${past.length?'':'disabled'} onclick="undo(-1)">${icon('undo')}</button></div>
@@ -1050,14 +1069,31 @@ addEventListener('message',e=>{
 })
 // Only desktop Chrome, Edge and similar browsers can share the sound of a tab.
 const canShareTab=()=>!!navigator.mediaDevices?.getDisplayMedia&&!!navigator.userAgentData&&!navigator.userAgentData.mobile
+// Hears whatever is playing, in any app or on any speaker, and draws at once.
+function listenNow(){
+ if(stillListening())return
+ player.pause();modal.close();const at=new Date().toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});let title='Heard '+at
+ for(let i=2;sameSong(title,'');i++)title='Heard '+at+' ('+i+')'
+ song={service:canShareTab()?'another tab':'the microphone',title,url:'',now:true,outside:true}
+ $('dock').hidden=false;$('dock').innerHTML=`<div class="spread"><h2 id="dockTitle">Listen now</h2><button data-close title="Stop and close" aria-label="Stop and close" onclick="closeDock()">${icon('close')}</button></div><div id="dockBody"></div>`
+ $('dockBody').innerHTML=`<p role="status">${canShareTab()?'Choose the tab with the song and keep tab audio on.':'Allow the microphone to begin.'}</p>`
+ listenTo(canShareTab()?'tab':'mic')
+}
 function dockState(note=''){
  const at=$('dockBody');if(!at)return
+ if(song?.now){
+  const tab=canShareTab();$('dock').classList.toggle('slim',!!live?.n)
+  if(live?.n){at.innerHTML=`<div class="spread"><span role="status">Listening <b id="heardTime">${format(clock())}</b></span><div class="row"><button class="edge" onclick="closeDock()">Cancel</button><button class="primary" title="Keep the song" onclick="finishListening()">Done</button></div></div>`;return}
+  at.innerHTML=live?`<p role="status">${live.kind==='tab'?'Ready. Play the song in its tab.':'Ready. Play the song out loud near this device. Another phone or a speaker works best.'}</p><div class="row"><button class="primary" ${live.n?'':'disabled'} onclick="finishListening()">Done</button><button class="edge" onclick="closeDock()">Cancel</button></div>`
+   :`<p role="status">${note}</p><div class="row wrap"><button class="primary" onclick="listenTo('${tab?'tab':'mic'}')">Try again</button>${tab?`<button class="edge" onclick="listenTo('mic')">Use microphone</button>`:''}</div>`
+  return
+ }
  if(live){at.innerHTML=`<p role="status">${live.n?`Listening <b id="heardTime">${format(clock())}</b>. The song is added when it ends, and you can draw meanwhile.`:song.outside?'Ready. Play the song in its tab.':'Starting the song. If it stays silent, press play in the player.'}</p><div class="row"><button class="primary" ${live.n?'':'disabled'} onclick="finishListening()">Finish now</button><button class="edge" onclick="cancelListening();dockState()">Cancel</button></div>`;return}
  const tab=canShareTab()
  at.innerHTML=`<p>${note||(tab?song.outside?'Choose Listen, pick the tab with the song and keep tab audio turned on.':'Choose Listen, keep “Also share tab audio” on and choose Share. The song starts by itself.':'Choose Listen and allow the microphone. The song plays out loud from this device, or play it on a speaker nearby.')}${song.service==='Spotify'&&!note?' Spotify plays only a short preview unless you are signed in there.':''}</p>
  <div class="row wrap"><button class="primary" onclick="listenTo('${tab?'tab':'mic'}')">${tab?'Listen':'Listen with microphone'}</button>${tab?`<button class="edge" onclick="listenTo('mic')">Use microphone</button>`:''}<a class="button edge" href="${song.url}" target="_blank" rel="noopener" onclick="song.outside=true;dockState()">Open in ${song.service}</a></div>`
 }
-function closeDock(){cancelListening();song=null;$('dock').hidden=true;$('dock').innerHTML=''}
+function closeDock(){cancelListening();song=null;$('dock').hidden=true;$('dock').classList.remove('slim');$('dock').innerHTML=''}
 
 const tapCode=`registerProcessor('tap',class extends AudioWorkletProcessor{
 constructor(){super();this.b=new Float32Array(2048);this.n=0}
@@ -1077,26 +1113,41 @@ async function listenTo(kind){
   if(!audioContext.tapped){const url=URL.createObjectURL(new Blob([tapCode],{type:'text/javascript'}));await audioContext.audioWorklet.addModule(url);audioContext.tapped=true;URL.revokeObjectURL(url)}
   const source=audioContext.createMediaStreamSource(new MediaStream(stream.getAudioTracks())),tap=new AudioWorkletNode(audioContext,'tap')
   tap.port.onmessage=e=>hearChunk(e.data);source.connect(tap).connect(audioContext.destination)
-  startListening(kind,audioContext.sampleRate,()=>{tap.port.onmessage=null;source.disconnect();tap.disconnect();stop()})
+  // A phone that goes to sleep stops listening, so the screen stays on meanwhile.
+  let awake;navigator.wakeLock?.request('screen').then(w=>{awake=w;if(!live)w.release()}).catch(()=>{})
+  startListening(kind,audioContext.sampleRate,()=>{tap.port.onmessage=null;source.disconnect();tap.disconnect();stop();awake?.release()})
   stream.getTracks().forEach(t=>t.onended=()=>finishListening());startPlayer()
  }catch{stop();dockState('This browser cannot listen here. Try the latest Chrome, Edge or Safari.')}
 }
 function startListening(kind,rate,stop){
  player.pause();keepPlace()
- live={kind,rate,stop,tries:0,n:0,last:0,top:0,data:new Float32Array(rate*60),peaks:[],rows:[],before:{buffer,peaks,region,repeat,name:$('filename').textContent,about:$('subtitle').textContent}}
+ live={kind,rate,stop,tries:0,n:0,last:0,top:0,raw:0,gain:1,cloth:null,data:new Float32Array(rate*60),peaks:[],rows:[],before:{buffer,peaks,region,repeat,name:$('filename').textContent,about:$('subtitle').textContent}}
  buffer={numberOfChannels:1,sampleRate:rate,get duration(){return max(.1,live?live.n/rate:0)},getChannelData:()=>live.data}
  cache.clear();hearing={buffer:null};peaks=live.peaks;region=null;repeat=false
+ // On Patterns the cloth forms from the first sound, and is made again from the whole song at the end.
+ if(song?.now){live.cloth=s.textile;if(page==='Patterns'||s.textile.source==='As it plays'){record();s.textile={...s.textile,source:'As it plays',print:null};heard={from:0,at:0}}}
  showTrack(song?.title||'Listening','Listening…');dockState();refresh()
+}
+// A microphone hears music far quieter than a recording. Everything heard is raised to one level, set by its loudest moment.
+function raise(x){
+ let top=live.raw;for(const v of x)top=max(top,abs(v));const gain=min(30,.8/max(top,1e-4))
+ if(top>live.raw*1.1||!live.raw){
+  const k=gain/live.gain;if(live.n){for(let i=0;i<live.n;i++)live.data[i]*=k;live.peaks.forEach((v,i)=>live.peaks[i]=v*k);cache.clear();live.rows.forEach(a=>a.rms*=k);live.top*=k}
+  live.raw=top;live.gain=gain
+ }
+ return x.map(v=>v*live.gain)
 }
 // Time starts at the first sound, so silence before pressing play never shifts the drawing or the feelings.
 function hearChunk(x){
  if(!live)return
  const gate=live.kind==='tab'?.001:.012,first=!live.n
  if(first){const i=x.findIndex(v=>abs(v)>gate);if(i<0)return;x=x.subarray(i)}
+ if(live.kind==='mic')x=raise(x)
+ const loud=live.kind==='mic'?max(gate*live.gain,song?.now?.04:0):gate
  if(live.n+x.length>live.data.length){const more=new Float32Array(live.data.length*2);more.set(live.data);live.data=more}
  live.data.set(x,live.n)
  const hop=live.rate/20
- for(let i=0;i<x.length;i++){const v=abs(x[i]),k=Math.floor((live.n+i)/hop);live.peaks[k]=max(live.peaks[k]||0,v);if(v>gate)live.last=live.n+i;if(v>live.top)live.top=v}
+ for(let i=0;i<x.length;i++){const v=abs(x[i]),k=Math.floor((live.n+i)/hop);live.peaks[k]=max(live.peaks[k]||0,v);if(v>loud)live.last=live.n+i;if(v>live.top)live.top=v}
  live.n+=x.length
  if(first)dockState()
  // The color scale needs the song's own range, which is learned as it plays.
@@ -1104,22 +1155,23 @@ function hearChunk(x){
   live.rows.push(spectrum(round(clock()*30)));const top=max(1e-5,...live.rows.map(a=>a.rms)),tones=live.rows.filter(a=>a.rms>top*.03).map(brightness)
   songRange={low:min(...tones),high:max(...tones),peak:top};if($('heardTime'))$('heardTime').textContent=format(clock());$('duration').textContent=format(clock())
  }
- if(live.n>longest*live.rate||live.kind==='tab'&&live.n-live.last>10*live.rate)finishListening()
+ if(live.n>longest*live.rate||(live.kind==='tab'||song?.now)&&live.n-live.last>(live.kind==='tab'?10:14)*live.rate)finishListening()
 }
 function cancelListening(){
  if(!live)return
- const {stop,before}=live;live=null;stop()
+ const {stop,before,cloth}=live;live=null;stop();if(cloth){s.textile=cloth;heard=null}
  ;({buffer,peaks,region,repeat}=before);cache.clear();hearing={buffer:null}
  showTrack(before.name,before.about);if(buffer)readSong();refresh()
 }
 function finishListening(){
  if(!live)return
- const {n,last,rate,data,top,kind}=live,length=min(n,last+round(rate/2))
+ const {n,last,rate,data,top,kind,cloth}=live,length=min(n,last+round(rate/2))
  if(length<rate){cancelListening();return dockState('No sound was heard. Check that the song is playing and not muted, then listen again.')}
  // Quiet listening is raised to the level of a normal recording.
  const heard=data.slice(0,length),gain=max(1,min(kind==='mic'?30:8,.9/top));for(let i=0;i<length;i++)heard[i]*=gain
  const {title,service,url}=song;live.stop();live=null;nowSong=null
  useSound({duration:length/rate,numberOfChannels:1,sampleRate:rate,getChannelData:()=>heard},wavOf(heard,rate),title,'Heard from '+service,url)
+ if(cloth){s.textile={...s.textile,source:cloth.source==='Loop selection'?'Whole track':cloth.source};if(s.textile.source==='Whole track'&&(page==='Patterns'||s.textile.print))generateTextile();else refresh()}
  closeDock()
 }
 function wavOf(data,rate){
@@ -1131,7 +1183,7 @@ function wavOf(data,rate){
  return new Blob([out.buffer],{type:'audio/wav'})
 }
 
-// Songs added during this session. Their files stay in memory, so switching needs no second import.
+// Songs added now or on earlier visits. Switching between them needs no second import.
 let songs=[],nowSong=null,songUse=0
 const sameSong=(name,link)=>songs.find(q=>link?q.link===link:!q.link&&q.name===name)
 // Remember where the current song was left before another takes over.
@@ -1140,14 +1192,15 @@ function addSong(file,name,about,link,decoded=null){
  let item=sameSong(name,link)
  if(item&&item.file===file){item.decoded??=decoded;return item}
  if(!item){item={};songs.push(item)}
- return Object.assign(item,{file,name,about,link,decoded,time:0,region:null,repeat:false,used:0})
+ Object.assign(item,{file,name,about,link,decoded,time:0,region:null,repeat:false,used:0});rememberSong(item)
+ return item
 }
 function useSound(decoded,file,name,about,link){
  keepPlace();const item=addSong(file,name,about,link,decoded);item.decoded=decoded;item.used=++songUse
  // Decoded sound is large, so only the three most recent songs keep theirs. Others decode again when chosen.
  songs.filter(q=>q.decoded).sort((a,b)=>b.used-a.used).slice(3).forEach(q=>q.decoded=null)
  const relinked=pending&&(pending.audio===name||!!link&&pending.link===link),place=relinked?pending:item
- nowSong=item;player.pause();URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(file);player.onloadedmetadata=null;player.src=audioURL
+ nowSong=item;markLast(item);player.pause();URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(file);player.onloadedmetadata=null;player.src=audioURL
  buffer=decoded;cache.clear();audioName=name;audioLink=link;heard=null;readSong();showTrack(name,about)
  const data=buffer.getChannelData(0);peaks=Array(1600).fill(0)
  for(let i=0;i<data.length;i+=max(1,Math.floor(data.length/3000000))){let j=Math.floor(i/data.length*1600);peaks[j]=max(peaks[j],abs(data[i]))}
@@ -1173,24 +1226,109 @@ async function playSong(i,keepCloth=false){
 }
 function clearSound(){
  player.pause();player.removeAttribute('src');player.load();buffer=null;nowSong=null;cache.clear();hearing={buffer:null};heard=null;peaks=[];songRows=[];repeat=false;region=null;audioName=audioLink=''
- showTrack('No audio loaded','Choose a file or paste a link')
+ showTrack('No audio loaded','Tap to find a song')
 }
 function removeSong(i){
  const item=songs[i];if(!item||live&&stillListening())return
- songs.splice(i,1)
+ songs.splice(i,1);forgetSong(item)
  if(item===nowSong){clearSound();if(songs.length)playSong(min(i,songs.length-1));else refresh()}else refresh()
  if(modal.open&&$('songList'))$('songList').innerHTML=songRowsHTML()
 }
 function songRowsHTML(){
- return songs.length?`<h3>Songs in this session</h3>${songs.map((q,i)=>`<div class="songRow"><button class="option ${q===nowSong?'active':''}" aria-pressed="${q===nowSong}" onclick="playSong(${i})">${icon(q===nowSong?'volume':'play')}<span><b>${esc(q.name)}</b><small>${esc(q.about)}</small></span></button><button title="Remove ${esc(q.name)}" onclick="removeSong(${i})">${icon('trash')}</button></div>`).join('')}`:''
+ return songs.length?`<h3>Your songs</h3>${songs.map((q,i)=>`<div class="songRow"><button class="option ${q===nowSong?'active':''}" aria-pressed="${q===nowSong}" onclick="playSong(${i})">${icon(q===nowSong?'volume':'play')}<span><b>${esc(q.name)}</b><small>${esc(q.about)}</small></span></button><button title="Remove ${esc(q.name)}" onclick="removeSong(${i})">${icon('trash')}</button></div>`).join('')}`:''
 }
 // The sidebar shows a button for every song once there is something to switch between.
 function songBlock(){
  return songs.length>1?`<div class="block"><div class="spread"><h2>Songs</h2><button class="link" onclick="panel('Add music')">Add or remove</button></div><div class="songs" role="group" aria-label="Songs">${songs.map((q,i)=>`<button class="${q===nowSong?'active':''}" aria-pressed="${q===nowSong}" title="${esc(q.name)}" onclick="playSong(${i})">${icon(q===nowSong?'volume':'play')}<span>${esc(q.name)}</span></button>`).join('')}</div></div>`:''
 }
 
+// Songs stay in this browser between visits. They are kept in its own storage and never sent anywhere.
+let remembering=true,storeOpen=null
+const keepAtMost={songs:20,bytes:300e6}
+function songStore(){
+ return storeOpen??=new Promise((done,fail)=>{const r=indexedDB.open('sonicform',1);r.onupgradeneeded=()=>r.result.createObjectStore('songs',{keyPath:'id'});r.onsuccess=()=>done(r.result);r.onerror=()=>{storeOpen=null;fail(r.error)}})
+}
+async function inStore(mode,work){
+ const t=(await songStore()).transaction('songs',mode),r=work(t.objectStore('songs'))
+ return new Promise((done,fail)=>{t.oncomplete=()=>done(r.result);t.onerror=t.onabort=()=>fail(t.error)})
+}
+async function rememberSong(item){
+ if(!remembering)return
+ const file=item.file,old=item.id,id=item.id=crypto.randomUUID()
+ try{
+  // A copy is stored, because a phone may withdraw access to the picked file later.
+  const copy=new Blob([await file.arrayBuffer()],{type:file.type})
+  if(copy.size>keepAtMost.bytes/2||item.file!==file||!songs.includes(item))return
+  await inStore('readwrite',o=>{if(old)o.delete(old);return o.put({id,file:copy,size:copy.size,name:item.name,about:item.about,link:item.link,added:Date.now()})})
+  if(!songs.includes(item))return forgetSong(item)
+  const kept=(await inStore('readonly',o=>o.getAll())).sort((a,b)=>b.added-a.added);let bytes=0
+  for(const [i,q] of kept.entries())if((bytes+=q.size)>keepAtMost.bytes||i>=keepAtMost.songs)await inStore('readwrite',o=>o.delete(q.id))
+ }catch{if(remembering)toast('No room to remember '+item.name+'. It stays until you close the page.')}
+}
+function forgetSong(item){if(remembering&&item.id)inStore('readwrite',o=>o.delete(item.id)).catch(()=>{})}
+function markLast(item){if(remembering&&item.id)try{localStorage.setItem('sonicform-last',item.id)}catch{}}
+// Brings back the songs of earlier visits and opens the one used last, unless something else was opened meanwhile.
+async function recallSongs(open=true){
+ try{
+  const kept=(await inStore('readonly',o=>o.getAll())).sort((a,b)=>a.added-b.added);if(!remembering||!kept.length)return
+  const back=kept.filter(q=>!sameSong(q.name,q.link)).map(({id,file,name,about,link})=>({id,file,name,about,link,decoded:null,time:0,region:null,repeat:false,used:0}))
+  songs.unshift(...back);refresh();if(modal.open&&$('songList'))$('songList').innerHTML=songRowsHTML()
+  if(!open||buffer||live||pending)return
+  let last;try{last=localStorage.getItem('sonicform-last')}catch{}
+  await playSong(max(0,back.findIndex(q=>q.id===last)))
+ }catch{}
+}
+
+// Find music by name. Audius and the Internet Archive let other sites search and load their songs, so a tap is enough.
+let found=[],findTurn=0,picking=false
+const looksLikeLink=v=>/^(https?:\/\/|spotify:)/i.test(v)||/^[\w-]+(\.[\w-]+)+\/\S/.test(v)
+const fromAudius=list=>list.filter(q=>q.is_streamable&&!q.is_stream_gated&&q.permalink&&q.duration>=10&&q.duration<=longest).map(q=>({title:q.title,by:q.user.name,url:'https://audius.co'+q.permalink,about:'Audius · '+format(q.duration)}))
+const fromArchive=list=>list.map(q=>({title:String(q.title),by:[q.creator].flat().filter(Boolean).slice(0,2).join(', '),url:'https://archive.org/details/'+q.identifier,about:'Internet Archive'}))
+async function askCatalog(url){const got=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!got.ok)throw 0;return got.json()}
+function searchAudius(words){return askCatalog('https://api.audius.co/v1/tracks/'+(words?'search?query='+encodeURIComponent(words)+'&limit=12':'trending?limit=12')).then(r=>fromAudius(r.data||[]))}
+function searchArchive(words){
+ // Only collections whose makers or curators share them openly.
+ const each=words.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];if(!each.length)return Promise.resolve([])
+ const q=`mediatype:audio AND collection:(netlabels OR jamendo-albums OR georgeblood OR musopen) AND ${each.map(w=>`(title:"${w}" OR creator:"${w}")`).join(' AND ')} AND NOT access-restricted-item:true`
+ return askCatalog(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(q)}&fl[]=identifier&fl[]=title&fl[]=creator&sort[]=${encodeURIComponent('downloads desc')}&rows=6&output=json`).then(r=>fromArchive(r.response.docs))
+}
+// One box takes both: a link is added, anything else is searched for.
+function findMusic(text){text=text.trim();if(!text)return suggestMusic();return looksLikeLink(text)?openLink(text):showFound(text)}
+function suggestMusic(){return showFound('')}
+async function showFound(words){
+ const turn=++findTurn,box=()=>turn===findTurn&&modal.open&&$('found'),el=box();if(!el)return
+ $('message').textContent='';el.innerHTML=`<p role="status">${words?'Searching…':'Loading popular songs…'}</p>`
+ const got=await Promise.allSettled([searchAudius(words),words?searchArchive(words):[]]),now=box();if(!now)return
+ const [a,b]=got.map(r=>r.status==='fulfilled'?r.value:[]);found=[...a.slice(0,8),...b]
+ const failed=got.every(r=>r.status==='rejected')||!words&&got[0].status==='rejected'
+ now.innerHTML=(found.length?`<h3>${words?'Tap a song to add it':'Popular on Audius now'}</h3><div class="found">${found.map((q,i)=>`<button class="option" onclick="pickSong(${i})">${icon('plus')}<span><b>${esc(q.title)}</b><small>${esc([q.by,q.about].filter(Boolean).join(' · '))}</small></span></button>`).join('')}</div>`:`<p role="status">${failed?'The music catalogs cannot be reached. Check your connection and try again.':words?'No free song matches “'+esc(words)+'”.':''}</p>`)+
+  (words?`<p>Not the one? <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(words)}" target="_blank" rel="noopener">Find it on YouTube</a>, copy its link and paste it above.</p>`:'')
+}
+async function pickSong(i){
+ const q=found[i],row=$('found').querySelectorAll('.option')[i];if(!q||picking||stillListening())return
+ picking=true;$('found').querySelectorAll('button').forEach(b=>b.disabled=true);row.classList.add('active');row.querySelector('small').textContent='Adding…';row.scrollIntoView({block:'nearest'})
+ try{await openLink(q.url);if(nowSong?.link===readLink(q.url).url)startSong()}
+ finally{picking=false;if(modal.open&&row.isConnected){$('found').querySelectorAll('button').forEach(b=>b.disabled=false);row.classList.remove('active');row.querySelector('small').textContent='Could not be added. Try another.'}}
+}
+// A song picked by name plays at once, and a whole-track cloth is made from it.
+function startSong(){
+ if((page==='Patterns'||s.textile.print)&&s.textile.source==='Whole track')generateTextile()
+ player.play().catch(()=>toast('Song added. Press play to hear it.'))
+}
+async function pasteLink(){
+ try{const text=(await navigator.clipboard.readText()).trim();if(!text)throw 0;$('link').value=text;findMusic(text)}
+ catch{$('link').focus();$('message').textContent='Press and hold the box, then choose Paste.'}
+}
+// A link pasted anywhere on the page is added without opening the panel first.
+document.addEventListener('paste',e=>{
+ const text=e.clipboardData?.getData('text').trim()||''
+ if(modal.open||/^(INPUT|TEXTAREA)$/.test(e.target.tagName)||!looksLikeLink(text)||stillListening())return
+ e.preventDefault();panel('Add music');$('link').value=text;openLink(text)
+})
+
 const $=id=>document.getElementById(id),clone=structuredClone
 const paths={
+listen:'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3ZM5 11v1a7 7 0 0 0 14 0v-1M12 19v3',
 upload:'M12 16V3M7 8l5-5 5 5M4 14v6h16v-6',export:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',dots:'M4 12h.5m7.5 0h.5m7.5 0h.5',down:'m6 9 6 6 6-6',left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7',
 Live:'M2 12v1m4-5v9m4-14v18m4-15v12m4-9v6m4-4v2',Genesis:'M3 9C5 -1 17 2 13 13S0 15 6 7 22 5 21 13 4 24 3 15 17 1 19 11 8 23 7 13 16 3 16 12 8 18 10 11 15 13 12 13',Evolve:'M10 4Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 4ZM19 2v6m-3-3h6',Palette:'M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 2-3l-.5-1a2 2 0 0 1 2-3H19c4 0 3-11-7-11ZM8 9h.5M12 7h.5M16 9h.5M7 13h.5',Patterns:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',Board:'M3 4h7v10H3zM14 4h7v5h-7zM14 13h7v7h-7zM3 18h7v2H3z',Compare:'M9 3H4v18h5ZM15 3h5v18h-5ZM12 2v20',
 undo:'M9 5 4 10l5 5M4 10h10a6 6 0 0 1 6 6v2',redo:'M15 5l5 5-5 5M20 10h-10a6 6 0 0 0-6 6v2',trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',bookmark:'M6 4Q6 3 8 3h8q2 0 2 2v16l-6-4-6 4Z',minus:'M5 12h14',plus:'M5 12h14m-7-7v14',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',
@@ -1259,7 +1397,7 @@ function refreshSidebar(){
 // On phones and tablets the controls share the screen with the canvas and can be put away.
 const sheetOpen=()=>sheet??(page==='Patterns'||innerWidth>=700&&innerHeight>500)
 function toggleSheet(){sheet=!sheetOpen();refresh()}
-function threadSettings(){if(!sheetOpen()){sheet=true;refresh()}$('threadBlock').scrollIntoView({behavior:'smooth'})}
+function threadSettings(){if(immersive())full(false);if(!sheetOpen()){sheet=true;refresh()}$('threadBlock').scrollIntoView({behavior:'smooth'})}
 function refresh(){
  dirty=true
  const canvasPage=canvasModes.includes(page),l=current()
@@ -1283,12 +1421,6 @@ function unit(){return min(art.clientWidth/1000,art.clientHeight/720)}
 function point(e){const r=art.getBoundingClientRect();return {x:(e.clientX-r.left-r.width/2)/unit()/cam.z-cam.x,y:(e.clientY-r.top-r.height/2)/unit()/cam.z-cam.y}}
 function zoom(k,p={x:-cam.x,y:-cam.y}){cam.x=(p.x+cam.x)/k-p.x;cam.y=(p.y+cam.y)/k-p.y;cam.z*=k;$('scale').textContent=round(cam.z*100)+'%';dirty=true}
 function resetView(){cam={x:0,y:0,z:1};zoom(1)}
-// iPhones have no fullscreen for pages, so there the canvas covers the page instead.
-function full(){
- const el=$('stage');if(document.fullscreenElement)return document.exitFullscreen()
- if(el.classList.contains('immersive')||!el.requestFullscreen)return el.classList.toggle('immersive')
- el.requestFullscreen().catch(()=>el.classList.add('immersive'))
-}
 art.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.001),point(e))}
 let drag,pinch=null
 const fingers=new Map()
@@ -1350,20 +1482,26 @@ document.onkeydown=e=>{const el=e.target;if(modal.open||el.tagName==='TEXTAREA'|
 let audioName='',audioURL='',audioContext,selection,previousTime=-1
 $('music').onchange=async e=>{
  const [file,...rest]=e.target.files;if(!file)return;e.target.value=''
- try{await loadAudio(file);for(const more of rest)addSong(more,more.name,'Local recording','');if(rest.length){refresh();toast(songs.length+' songs ready')}}catch(error){const text='Unable to decode this file. Try WAV or MP3.';if(modal.open&&$('message'))$('message').textContent=text;else toast(text)}
+ try{await loadAudio(file);for(const more of rest)addSong(more,more.name,'Local recording','');if(rest.length){refresh();toast(songs.length+' songs ready')}}catch(error){const text='Unable to decode this file. Try an MP3, M4A or WAV file, or an MP4 video.';if(modal.open&&$('message'))$('message').textContent=text;else toast(text)}
 }
 async function loadAudio(file,about='Local recording',link=''){
  audioContext??=new AudioContext()
  toast('Analyzing audio…')
  const decoded=await audioContext.decodeAudioData(await file.arrayBuffer())
+ // Only the sound of a video is kept, which is much smaller than its picture.
+ if(file.type.startsWith('video/')){
+  const parts=Array.from({length:decoded.numberOfChannels},(_,c)=>decoded.getChannelData(c)),one=new Float32Array(decoded.length)
+  for(const p of parts)for(let i=0;i<p.length;i++)one[i]+=p[i]/parts.length
+  file=new File([wavOf(one,decoded.sampleRate)],file.name.replace(/\.\w+$/,''),{type:'audio/wav'})
+ }
  closeDock();useSound(decoded,file,file.name,about,link);if(modal.open)modal.close()
 }
 function showTrack(name,about){$('filename').textContent=name;$('subtitle').textContent=about;$('duration').textContent=format(live?0:buffer?.duration||0)}
 const stillListening=()=>{if(live)toast('Finish listening first');return !!live}
 function seek(t){if(stillListening())return;if(buffer&&Number.isFinite(t)){player.currentTime=clamp(t,0,buffer.duration);dirty=true}}
 function toggle(){if(stillListening())return;if(!buffer)return panel('Add music');if(player.paused)player.play().catch(()=>toast('Playback unavailable'));else player.pause()}
-player.onplay=()=>{$('play').innerHTML=icon('pause')}
-player.onpause=()=>{$('play').innerHTML=icon('play');dirty=true}
+player.onplay=()=>{$('play').innerHTML=$('fullPlay').innerHTML=icon('pause')}
+player.onpause=()=>{$('play').innerHTML=$('fullPlay').innerHTML=icon('play');dirty=true}
 player.onended=()=>{if(repeat){seek(region?.[0]||0);player.play()}}
 $('volume').oninput=e=>{player.volume=e.target.value/100;trackFill(e.target)};player.volume=.8
 function jump(){if(!buffer||stillListening())return;const v=prompt('Jump to minutes:seconds',format(clock()));if(v)seek(v.split(':').reduce((x,y)=>x*60+Number(y),0))}
@@ -1634,10 +1772,14 @@ function removeStudy(){s.board.splice(editing,1);modal.close();refresh()}
 function panel(m){
  atTime=clock();$('heading').textContent=m
  if(!modal.open)modal.showModal()
- if(m==='Add music')body.innerHTML=`<div id="songList">${songRowsHTML()}</div><button class="primary wide" onclick="$('music').click()">${icon('upload')}Choose audio files</button>
- <form onsubmit="event.preventDefault();openLink($('link').value)"><label for="link">Or paste a YouTube, Spotify or SoundCloud link</label><div class="row"><input id="link" type="text" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="https://" value="${esc(pending?.link||'')}"><button class="edge">Add song</button></div></form>
- <p id="message" role="alert"></p>
- <p>${canShareTab()?'Choose Share when asked and keep tab audio on. The song then plays once, and is added by itself when it ends.':'Allow the microphone when asked and turn the volume up. The song plays once out loud, and is added when it ends.'} Internet Archive and Audius links, and direct links to audio files, are added at once.</p>`
+ if(m==='Add music'){
+  const link=esc(pending?.link||'')
+  body.innerHTML=`<button class="primary listenNow" onclick="listenNow()">${icon('listen')}<span><b>Listen now</b><small>${canShareTab()?'Play any song in another tab':'Play any song near this device'}</small></span></button><form onsubmit="event.preventDefault();$('link').blur();findMusic($('link').value)"><label for="link">Type a song or artist, or paste a link</label><div class="row"><input id="link" type="search" enterkeyhint="search" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Song name or https://" value="${link}"><button class="primary">${link?'Add':'Find'}</button></div><div class="row wrap"><button type="button" class="edge" onclick="pasteLink()">Paste link</button><button type="button" class="edge" onclick="$('music').click()">${icon('upload')}Files or videos</button></div></form>
+  <p id="message" role="alert"></p><div id="songList">${songRowsHTML()}</div><div id="found"></div>
+  <button class="edge" id="install" ${installing?'':'hidden'} onclick="installApp()">Add Sonicform to this device</button><p>Your songs are remembered in this browser until you remove them. Songs found here are added at once. YouTube, Spotify and SoundCloud links play once while Sonicform listens, then are added when they end. ${canShareTab()?'Choose Share when asked and keep tab audio on.':'Allow the microphone when asked and turn the volume up.'}</p>`
+  $('link').oninput=e=>e.target.form.querySelector('.primary').textContent=looksLikeLink(e.target.value.trim())?'Add':'Find'
+  if(!link)suggestMusic()
+ }
  if(m==='Evolve'){
   evolveTurn=0
   if(!s.lines.length&&(!s.auto||s.isolate)){body.innerHTML='<p>Draw a thread in Genesis to evolve it, or turn off isolation and raise creative autonomy to evolve the woven form.</p>';return}
@@ -1672,7 +1814,7 @@ function exportArt(){
  output.toBlob(blob=>{if(blob)download(blob,'artwork.png');else alert('Try a smaller export size.')})
  modal.close()
 }
-const appVersion=18
+const appVersion=19
 function saveProject(){json({version:appVersion,name:nameOfProject,people,names,active:people.indexOf(s),mode,cam,audio:audioName||pending?.audio||'',link:audioName?audioLink:pending?.link||'',time:buffer?clock():pending?.time||0,region:region||pending?.region||null,repeat})}
 // Fill fields added since a project was saved. Unknown fields are dropped.
 function upgrade(v){
@@ -1698,7 +1840,7 @@ function validProject(p){
    v.lines.every(l=>/^[\w-]+$/.test(l.id)&&thread(l)&&l.points.length&&l.points.every(pt=>[pt.x,pt.y,pt.angle,pt.speed,pt.pressure,pt.curve].every(num)))&&
    v.feelings.every(e=>hex(e.color)&&[e.time,e.intensity,e.valence,e.tension,e.energy].every(num))
  }
- return [14,16,17,appVersion].includes(p.version)&&(!p.link||text(p.link)&&!readLink(p.link).error)&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
+ return [14,16,17,18,appVersion].includes(p.version)&&(!p.link||text(p.link)&&!readLink(p.link).error)&&validCam(p.cam)&&validMode(p.mode)&&num(p.time)&&(!p.region||p.region.length===2&&p.region.every(num))&&[0,1].includes(p.active)&&(!p.names||p.names.length===2&&p.names.every(text))&&p.people.length===2&&p.people.every(v=>state(v)&&v.board.every(b=>validCam(b.cam)&&validMode(b.mode)&&state(b.state)&&num(b.time)&&(b.ink===undefined||b.ink.length>0&&b.ink.every(hex))&&text(b.note)&&/^data:image\/(png|webp);base64,[A-Za-z0-9+\/=]+$/.test(b.image)))
 }
 // Projects from the standalone Genesis V14 page also say version 14 but use another schema.
 // Artwork genes, gravity wells and saved cards have no equivalent here and are left out.
@@ -1742,7 +1884,7 @@ function loadProject(p,one,slot=people.indexOf(s)){
   if(keepAudio){region=p.region;repeat=p.repeat;seek(p.time);pending=null}
   else{
    keepPlace();clearSound();pending=p
-   $('filename').textContent=p.audio?'Relink '+p.audio:'No audio loaded';$('duration').textContent='0:00';$('subtitle').textContent=p.link?'Listen to its link again':'Choose a file or paste a link'
+   $('filename').textContent=p.audio?'Relink '+p.audio:'No audio loaded';$('duration').textContent='0:00';$('subtitle').textContent=p.link?'Listen to its link again':'Tap to find a song'
   }
  }
  if(buffer)resample(!one&&!p.audio)
@@ -1756,5 +1898,56 @@ function openProject(one,slot){
  input.onchange=async()=>{try{loadProject(JSON.parse(await input.files[0].text()),one,slot)}catch{panel('Project');$('message').textContent='Could not read this project. Choose a Sonicform Genesis JSON file.'}}
  input.click()
 }
+
+// Full screen shows only the pattern. iPhones have no full screen for pages, so there it covers the page instead.
+let quietTimer,waking=null
+const immersive=()=>document.documentElement.classList.contains('immersive')
+function full(on=!immersive()){
+ if(on&&!canvasModes.includes(page)&&page!=='Patterns')return
+ document.documentElement.classList.toggle('immersive',on);waking=null
+ if(on){document.documentElement.requestFullscreen?.({navigationUI:'hide'})?.catch(()=>{});wake()}
+ else{clearTimeout(quietTimer);document.documentElement.classList.remove('quiet');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+ dirty=true
+}
+function wake(){
+ if(!immersive())return
+ document.documentElement.classList.remove('quiet');clearTimeout(quietTimer);quietTimer=setTimeout(()=>{if(immersive())document.documentElement.classList.add('quiet')},2600)
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&immersive())full(false)})
+// The touch that brings the buttons back must not also draw.
+document.addEventListener('pointerdown',e=>{
+ if(!immersive())return
+ if(waking!==null||document.documentElement.classList.contains('quiet')&&e.pointerType!=='mouse'){waking??=e.pointerId;e.stopPropagation()}
+ wake()
+},true)
+for(const name of ['pointerup','pointercancel'])document.addEventListener(name,e=>{if(e.pointerId===waking)waking=null},true)
+document.addEventListener('pointermove',wake,true)
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&immersive()&&!modal.open)full(false);else wake()},true)
+
+// On the website, Sonicform can be added to the home screen. Android then offers it when sharing a song or a link.
+let installing=null
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installing=e;if(modal.open&&$('install'))$('install').hidden=false})
+async function installApp(){const ask=installing;installing=null;if($('install'))$('install').hidden=true;ask?.prompt()}
+async function takeShared(){
+ const store=await caches.open('shared'),file=await store.match('file'),words=await store.match('words')
+ const name=file&&decodeURIComponent(file.headers.get('x-name')||'Shared song'),blob=await file?.blob(),text=await words?.text()||'';await caches.delete('shared')
+ if(blob?.size){try{await loadAudio(new File([blob],name,{type:blob.type}),'Shared');startSong()}catch{toast('That file has no sound that this browser can read')}return}
+ const link=text.match(/https?:\/\/\S+/)?.[0]||text.trim();panel('Add music');if(!link)return
+ $('link').value=link;$('link').oninput({target:$('link')})
+ // Players need a tap before they may make sound, so their links wait for it. Others are added at once.
+ if(!looksLikeLink(link)||readLink(link).service==='File')return findMusic(link)
+ $('message').textContent='Tap Add to play this song.'
+}
+async function startPhone(){
+ const shared=new URLSearchParams(location.search).has('shared')
+ if(/^https?:$/.test(location.protocol)){
+  for(const [rel,href] of [['manifest','manifest.webmanifest'],['apple-touch-icon','icon-192.png']])document.head.append(Object.assign(document.createElement('link'),{rel,href}))
+  navigator.serviceWorker?.register('sw.js').catch(()=>{})
+ }
+ if(shared)history.replaceState(null,'',location.pathname)
+ await recallSongs(!shared)
+ if(shared)takeShared().catch(()=>toast('The shared song could not be opened'))
+}
+startPhone()
 </script></body></html>
 
